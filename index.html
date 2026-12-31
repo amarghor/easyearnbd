@@ -958,8 +958,8 @@ function taskStoreKey(kind){ return 'easyEarnTasks'+kind+':'+((user&&(user.id||u
 function taskSet(kind){ try{ return new Set(JSON.parse(localStorage.getItem(taskStoreKey(kind)))||[]); }catch(e){ return new Set(); } }
 function taskMark(kind,id){ try{ const set=taskSet(kind); set.add(id); localStorage.setItem(taskStoreKey(kind), JSON.stringify([...set])); }catch(e){} }
 function isAdTask(id){ return id.startsWith('video') || id.startsWith('banner'); }
-function adEndedToday(){ try{ return localStorage.getItem('easyEarnAdEndV2')===taskDateKey(); }catch(e){ return false; } }
-function endAdsToday(){ try{ localStorage.setItem('easyEarnAdEndV2',taskDateKey()); }catch(e){} msg('আজকের মত কাজ শেষ ✅ এড আসছে না, কাল আবার কাজ করা যাবে।'); }
+function adEndedToday(){ return false; }
+function endAdsToday(){ msg('এড আসছে না, একটু পরে আবার চেষ্টা করো 😊'); }
 function adRendered(box){ if(!box) return false; return [...box.querySelectorAll('iframe,img,video')].some(e=>e.offsetWidth>10 && e.offsetHeight>10); }
 function renderTaskButtons(){
   const done=taskSet('Done'), started=taskSet('Started');
