@@ -737,7 +737,7 @@ function claimNow(){
     if(!user){ msg('আগে লগইন করো 😊'); return; }
     const amount=item.amount;
     claimQueue.shift(); saveClaimQueue();
-    unsyncedClaims.push({network:item.network, amount:amount}); saveUnsynced(); localClaimTotal=Math.round((localClaimTotal+amount)*100)/100; try{localStorage.setItem('easyLocalTotal',localClaimTotal);}catch(e){}
+    unsyncedClaims.push({network:item.network, amount:amount}); saveUnsynced(); localClaimTotal=Math.round((localClaimTotal+amount)*100)/100; try{localStorage.setItem('easyLocalTotal',localClaimTotal); const txs=JSON.parse(localStorage.getItem('easyLocalTx')||'[]'); txs.unshift({amount:amount,at:new Date().toISOString()}); localStorage.setItem('easyLocalTx',JSON.stringify(txs.slice(0,20)));}catch(e){}
     if(item.kind==='game'){ try{ funTaka=Math.round((funTaka+amount)*100)/100; funStore.set('easyFunTaka',funTaka); renderFunTaka(); }catch(e){} }
     if(item.taskId){ try{ taskMark('Done',item.taskId); renderTaskButtons(); }catch(e){} }
     try{ renderBalances(); renderFunTaka(); const tc=$('today-count'); if(tc) tc.textContent=bnNum((parseInt(tc.textContent)||0)+1)+'টা'; }catch(e){}
@@ -939,6 +939,7 @@ async function loadLists(){
     if(data !== null && data !== undefined && $('ref-count')) $('ref-count').textContent = bnNum(data) + ' জন';
   });
   const tx = await sb.from('transactions').select('*').eq('user_id', user.id).order('created_at',{ascending:false}).limit(20);
+  try{ const ltx=JSON.parse(localStorage.getItem('easyLocalTx')||'[]'); if(ltx.length) $('txlist').innerHTML=ltx.map(t=>'<div class="row"><span>✅ কাজের আয়</span><span><b>'+taka(t.amount)+'</b></span></div>').join(''); }catch(e){}
   if(tx.data && tx.data.length)
     $('txlist').innerHTML = tx.data.map(t =>
       `<div class="row"><span>${esc(t.note || t.type)}</span><span><b>${taka(t.amount)}</b> <span class="chip">${statusBn(t.status)}</span></span></div>`).join('');
