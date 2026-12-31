@@ -726,7 +726,7 @@ function showClaimQueue(){
 }
 function claimNow(){
   try{
-    if(claimDoneState){ claimDoneState=false; if(claimQueue.length){ showClaimQueue(); } else { $('claim-overlay').classList.remove('open'); if(window.pendingQuizAd){ window.pendingQuizAd=false; showAdOverlay(()=>{}); } if(window.pendingSpinAd){ window.pendingSpinAd=false; $('spin-msg').textContent='📺 এডটা দেখো, তারপর আবার স্পিন করতে পারবে'; showAdOverlay(()=>{ spinning=false; $('spin-btn').disabled=false; $('spin-msg').textContent='✅ এবার আবার স্পিন করো'; }); setTimeout(()=>{spinning=false;$('spin-btn').disabled=false;},9000); } } return; }
+    if(claimDoneState){ claimDoneState=false; if(claimQueue.length){ showClaimQueue(); } else { $('claim-overlay').classList.remove('open'); if(window.pendingQuizAd){ window.pendingQuizAd=false; showAdOverlay(()=>{}); } if(window.pendingSpinAd){ window.pendingSpinAd=false; $('spin-msg').textContent='📺 এডটা দেখো, তারপর আবার স্পিন করতে পারবে'; showAdOverlay(()=>{ spinning=false; $('spin-btn').disabled=false; $('spin-msg').textContent='✅ এবার আবার স্পিন করো'; },()=>{ spinning=false; $('spin-btn').disabled=false; $('spin-msg').textContent='✅ আবার স্পিন করো'; }); setTimeout(()=>{spinning=false;$('spin-btn').disabled=false;},9000); } } return; }
     const item=claimQueue[0]; if(!item) { $('claim-overlay').classList.remove('open'); return; }
     if(!user){ msg('আগে লগইন করো 😊'); return; }
     const amount=item.amount;
@@ -1280,14 +1280,15 @@ const QUIZ=[
 let quizI=Math.floor(Math.random()*QUIZ.length),quizDone=0,quizRight=0,quizAnswered=false;
 
 let adOverlayCb=null,adOverlayTimer=null;
-function showAdOverlay(cb){
+function showAdOverlay(cb,onFail){
  const ov=$('ad-overlay'),btn=$('ad-overlay-close'),msg=$('ad-overlay-msg');
  if(!ov){if(cb)cb();return;}
  adOverlayCb=cb||null;ov.classList.add('open');btn.disabled=true;
+ const big=$('ad-overlay-big'); if(big){ big.innerHTML=''; const sc=document.createElement('script'); sc.textContent="atOptions={'key':'608eac5fafc7b4fb56a715154994566a','format':'iframe','height':250,'width':300,'params':{}};"; big.appendChild(sc); const inv=document.createElement('script'); inv.setAttribute('data-cfasync','false'); inv.src='https://brijmohan.org/22/608eac5fafc7b4fb56a715154994566a'; big.appendChild(inv); }
  let left=5;msg.textContent='বিজ্ঞাপন দেখো… '+bnNum(left)+' সেকেন্ড';
  clearInterval(adOverlayTimer);
  let sawAd=false;
- adOverlayTimer=setInterval(()=>{ if(adRendered(ov)) sawAd=true; left--; if(left>0){msg.textContent=sawAd?('বিজ্ঞাপন দেখো… '+bnNum(left)+' সেকেন্ড'):'⏳ এড আসার অপেক্ষা… এড ব্লক থাকলে টাকা জমা হবে না';} else {clearInterval(adOverlayTimer); if(sawAd){btn.disabled=false;msg.textContent='এবার বন্ধ করতে পারো ✅';closeAdOverlay();} else {adOverlayCb=null;ov.classList.remove('open');endAdsToday(); msg('এড আসেনি, তাই টাকা জমা হয়নি। এড ব্লক বন্ধ করে আবার চেষ্টা করো।');}}},1000);
+ adOverlayTimer=setInterval(()=>{ if(adRendered(ov)) sawAd=true; left--; if(left>0){msg.textContent=sawAd?('বিজ্ঞাপন দেখো… '+bnNum(left)+' সেকেন্ড'):'⏳ এড আসার অপেক্ষা… এড ব্লক থাকলে টাকা জমা হবে না';} else {clearInterval(adOverlayTimer); if(sawAd){btn.disabled=false;msg.textContent='এবার বন্ধ করতে পারো ✅';closeAdOverlay();} else {adOverlayCb=null;ov.classList.remove('open');endAdsToday(); if(onFail)onFail();}}},1000);
 }
 function closeAdOverlay(){
  const ov=$('ad-overlay');if(ov)ov.classList.remove('open');
