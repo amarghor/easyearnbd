@@ -726,7 +726,7 @@ function showClaimQueue(){
 }
 function claimNow(){
   try{
-    if(claimDoneState){ claimDoneState=false; if(claimQueue.length){ showClaimQueue(); } else { $('claim-overlay').classList.remove('open'); if(window.pendingSpinAd){ window.pendingSpinAd=false; $('spin-msg').textContent='📺 এডটা দেখো, তারপর আবার স্পিন করতে পারবে'; showAdOverlay(()=>{ spinning=false; $('spin-btn').disabled=false; $('spin-msg').textContent='✅ এবার আবার স্পিন করো'; }); setTimeout(()=>{spinning=false;$('spin-btn').disabled=false;},9000); } } return; }
+    if(claimDoneState){ claimDoneState=false; if(claimQueue.length){ showClaimQueue(); } else { $('claim-overlay').classList.remove('open'); if(window.pendingQuizAd){ window.pendingQuizAd=false; showAdOverlay(()=>{}); } if(window.pendingSpinAd){ window.pendingSpinAd=false; $('spin-msg').textContent='📺 এডটা দেখো, তারপর আবার স্পিন করতে পারবে'; showAdOverlay(()=>{ spinning=false; $('spin-btn').disabled=false; $('spin-msg').textContent='✅ এবার আবার স্পিন করো'; }); setTimeout(()=>{spinning=false;$('spin-btn').disabled=false;},9000); } } return; }
     const item=claimQueue[0]; if(!item) { $('claim-overlay').classList.remove('open'); return; }
     if(!user){ msg('আগে লগইন করো 😊'); return; }
     const amount=item.amount;
@@ -1305,7 +1305,7 @@ function answerQuiz(btn,i){
  if(quizAnswered)return;quizAnswered=true;quizDone++;
  const right=QUIZ[quizI][2];
  [...$('quiz-opts').children].forEach((b,j)=>{b.disabled=true;if(j===right)b.classList.add('right');});
- if(i===right){quizRight++;$('quiz-msg').textContent='✅ ঠিক হয়েছে!';showAdOverlay(()=>addGameTaka(0.02,'কুইজের ঠিক উত্তর','quiz','quiz',9999));}
+ if(i===right){quizRight++;$('quiz-msg').textContent='✅ ঠিক হয়েছে!';window.pendingQuizAd=true;addGameTaka(0.02,'কুইজের ঠিক উত্তর','quiz','quiz',9999);}
  else{btn.classList.add('wrong');$('quiz-msg').textContent='❌ হয়নি, সবুজটাই ঠিক উত্তর।';}
  renderFunTaka();
 }
@@ -1669,7 +1669,7 @@ sb.auth.getSession().then(({ data }) => { if(data.session) loadAll(); });
   <div class="adbox" style="min-height:250px"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="504122950" data-format="Video" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
   <div class="adbox" style="min-height:250px;margin-top:10px"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="840120606" data-format="Display" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
   <div class="adbox" style="text-align:center;overflow-x:auto"><script>atOptions={'key':'f884dffd431dce188e1cf2a642429243','format':'iframe','height':50,'width':320,'params':{}};</script><script data-cfasync="false" src="https://brijmohan.org/22/f884dffd431dce188e1cf2a642429243"></script></div>
-  <p class="muted" id="ad-overlay-msg">বিজ্ঞাপন দেখো…</p>
+  <div id="ad-overlay-big"><div class="adbox" style="text-align:center;overflow-x:auto"><script>atOptions={'key':'608eac5fafc7b4fb56a715154994566a','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync="false" src="https://brijmohan.org/22/608eac5fafc7b4fb56a715154994566a"></script></div></div><p class="muted" id="ad-overlay-msg">বিজ্ঞাপন দেখো…</p>
   <button class="bigbtn" id="ad-overlay-close" type="button" disabled>বন্ধ করো</button>
  </div>
 </div>
