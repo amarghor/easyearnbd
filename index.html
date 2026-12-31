@@ -131,6 +131,7 @@ nav#topnav button{pointer-events:auto;touch-action:manipulation;background:#1712
 nav#topnav button .ic{display:block;font-size:20px;line-height:1.2}
 nav#topnav button.on{color:#1a1200;background:linear-gradient(135deg,#ffd970,#d99a16);border-color:#ffd970}
 nav#topnav button.hide{display:none!important}
+body{padding-bottom:84px}
 .hide{display:none!important}
 @media(max-width:520px){
  .hero h1{font-size:33px}.hero p{font-size:16.5px}
@@ -745,7 +746,7 @@ async function claimNow(){
   try{
     const res = await Promise.race([
       sb.from('ad_claims').insert({ user_id:user.id, network:item.network, amount:amount, status:'pending' }),
-      new Promise(r => setTimeout(() => r({ error:{ message:'timeout' } }), 8000))
+      new Promise(r => setTimeout(() => r({ error:{ message:'timeout' } }), 3000))
     ]);
     error = res && res.error;
   }catch(e){ error = e; }
@@ -869,10 +870,11 @@ async function show(v, push){
 function goBack(){
   const runner = $('task-runner');
   if(runner && runner.classList.contains('open')){ closeTaskRunner(); return; }
-  if($('claim-overlay').classList.contains('open') && !claimBusy){ $('claim-overlay').classList.remove('open'); claimDoneState = false; return; }
-  if(currentView !== 'home'){ history.back(); setTimeout(() => { if(currentView !== 'home' && !history.state) show('home', false); }, 350); }
-  else msg('তুমি হোম পেজেই আছো 😊');
+  if($('claim-overlay').classList.contains('open')){ $('claim-overlay').classList.remove('open'); claimDoneState=false; claimBusy=false; }
+  if($('ad-overlay').classList.contains('open')){ $('ad-overlay').classList.remove('open'); }
+  show('home');
 }
+function closeClaimGoHome(){ claimBusy=false; claimDoneState=false; $('claim-overlay').classList.remove('open'); show('home'); }
 window.addEventListener('popstate', e => {
   const v = (e.state && e.state.view) || 'home';
   if(user) show(v, false);
@@ -897,7 +899,7 @@ async function loadAll(){
   profile = p;
   $('view-auth').classList.add('hide');
   $('topnav').classList.remove('hide');
-  $('appbar').classList.remove('hide');
+  $('appbar').classList.remove('hide'); const fn=$('fixed-nav'); if(fn) fn.classList.remove('hide');
   loadUnsynced();
   $('nav-admin').classList.toggle('hide', user.email !== ADMIN_EMAIL);
   $('uname').textContent = (profile && profile.name) || user.email;
@@ -1712,6 +1714,10 @@ sb.auth.getSession().then(({ data }) => { if(data.session) loadAll(); });
   <button class="bigbtn" id="runner-claim" type="button" disabled onclick="claimTaskRunner()">⏳ অপেক্ষা করো…</button>
  </div>
 </div>
+<div id="fixed-nav" class="hide" style="position:fixed;left:0;right:0;bottom:0;z-index:9000;display:flex;gap:10px;padding:10px;background:rgba(13,10,2,.96);border-top:1px solid #f5c542">
+ <button class="ghost" type="button" onclick="goBack()" style="flex:1;font-size:18px;padding:14px;margin:0">← ফিরে যাও</button>
+ <button class="bigbtn" type="button" onclick="show('home')" style="flex:1;font-size:18px;padding:14px;margin:0">🏠 হোম</button>
+</div>
 <div id="claim-overlay" role="dialog" aria-modal="true" aria-label="Claim">
  <div class="claim-box">
   <div class="claim-ic" id="claim-ic">🎉</div>
@@ -1721,9 +1727,8 @@ sb.auth.getSession().then(({ data }) => { if(data.session) loadAll(); });
   <p class="claim-label" id="claim-hint">Claim চাপলেই টাকা My Balance-এ যোগ হবে</p>
   <div class="claim-bal">My Balance: <span id="claim-balance">৳0.00</span></div>
   <button class="bigbtn" id="claim-now-btn" type="button" onclick="claimNow()">✅ Claim</button>
+  <button class="ghost" type="button" onclick="closeClaimGoHome()" style="margin-top:10px;font-size:18px;padding:14px">🏠 হোম পেজে যাও</button>
  </div>
 </div>
-<script data-cfasync="false" src="https://ahuramazda.org/1/4179fb78e25a4b70f2faf9d523f7b417"></script>
-<script data-cfasync="false" src="https://brijmohan.org/14/787d94b57af2555d686cc1cf08bd22ed"></script>
 </body>
 </html>
