@@ -504,7 +504,7 @@ footer{max-width:720px;margin:8px auto 0;border-top:1px solid rgba(245,197,66,.1
     <div class="welcome">🧩 সব কাজ</div>
     <p class="muted" style="margin-bottom:16px"><b>সহজ হিসাব:</b> ১) <b>▶ Start</b> চাপো &nbsp; ২) বিজ্ঞাপন/টাইমার শেষ করো &nbsp; ৩) <b>✅ Claim</b> চাপো — টাকা সাথে সাথে উপরে <b>My Balance</b>-এ যোগ হবে। প্রতিটা কাজ দিনে একবার।</p>
     <div class="feats">
-      <div class="task-cat">🎬 ভিডিও ও বিজ্ঞাপন কাজ<small>ভিডিও পুরো দেখো, স্ক্রিন ছেড়ে গেলে টাইমার থামবে</small></div>
+      <div class="task-cat">🎬 ভিডিও ও বিজ্ঞাপন কাজ<small>এড আসতে থাকলে বারবার কাজ করা যাবে, এড না এলে আজকের কাজ শেষ</small></div>
       <div class="feat"><div class="ic">🎬</div><h3>ভিডিও বিজ্ঞাপন ১</h3><p>পুরো ভিডিও বিজ্ঞাপন দেখো</p><p><b>৳০.২০</b> · দিনে একবারই</p><p class="chip">⭐ বেশি আয় · ✅ চালু</p><button class="bigbtn task-btn" data-task="video" onclick="doSmallTask('video',0.20,'ads')">কাজটা করো</button></div>
       <div class="feat"><div class="ic">🎬</div><h3>ভিডিও বিজ্ঞাপন 2</h3><p>পুরো ভিডিও বিজ্ঞাপন দেখো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="video2" onclick="doSmallTask('video2',0.10,'ads')">কাজটা করো</button></div>
       <div class="feat"><div class="ic">🎬</div><h3>ভিডিও বিজ্ঞাপন 3</h3><p>পুরো ভিডিও বিজ্ঞাপন দেখো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="video3" onclick="doSmallTask('video3',0.10,'ads')">কাজটা করো</button></div>
@@ -1111,11 +1111,15 @@ function taskDateKey(){ const d=new Date(); return d.getFullYear()+'-'+String(d.
 function taskStoreKey(kind){ return 'easyEarnTasks'+kind+':'+((user&&(user.id||user.email))||'guest')+':'+taskDateKey(); }
 function taskSet(kind){ try{ return new Set(JSON.parse(localStorage.getItem(taskStoreKey(kind)))||[]); }catch(e){ return new Set(); } }
 function taskMark(kind,id){ try{ const set=taskSet(kind); set.add(id); localStorage.setItem(taskStoreKey(kind), JSON.stringify([...set])); }catch(e){} }
+function isAdTask(id){ return id.startsWith('video') || id.startsWith('banner'); }
+function adEndedToday(){ try{ return localStorage.getItem('easyEarnAdEnd')===taskDateKey(); }catch(e){ return false; } }
+function endAdsToday(){ try{ localStorage.setItem('easyEarnAdEnd',taskDateKey()); }catch(e){} msg('আজকের মত কাজ শেষ ✅ এড আসছে না, কাল আবার কাজ করা যাবে।'); }
+function adRendered(box){ if(!box) return false; return [...box.querySelectorAll('iframe,img,video')].some(e=>e.offsetWidth>30 && e.offsetHeight>20); }
 function renderTaskButtons(){
   const done=taskSet('Done'), started=taskSet('Started');
   document.querySelectorAll('.task-btn').forEach(b=>{
     const id=b.dataset.task;
-    if(done.has(id)){ b.disabled=true; b.textContent='আজ করা হয়েছে ✅'; }
+    if(done.has(id) && !isAdTask(id)){ b.disabled=true; b.textContent='আজ করা হয়েছে ✅'; }
     else { b.disabled=false;
       const m=String(b.getAttribute('onclick')||'').match(/,\s*([0-9.]+)/);
       if(claimQueue.some(c => c.taskId === id)) b.textContent='✅ Claim' + (m ? ' — ' + taka(Number(m[1])) : '');
@@ -1127,7 +1131,8 @@ function renderTaskButtons(){
 async function submitClaim(network, amount, front){
   if(!user){ msg('আগে লগইন করো 😊'); return false; }
   const taskId = String(network).startsWith('task-') ? String(network).slice(5) : network;
-  if(taskSet('Done').has(taskId)){ msg('এই কাজটা আজ করা হয়েছে ✅ কাল আবার করা যাবে।'); renderTaskButtons(); return false; }
+  if(taskSet('Done').has(taskId) && !isAdTask(taskId)){ msg('এই কাজটা আজ করা হয়েছে ✅ কাল আবার করা যাবে।'); renderTaskButtons(); return false; }
+  if(isAdTask(taskId)){ const ck='easyEarnAdCount:'+taskDateKey(); const c=Number(localStorage.getItem(ck)||0); if(c>=50){ endAdsToday(); return false; } localStorage.setItem(ck,String(c+1)); }
   /* কাজ শেষ: এখন Claim বাটন আসবে, Claim চাপলেই টাকা My Balance-এ যোগ হবে */
   return queueClaim({ kind:'task', network:network, amount:(amount || REWARD), taskId:taskId,
     label: claimLabel({ network:network }) + ' শেষ হয়েছে' }, front);
@@ -1156,7 +1161,8 @@ function openTaskRunner(id, amount, title, seconds){
   };
   tick();
   clearInterval(runnerTimer);
-  runnerTimer = setInterval(() => { if(document.hidden){ $('runner-msg').textContent='⏸️ স্ক্রিনে ফিরে আসো, বিজ্ঞাপন না দেখলে টাইমার চলবে না।'; return; } left--; tick(); if(left < 0) clearInterval(runnerTimer); }, 1000);
+  let noAdRun=0;
+  runnerTimer = setInterval(() => { if(isAdTask(id) && !adRendered($('task-runner'))){ noAdRun++; $('runner-msg').textContent='⏳ এড আসার অপেক্ষা…'; if(noAdRun>=10){ clearInterval(runnerTimer); closeTaskRunner(); endAdsToday(); } return; } if(document.hidden){ $('runner-msg').textContent='⏸️ স্ক্রিনে ফিরে আসো, বিজ্ঞাপন না দেখলে টাইমার চলবে না।'; return; } left--; tick(); if(left < 0) clearInterval(runnerTimer); }, 1000);
 }
 function closeTaskRunner(){
   clearInterval(runnerTimer);
@@ -1172,7 +1178,8 @@ async function claimTaskRunner(){
 }
 async function doSmallTask(id, amount, target){
   if(!user){ msg('আগে লগইন করো, তারপর কাজ করো 😊'); const a=$('authcard'); if(a) a.scrollIntoView(); return; }
-  if(taskSet('Done').has(id)){ msg('এই কাজটা আজ করা হয়েছে ✅ কাল আবার করা যাবে।'); renderTaskButtons(); return; }
+  if(isAdTask(id) && adEndedToday()){ msg('আজকের মত কাজ শেষ ✅ এড আসছে না, কাল আবার কাজ করা যাবে।'); return; }
+  if(taskSet('Done').has(id) && !isAdTask(id)){ msg('এই কাজটা আজ করা হয়েছে ✅ কাল আবার করা যাবে।'); renderTaskButtons(); return; }
   if(claimQueue.some(c => c.taskId === id)){ showClaimQueue(); return; }
   taskMark('Started', id); renderTaskButtons();
   const card = document.querySelector('.task-btn[data-task="' + id + '"]');
@@ -1216,7 +1223,7 @@ function tryAutoplayVideoAds(){
   });
 }
 async function watchRewarded(){
-  if(taskSet('Done').has(currentVideoTask.id)){ msg('এই ভিডিওর কাজটা আজ করা হয়েছে ✅ বাকি ভিডিওগুলো করো, কাল আবার করা যাবে।'); return; } $('claim-video-btn').textContent='✅ Claim — '+taka(currentVideoTask.amount);
+  if(adEndedToday()){ msg('আজকের মত কাজ শেষ ✅ এড আসছে না, কাল আবার কাজ করা যাবে।'); return; } $('claim-video-btn').textContent='✅ Claim — '+taka(currentVideoTask.amount);
   $('video-ad-box').scrollIntoView({behavior:'smooth'});
   tryAutoplayVideoAds();
   if(window.AmanahAds && AmanahAds.showRewarded){
@@ -1231,10 +1238,11 @@ async function watchRewarded(){
 function startVideoWatchTimer(){
   videoClaimReady = false;
   $('claim-video-btn').classList.add('hide');
-  let left = 20;
+  let left = 20, noAd = 0;
   $('watch-timer').textContent = '📺 উপরের ভিডিও বিজ্ঞাপনটা দেখো… আর ' + bnNum(left) + ' সেকেন্ড';
   clearInterval(videoTimer);
   videoTimer = setInterval(() => {
+    if(!adRendered($('video-ad-box'))){ noAd++; $('watch-timer').textContent='⏳ এড আসার অপেক্ষা…'; if(noAd>=10){ clearInterval(videoTimer); endAdsToday(); $('watch-timer').textContent='আজকের মত কাজ শেষ ✅ এড আসছে না, কাল আবার কাজ করা যাবে।'; } return; }
     const r=$('video-ad-box').getBoundingClientRect();
     if(document.hidden || r.bottom < 0 || r.top > innerHeight){ $('watch-timer').textContent='⏸️ ভিডিওটা স্ক্রিনে রাখো, না হলে টাইমার চলবে না।'; return; }
     left--; tryAutoplayVideoAds();
