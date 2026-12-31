@@ -460,7 +460,7 @@ footer{max-width:720px;margin:8px auto 0;border-top:1px solid rgba(245,197,66,.1
     <p class="muted" style="margin-bottom:16px">বিজ্ঞাপন দেখে আয় করো। কাজ/গেম শেষ হলে Claim বাটন আসবে, Claim চাপলেই টাকা তোমার ওয়ালেটে যোগ হবে।</p>
     <div class="bigbal"><div class="ic">💰</div><div class="lbl">My Balance</div><div class="amt" id="total-balance">৳0</div><div class="hint">কাজ/গেম শেষে Claim চাপলেই টাকা এখানে যোগ হয়</div><div class="grid"><div>👛 ওয়ালেটে আছে<b id="total-pending">৳0</b></div><div>👛 তোলা যাবে<b id="total-available">৳0</b></div></div></div>
     <div class="bal">
-      <div class="balcard"><div class="ic">👛</div><div class="lbl">ওয়ালেট ব্যালেন্স</div><div class="amt" id="pending">৳0</div><div class="hint">সরাসরি যোগ হয়</div></div>
+      <div class="balcard"><div class="ic">👛</div><div class="lbl">My Balance</div><div class="amt" id="pending">৳0</div><div class="hint">সরাসরি যোগ হয়</div></div>
       <div class="balcard main"><div class="ic">💰</div><div class="lbl">তোলা যাবে</div><div class="amt" id="available">৳0</div><div class="hint">বিকাশে তোলো</div></div>
     </div>
     <div class="card">
@@ -577,7 +577,7 @@ footer{max-width:720px;margin:8px auto 0;border-top:1px solid rgba(245,197,66,.1
     <div class="welcome">👛 আমার ওয়ালেট</div>
     <p class="muted" style="margin-bottom:16px">তোমার আয়ের হিসাব এখানে।</p>
     <div class="bal">
-      <div class="balcard"><div class="ic">👛</div><div class="lbl">ওয়ালেট ব্যালেন্স</div><div class="amt" id="pending2">৳0</div><div class="hint">কাজ/গেমের টাকা সরাসরি এখানে</div></div>
+      <div class="balcard"><div class="ic">👛</div><div class="lbl">My Balance</div><div class="amt" id="pending2">৳0</div><div class="hint">কাজ/গেমের টাকা সরাসরি এখানে</div></div>
       <div class="balcard main"><div class="ic">💰</div><div class="lbl">তোলা যাবে</div><div class="amt" id="available2">৳0</div><div class="hint">এখনই অনুরোধ পাঠাও</div></div>
     </div>
     <div class="adbox" style="text-align:center"><script>atOptions={'key':'edf97efba55b61ee0459ab8fa71e3ef2','format':'iframe','height':600,'width':160,'params':{}};</script><script data-cfasync="false" src="https://brijmohan.org/22/edf97efba55b61ee0459ab8fa71e3ef2"></script></div>
@@ -906,8 +906,8 @@ function renderWithdrawEligibility(){
 function renderBalances(){
   if($('top-balance')) $('top-balance').textContent = taka(walletBalance());
   if(!profile) return;
-  $('pending').textContent = $('pending2').textContent = taka(walletBalance());
-  $('available').textContent = $('available2').textContent = taka(profile.available_balance);
+  ['pending','pending2'].forEach(id=>{ if($(id)) $(id).textContent = taka(walletBalance()); });
+  ['available','available2'].forEach(id=>{ if($(id)) $(id).textContent = taka(profile.available_balance); });
   if($('total-balance')) $('total-balance').textContent = taka(walletBalance());
   if($('total-pending')) $('total-pending').textContent = taka(walletBalance());
   if($('total-available')) $('total-available').textContent = taka(profile.available_balance);
