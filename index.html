@@ -1139,11 +1139,12 @@ function copyNumber(num, btn){
 }
 async function loadAdmin(){
   if(!(await adminUnlocked())){ show('home'); return; }
-  const [us, cl, w, paid] = await Promise.all([
+  const [us, cl, w, paid, allCl] = await Promise.all([
     sb.from('profiles').select('*').order('created_at',{ascending:false}).limit(200),
     sb.from('ad_claims').select('*').eq('status','pending').order('created_at',{ascending:false}),
     sb.from('withdrawals').select('*').eq('status','pending').order('created_at',{ascending:false}),
-    sb.from('withdrawals').select('*').eq('status','paid').order('created_at',{ascending:false}).limit(100)
+    sb.from('withdrawals').select('*').eq('status','paid').order('created_at',{ascending:false}).limit(100),
+    sb.from('ad_claims').select('user_id,created_at,network').order('created_at',{ascending:false}).limit(1000)
   ]);
   const users = us.data || [], claims = cl.data || [], reqs = w.data || [], paids = paid.data || [];
   const byId = {}; users.forEach(p => byId[p.id] = p);
@@ -1151,6 +1152,10 @@ async function loadAdmin(){
   const emailOf = uid => { const p = byId[uid]; return p ? esc(p.email) : esc(uid); };
   const sum = (arr,f) => arr.reduce((a,x)=>a+Number(f(x)||0),0);
   const paidByUser = {}; paids.forEach(x => paidByUser[x.user_id] = (paidByUser[x.user_id]||0) + Number(x.amount||0));
+  const workByUser = {}, lastWork = {}; (allCl.data||[]).forEach(c => { workByUser[c.user_id]=(workByUser[c.user_id]||0)+1; if(!lastWork[c.user_id]) lastWork[c.user_id]=c.created_at; });
+  const todayStart = new Date(); todayStart.setHours(0,0,0,0);
+  const newToday = users.filter(p => new Date(p.created_at) >= todayStart).length;
+  const active7 = users.filter(p => lastWork[p.id] && (Date.now()-new Date(lastWork[p.id])) < 7*86400000).length;
 
   const ownerPending = sum(users,p=>p.pending_balance), ownerAvailable = sum(users,p=>p.available_balance);
   if($('owner-total')) $('owner-total').textContent = taka(ownerPending+ownerAvailable);
@@ -1163,6 +1168,8 @@ async function loadAdmin(){
 
   $('admin-stats').innerHTML = [
     ['👥','মোট ব্যবহারকারী', bnNum(users.length) + ' জন'],
+    ['🆕','আজ নতুন অ্যাকাউন্ট', bnNum(newToday) + ' জন'],
+    ['🟢','অ্যাক্টিভ (৭ দিনে কাজ করেছে)', bnNum(active7) + ' জন'],
     ['💸','টাকা দেওয়া বাকি', taka(sum(reqs,x=>x.amount)) + '<br><small>' + bnNum(reqs.length) + 'টা অনুরোধ</small>'],
     ['✅','মোট টাকা দেওয়া শেষ', taka(sum(paids,x=>x.amount))],
     ['🏆','দাবি যাচাই বাকি', bnNum(claims.length) + 'টা'],
@@ -1201,6 +1208,7 @@ async function loadAdmin(){
     return `<div class="adminitem">
        <div class="who">${esc(p.name || p.email)}</div>
        <div class="meta">${esc(p.email)}<br>${p.phone ? '📱 ' + esc(p.phone) + '<br>' : ''}👥 রেফারেল কোড: ${esc(p.referral_code)} · 📅 যোগ দিয়েছে ${fmtDate(p.created_at)}</div>
+       <div class="meta">🏆 মোট কাজ: ${bnNum(workByUser[p.id]||0)}টা · 🕐 শেষ কাজ: ${lastWork[p.id] ? fmtDate(lastWork[p.id]) : 'এখনো কাজ করেনি'}</div>
        <div class="balrow">
          <span>⏳ অপেক্ষমাণ<b>${taka(p.pending_balance)}</b></span>
          <span>👛 তোলা যাবে<b>${taka(p.available_balance)}</b></span>
@@ -1213,7 +1221,7 @@ async function loadAdmin(){
 
   $('admin-claims').innerHTML = claims.length ? claims.map(c =>
     `<div class="adminitem">
-       <div class="who">${claimLabel(c)} · <span class="payamt">${taka(claimAmount(c))}</span></div>${c.network === 'referral' ? '<div class="meta" style="color:#ffe9a8;font-weight:700">⚠️ বন্ধু অ্যাক্টিভ থেকে টাকা উইথড্র সফল হলেই এই ৳১ অনুমোদন দাও, এর আগে নয়।</div>' : ''}
+       <div class="who">${claimLabel(c)} · <span class="payamt">${taka(claimAmount(c))}</span></div>${c.network === 'referral' ? '<div class="meta" style="color:#ffe9a8;font-weight:700">⚠️ বন্ধু অ্যাক্টিভ থেকে টাকা উইথড্র সফল হলেই এই ৳১০ অনুমোদন দাও, এর আগে নয়।</div>' : ''}
        <div class="meta">${who(c.user_id)}<br>${emailOf(c.user_id)}<br>📅 ${fmtDate(c.created_at)} · <span class="chip">${statusBn(c.status)}</span></div>
        <div class="adminbtns">
          <button onclick="adminRpc('approve_claim','${c.id}','${c.network}')">✅ অনুমোদন</button>
@@ -1230,7 +1238,7 @@ async function adminRpc(fn, id, network){
     reject_withdrawal:'এই টাকা তোলার অনুরোধ বাতিল করবে?',
     reject_claim:'এই দাবি বাতিল করবে?'
   };
-  if(fn === 'approve_claim' && network === 'referral' && !confirm('বন্ধু অ্যাক্টিভ থেকে টাকা উইথড্র সফল করেছে? তাহলেই রেফারেলের ৳১ অনুমোদন দাও। এর আগে অনুমোদন দিও না।')) return;
+  if(fn === 'approve_claim' && network === 'referral' && !confirm('বন্ধু অ্যাক্টিভ থেকে টাকা উইথড্র সফল করেছে? তাহলেই রেফারেলের ৳১০ অনুমোদন দাও। এর আগে অনুমোদন দিও না।')) return;
   if(confirms[fn] && !confirm(confirms[fn])) return;
   const arg = fn.includes('claim') ? { claim_id:id } : { w_id:id };
   const { error } = await sb.rpc(fn, arg);
