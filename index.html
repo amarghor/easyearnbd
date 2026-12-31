@@ -51,7 +51,7 @@ main{padding:20px 0 30px}
 .step .ic{font-size:30px}
 .step h3{font-size:18px;margin:8px 0 5px;color:#ffd970}
 .step p{font-size:14.5px;color:#d8c491;line-height:1.55}
-.feats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.feats{display:grid;grid-template-columns:1fr 1fr;gap:12px}.task-cat{grid-column:1/-1;margin:14px 0 2px;padding:12px 14px;border:1px solid #f5c542;border-radius:14px;background:#2a2103;color:#ffd970;font-size:19px;font-weight:800}.task-cat small{display:block;color:#ffe9a8;font-size:13px;font-weight:600;margin-top:3px}
 .feat{background:#141005;border:1px solid #3a2f14;border-radius:18px;padding:18px 16px}
 .feat .ic{font-size:30px}
 .feat h3{font-size:18px;color:#ffd970;margin:8px 0 4px}
@@ -408,116 +408,28 @@ footer{max-width:720px;margin:8px auto 0;border-top:1px solid rgba(245,197,66,.1
     <div class="adbox" style="text-align:center"><script>atOptions={'key':'608eac5fafc7b4fb56a715154994566a','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync="false" src="https://brijmohan.org/22/608eac5fafc7b4fb56a715154994566a"></script></div>
     <div class="card" style="text-align:center"><h2>🎁 স্পনসর অফার</h2><p class="muted">নতুন অফার দেখতে নিচের বাটনে চাপ দাও</p><a class="bigbtn" style="display:inline-block;text-decoration:none" href="https://asiaso.org/4/b696c4403bbfdccd3deb274018bb1235" target="_blank" rel="noopener noreferrer">▶ অফার দেখো</a></div>
     <div class="feats">
-      <div class="feat"><div class="ic">🎬</div><h3>ভিডিও, সাইনআপ আর গেমে বেশি আয়</h3><p>যে কাজে আয় বেশি, সেখানে পুরস্কারও বেশি। ১০০টা ব্যানার দেখলে ৳০.২০।</p></div>
-      <div class="feat"><div class="ic">👛</div><h3>নিজের ওয়ালেট</h3><p>কাজ/গেম শেষ হলে <b>Claim</b> বাটন আসবে, Claim চাপলেই টাকা ওয়ালেটে যোগ হয়ে My Balance-এ দেখা যাবে।</p></div>
-      <div class="feat"><div class="ic">💸</div><h3>৭ দিন পর টাকা তোলা</h3><p>অ্যাকাউন্ট খোলার ৭ দিনের আগে টাকা তোলা যাবে না। মালিক আগে কোম্পানি থেকে টাকা পাবেন, তারপর ব্যালেন্স ছাড়বেন — <b>পরিশোধে ৭–১৫ দিন লাগতে পারে</b>। তোলা-যাবে ব্যালেন্স ৳৫০ হলেই অনুরোধ পাঠাও।</p></div>
-      <div class="feat"><div class="ic">📅</div><h3>প্রতিটা কাজ দিনে একবারই</h3><p>অনেকগুলো ছোট কাজ আছে, প্রতিটা দিনে একবারই করা যাবে। অল্প অল্প করে জমবে, তাই ৳৫০ জমতে একটু সময় লাগবে।</p></div>
-      <div class="feat"><div class="ic">📱</div><h3>এক ফোনে এক অ্যাকাউন্ট</h3><p>একটা ফোনে শুধু একটা অ্যাকাউন্টই খোলা যাবে। একই ফোনে আরেকটা অ্যাকাউন্ট খুলতে গেলে সতর্কবার্তা আসবে।</p></div>
-      <div class="feat"><div class="ic">👥</div><h3>রেফারে ৳১ বোনাস</h3><p>বন্ধু শুধু অ্যাকাউন্ট খুললেই বোনাস নয়। বন্ধু অ্যাক্টিভ থেকে কাজ করে <b>টাকা উইথড্র করলে তবেই</b> তুমি ৳১ পাবে, এর আগে নয়।</p></div>
-    </div>
-
-    <div class="card" id="authcard" style="margin-top:30px">
-      <h2 id="auth-title">লগইন করো</h2>
-      <p class="sub" id="auth-sub">তোমার ইমেইল আর পাসওয়ার্ড দিয়ে ঢোকো।</p>
-      <div class="tabs">
-        <button id="tab-login" class="on" onclick="setAuth(false)">লগইন</button>
-        <button id="tab-signup" onclick="setAuth(true)">রেজিস্ট্রেশন</button>
-      </div>
-      <div id="name-wrap" class="hide"><label for="name">তোমার নাম</label><input id="name" placeholder="যেমন: রাহিম উদ্দিন"></div>
-      <div id="phone-wrap" class="hide"><label for="phone">মোবাইল নম্বর (অবশ্যই দিতে হবে)</label><input id="phone" type="tel" placeholder="01XXXXXXXXX" inputmode="numeric" maxlength="14" autocomplete="tel"><p class="muted" style="margin-top:6px">⚠️ <b>এক নম্বরে এক অ্যাকাউন্ট।</b> যে নম্বর দিয়ে একবার অ্যাকাউন্ট খুলবে, সেই নম্বর দিয়ে আর অ্যাকাউন্ট খোলা যাবে না।</p></div>
-      <label for="email">ইমেইল</label>
-      <input id="email" type="email" placeholder="তোমার ইমেইল লেখো" autocomplete="email">
-      <label for="password">পাসওয়ার্ড</label>
-      <input id="password" type="password" placeholder="পাসওয়ার্ড লেখো" autocomplete="current-password">
-      <div id="ref-wrap" class="hide"><label for="refcode">রেফারেল কোড (যদি থাকে)</label><input id="refcode" placeholder="বন্ধুর কোড থাকলে বসাও"><p class="muted" style="margin-top:6px">বন্ধুর কোডে যোগ দিলে বন্ধু ৳১ পাবে শুধু তুমি অ্যাক্টিভ থেকে টাকা উইথড্র করার পর, এর আগে নয়।</p></div>
-      <div id="device-warning" class="hide" style="margin:14px 0;padding:14px;border:1px solid #f5c542;border-radius:12px;background:#2a2103;color:#ffe9a8;font-weight:700">⚠️ এক ফোনে শুধু একটা অ্যাকাউন্টই খোলা যাবে। এই ফোনে আগে একটা অ্যাকাউন্ট ব্যবহার হয়েছে; নতুন অ্যাকাউন্ট না খুলে আগের অ্যাকাউন্টেই লগইন করো।</div>
-      <p class="muted" style="margin-top:10px">⚠️ নিয়ম: <b>এক ফোনে এক অ্যাকাউন্ট</b>। একই ফোনে দ্বিতীয় অ্যাকাউন্ট খোলা যাবে না।</p>
-      <button id="auth-btn" class="bigbtn" onclick="doAuth()">লগইন করো ➜</button>
-      <button class="ghost" onclick="toggleAuth()" id="auth-toggle">অ্যাকাউন্ট নেই? রেজিস্ট্রেশন করো</button>
-    </div>
-
-  <div class="adbox" style="min-height:250px"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="504122950" data-format="Video" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div><ins data-hz-slot="pk_live_94137ebcf2695aa4c8545781"></ins></div></section>
-
-  <!-- ===== DASHBOARD ===== -->
-  <section id="view-home" class="hide">
-    <div class="welcome">স্বাগতম, <span id="uname"></span> 👋</div>
-    <p class="muted" style="margin-bottom:16px">বিজ্ঞাপন দেখে আয় করো। কাজ/গেম শেষ হলে Claim বাটন আসবে, Claim চাপলেই টাকা তোমার ওয়ালেটে যোগ হবে।</p>
-    <div class="bigbal"><div class="ic">💰</div><div class="lbl">My Balance</div><div class="amt" id="total-balance">৳0</div><div class="hint">কাজ/গেম শেষে Claim চাপলেই টাকা এখানে যোগ হয়</div><div class="grid"><div>👛 ওয়ালেটে আছে<b id="total-pending">৳0</b></div><div>👛 তোলা যাবে<b id="total-available">৳0</b></div></div></div>
-    <div class="bal">
-      <div class="balcard"><div class="ic">👛</div><div class="lbl">ওয়ালেট ব্যালেন্স</div><div class="amt" id="pending">৳0</div><div class="hint">সরাসরি যোগ হয়</div></div>
-      <div class="balcard main"><div class="ic">💰</div><div class="lbl">তোলা যাবে</div><div class="amt" id="available">৳0</div><div class="hint">বিকাশে তোলো</div></div>
-    </div>
-    <div class="card">
-      <h2>🎬 আজকের আয় শুরু করো</h2>
-      <div class="ratebox">
-        <div class="rate"><div class="big">🎬</div><div class="small">ভিডিও দেখে বেশি আয়</div></div>
-        <div class="rate"><div class="big" id="today-count">০টা</div><div class="small">আজকের করা কাজ</div></div>
-        <div class="rate"><div class="big">৳১</div><div class="small">রেফার বোনাস, বন্ধু উইথড্র করলে</div></div>
-        <div class="rate"><div class="big">৳৫০</div><div class="small">সর্বনিম্ন তোলা · জমতে সময় লাগবে</div></div>
-      </div>
-      <p class="sub">প্রতিটা কাজ দিনে একবারই করা যাবে, অল্প অল্প করে জমবে বলে ৳৫০ জমতে একটু সময় লাগবে। কাজ শেষ হলে <b>Claim</b> বাটন আসবে, Claim চাপলেই টাকা ওয়ালেটে যোগ হবে। <small>টাকা তোলার আগে ছোট্ট অ্যাডমিন যাচাই হবে।</small></p>
-      <button class="bigbtn" onclick="show('tasks')">🧩 সব কাজ দেখো, ইচ্ছেমতো আয় করো</button>
-      <button class="ghost" onclick="show('ads')">▶️ বিজ্ঞাপন দেখে আয় করো</button>
-      <button class="ghost" onclick="show('fun')">🎲 টাইম পাস — গেম খেলো, টাকা জমাও</button>
-      <button class="ghost" onclick="show('wallet')">💸 টাকা তুলতে যাও</button>
-    </div>
-    <p class="adlabel">— বিজ্ঞাপন —</p>
-    <div class="adbox"><ins class="hz-ad" data-hz-slot="pk_live_f261264224a0331c5baa2e68" style="display:block"></ins></div>
-    <div class="adbox"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="840120606" data-format="Display" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="125x125,180x150,200x200,250x250,300x250,300x300,336x280" data-ad-width="300" data-ad-height="250"></div></div></div></div>
-    <div class="adbox" style="overflow-x:auto;text-align:center"><script>atOptions={'key':'8b3bb0d90f459b3abf8a87e8e3a5c282','format':'iframe','height':90,'width':728,'params':{}};</script><script data-cfasync="false" src="https://brijmohan.org/22/8b3bb0d90f459b3abf8a87e8e3a5c282"></script></div>
-    <div class="card"><h2>🧾 সাম্প্রতিক লেনদেন</h2><div id="txlist"><p class="muted">এখনো কিছু নেই। বিজ্ঞাপন দেখে প্রথম আয় করো!</p></div></div>
-  </section>
-
-  <!-- ===== ADS ===== -->
-  <section id="view-ads" class="hide">
-    <div class="card" style="text-align:center">
-      <div style="font-size:52px">🎬</div>
-      <h2 style="font-size:27px">বিজ্ঞাপন দেখো, আয় করো</h2>
-      <div class="ratebox">
-        <div class="rate"><div class="big">🎬</div><div class="small">ভিডিও বিজ্ঞাপনে বেশি আয়</div></div>
-        <div class="rate"><div class="big" id="today-count2">০টা</div><div class="small">আজকের করা কাজ</div></div>
-      </div>
-      <p class="sub">নিচের বাটনে চাপ দিয়ে <b>পুরো ভিডিও</b> দেখো। শেষ হলেই <b>Claim</b> বাটন আসবে, Claim চাপলেই টাকা তোমার ওয়ালেটে যোগ হবে। একটা কাজ আজ হয়ে গেলে ওটা কাল আবার করা যাবে, বাকি কাজগুলো আজই করা যাবে।</p>
-      <button class="bigbtn" id="watch-btn" onclick="watchRewarded()">▶️ ভিডিও দেখো, আয় করো</button>
-      <div id="video-ad-box" style="margin-top:16px">
-        <p class="adlabel">— 🎬 ভিডিও বিজ্ঞাপন (শব্দ ছাড়া নিজে চলবে) —</p>
-        <div class="adbox" style="min-height:250px"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="504122950" data-format="Video" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
-        <div class="adbox" style="min-height:250px"><ins data-hz-slot="pk_live_94137ebcf2695aa4c8545781"></ins></div>
-      </div>
-      <p class="muted" id="watch-timer" style="margin-top:10px"></p>
-      <button class="bigbtn hide" id="claim-video-btn" onclick="claimVideoReward()">✅ Claim — ৳2.00</button>
-      <p class="muted" style="margin-top:10px">বিজ্ঞাপন না এলে একটু পরে আবার চেষ্টা করো।</p>
-      <div id="ad-pending" class="hide" style="margin-top:14px;padding:14px;border:1px solid #f5c542;border-radius:12px;background:#2a2103;color:#ffe9a8;font-weight:700">⏳ বিজ্ঞাপন অনুমোদনের অপেক্ষায় আছে। অনুমোদন হলেই এখানে বিজ্ঞাপন চলবে, একটু ধৈর্য ধরো।</div>
-    </div>
-    <p class="adlabel">— স্পনসর বিজ্ঞাপন —</p>
-
-    <div class="card" style="text-align:center"><h2>🎁 স্পনসর অফার</h2><p class="muted">নতুন অফার দেখতে নিচের বাটনে চাপ দাও</p><a class="bigbtn" style="display:inline-block;text-decoration:none" href="https://asiaso.org/4/b696c4403bbfdccd3deb274018bb1235" target="_blank" rel="noopener noreferrer">▶ অফার দেখো</a></div>
-    <div class="adbox"><div data-amanah-ad data-size="MEDIUM_RECTANGLE"></div></div>
-    <div class="adbox"><ins class="hz-ad" data-hz-slot="pk_live_f261264224a0331c5baa2e68" style="display:block"></ins></div>
-    <div class="adbox"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="840120606" data-format="Display" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="125x125,180x150,200x200,250x250,300x250,300x300,336x280" data-ad-width="300" data-ad-height="250"></div></div></div></div>
-    <div class="card"><h2>🏆 আমার পুরস্কারের দাবি</h2><div id="claimlist"><p class="muted">এখনো কিছু নেই</p></div></div>
-  </section>
-
-  <!-- ===== TASKS ===== -->
-  <section id="view-tasks" class="hide">
-    <div class="welcome">🧩 সব কাজ</div>
-    <p class="muted" style="margin-bottom:16px"><b>সহজ হিসাব:</b> ১) <b>▶ Start</b> চাপো &nbsp; ২) বিজ্ঞাপন/টাইমার শেষ করো &nbsp; ৩) <b>✅ Claim</b> চাপো — টাকা সাথে সাথে উপরে <b>My Balance</b>-এ যোগ হবে। প্রতিটা কাজ দিনে একবার।</p>
-    <div class="feats">
-      <div class="feat"><div class="ic">🎬</div><h3>ভিডিও বিজ্ঞাপন</h3><p>পুরো ভিডিও বিজ্ঞাপন দেখো</p><p><b>৳২.০০</b> · দিনে একবারই</p><p class="chip">⭐ বেশি আয় · ✅ চালু</p><button class="bigbtn task-btn" data-task="video" onclick="doSmallTask('video',2,'ads')">কাজটা করো</button></div>
-      <div class="feat"><div class="ic">✍️</div><h3>সাইনআপ / রেজিস্ট্রেশন কাজ</h3><p>অন্য সাইটে সাইনআপ করলে</p><p><b>৳২.০০</b> · দিনে একবারই</p><p class="chip">⭐ বেশি আয় · শীঘ্রই আসছে</p><button class="ghost" disabled>শীঘ্রই আসছে</button></div>
-      <div class="feat"><div class="ic">🎮</div><h3>গেমে জেতো</h3><p>যেকোনো গেমে একবার জেতো</p><p><b>৳১.০০</b> · দিনে একবারই</p><p class="chip">⭐ বেশি আয় · ✅ চালু</p><button class="bigbtn task-btn" data-task="gamewin" onclick="doSmallTask('gamewin',1,'fun')">কাজটা করো</button></div>
+      <div class="task-cat">🎬 ভিডিও ও বিজ্ঞাপন কাজ<small>ভিডিও পুরো দেখো, স্ক্রিন ছেড়ে গেলে টাইমার থামবে</small></div>
+      <div class="feat"><div class="ic">🎬</div><h3>ভিডিও বিজ্ঞাপন ১</h3><p>পুরো ভিডিও বিজ্ঞাপন দেখো</p><p><b>৳০.২০</b> · দিনে একবারই</p><p class="chip">⭐ বেশি আয় · ✅ চালু</p><button class="bigbtn task-btn" data-task="video" onclick="doSmallTask('video',0.20,'ads')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🎬</div><h3>ভিডিও বিজ্ঞাপন 2</h3><p>পুরো ভিডিও বিজ্ঞাপন দেখো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="video2" onclick="doSmallTask('video2',0.10,'ads')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🎬</div><h3>ভিডিও বিজ্ঞাপন 3</h3><p>পুরো ভিডিও বিজ্ঞাপন দেখো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="video3" onclick="doSmallTask('video3',0.10,'ads')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🎬</div><h3>ভিডিও বিজ্ঞাপন 4</h3><p>পুরো ভিডিও বিজ্ঞাপন দেখো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="video4" onclick="doSmallTask('video4',0.10,'ads')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🎬</div><h3>ভিডিও বিজ্ঞাপন 5</h3><p>পুরো ভিডিও বিজ্ঞাপন দেখো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="video5" onclick="doSmallTask('video5',0.10,'ads')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🎬</div><h3>ভিডিও বিজ্ঞাপন 6</h3><p>পুরো ভিডিও বিজ্ঞাপন দেখো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="video6" onclick="doSmallTask('video6',0.10,'ads')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🎬</div><h3>ভিডিও বিজ্ঞাপন 7</h3><p>পুরো ভিডিও বিজ্ঞাপন দেখো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="video7" onclick="doSmallTask('video7',0.10,'ads')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🎬</div><h3>ভিডিও বিজ্ঞাপন 8</h3><p>পুরো ভিডিও বিজ্ঞাপন দেখো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="video8" onclick="doSmallTask('video8',0.10,'ads')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🎬</div><h3>ভিডিও বিজ্ঞাপন 9</h3><p>পুরো ভিডিও বিজ্ঞাপন দেখো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="video9" onclick="doSmallTask('video9',0.10,'ads')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🎬</div><h3>ভিডিও বিজ্ঞাপন 10</h3><p>পুরো ভিডিও বিজ্ঞাপন দেখো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="video10" onclick="doSmallTask('video10',0.10,'ads')">কাজটা করো</button></div>
       <div class="feat"><div class="ic">🖼️</div><h3>ব্যানার দেখো</h3><p>বিজ্ঞাপন পেজে ব্যানার দেখো</p><p><b>৳০.২০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="banner" onclick="doSmallTask('banner',0.20,'ads')">কাজটা করো</button></div>
-      <div class="feat"><div class="ic">📅</div><h3>প্রতিদিন চেক-ইন</h3><p>আজকের চেক-ইন করো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" id="checkin-btn" data-task="checkin" onclick="doSmallTask('checkin',0.10,'')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🖼️</div><h3>ব্যানার দেখো 2</h3><p>বিজ্ঞাপনটা স্ক্রিনে রেখে দেখো</p><p><b>৳০.০৫</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="banner2" onclick="doSmallTask('banner2',0.05,'ads')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🖼️</div><h3>ব্যানার দেখো 3</h3><p>বিজ্ঞাপনটা স্ক্রিনে রেখে দেখো</p><p><b>৳০.০৫</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="banner3" onclick="doSmallTask('banner3',0.05,'ads')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🖼️</div><h3>ব্যানার দেখো 4</h3><p>বিজ্ঞাপনটা স্ক্রিনে রেখে দেখো</p><p><b>৳০.০৫</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="banner4" onclick="doSmallTask('banner4',0.05,'ads')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🖼️</div><h3>ব্যানার দেখো 5</h3><p>বিজ্ঞাপনটা স্ক্রিনে রেখে দেখো</p><p><b>৳০.০৫</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="banner5" onclick="doSmallTask('banner5',0.05,'ads')">কাজটা করো</button></div>
+      <div class="task-cat">🎮 গেমের কাজ<small>গেম খেলো, জিতলেই Claim আসবে</small></div>
+      <div class="feat"><div class="ic">🎮</div><h3>গেমে জেতো</h3><p>যেকোনো গেমে একবার জেতো</p><p><b>৳১.০০</b> · দিনে একবারই</p><p class="chip">⭐ বেশি আয় · ✅ চালু</p><button class="bigbtn task-btn" data-task="gamewin" onclick="doSmallTask('gamewin',1,'fun')">কাজটা করো</button></div>
       <div class="feat"><div class="ic">🧠</div><h3>কুইজ শেষ করো</h3><p>কুইজ গেম খেলো</p><p><b>৳০.৩০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="quiz" onclick="doSmallTask('quiz',0.30,'fun')">কাজটা করো</button></div>
       <div class="feat"><div class="ic">🎡</div><h3>স্পিন করো</h3><p>স্পিনে আগে বিজ্ঞাপন আসবে</p><p><b>৳০.২০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="spin" onclick="doSmallTask('spin',0.20,'fun')">কাজটা করো</button></div>
       <div class="feat"><div class="ic">🎲</div><h3>লুডু খেলো</h3><p>কম্পিউটারের সাথে লুডু</p><p><b>৳০.৫০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="ludo" onclick="doSmallTask('ludo',0.50,'fun')">কাজটা করো</button></div>
       <div class="feat"><div class="ic">🐍</div><h3>সাপ গেম খেলো</h3><p>সাপ গেমে খেলো</p><p><b>৳০.৩০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="snake" onclick="doSmallTask('snake',0.30,'fun')">কাজটা করো</button></div>
-      <div class="feat"><div class="ic">📤</div><h3>সাইট শেয়ার করো</h3><p>বন্ধুদের কাছে সাইট পাঠাও</p><p><b>৳০.২০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="share" onclick="doSmallTask('share',0.20,'share')">কাজটা করো</button></div>
-      <div class="feat"><div class="ic">🏠</div><h3>হোম পেজ দেখো</h3><p>সাইটের হোম পেজ ঘুরে দেখো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="visit" onclick="doSmallTask('visit',0.10,'home')">কাজটা করো</button></div>
-      <div class="feat"><div class="ic">📜</div><h3>নিয়ম পড়ো</h3><p>সাইটের নিয়মগুলো পড়ো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="rules" onclick="doSmallTask('rules',0.10,'rules')">কাজটা করো</button></div>
-      <div class="feat"><div class="ic">👤</div><h3>প্রোফাইল ঠিক করো</h3><p>নামসহ প্রোফাইল ঠিক আছে কিনা দেখো</p><p><b>৳০.৫০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="profile" onclick="doSmallTask('profile',0.50,'home')">কাজটা করো</button></div>
-      <div class="feat"><div class="ic">💳</div><h3>বিকাশ নম্বর বসাও</h3><p>ওয়ালেটে বিকাশ নম্বর বসাও</p><p><b>৳০.৫০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="bkash" onclick="doSmallTask('bkash',0.50,'wallet')">কাজটা করো</button></div>
-      <div class="feat"><div class="ic">👥</div><h3>রেফারেল লিংক শেয়ার</h3><p>তোমার লিংক বন্ধুকে পাঠাও (বোনাস আলাদা নিয়মে)</p><p><b>৳০.২০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="refshare" onclick="doSmallTask('refshare',0.20,'refshare')">কাজটা করো</button></div>
       <div class="feat"><div class="ic">🃏</div><h3>মেমোরি গেম</h3><p>জোড়া মেলানোর গেম খেলো</p><p><b>৳০.৩০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="memory" onclick="doSmallTask('memory',0.30,'fun')">কাজটা করো</button></div>
       <div class="feat"><div class="ic">🔢</div><h3>2048 খেলো</h3><p>2048 গেমে স্কোর তোলো</p><p><b>৳০.৪০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="game2048" onclick="doSmallTask('game2048',0.40,'fun')">কাজটা করো</button></div>
       <div class="feat"><div class="ic">⚡</div><h3>রিঅ্যাকশন গেম</h3><p>তাড়াতাড়ি ট্যাপ করো</p><p><b>৳০.২০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="reaction" onclick="doSmallTask('reaction',0.20,'fun')">কাজটা করো</button></div>
@@ -526,6 +438,16 @@ footer{max-width:720px;margin:8px auto 0;border-top:1px solid rgba(245,197,66,.1
       <div class="feat"><div class="ic">🔢</div><h3>সংখ্যা ধরো</h3><p>১–১০ সংখ্যা ধরো</p><p><b>৳০.২০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="guess" onclick="doSmallTask('guess',0.20,'fun')">কাজটা করো</button></div>
       <div class="feat"><div class="ic">🎨</div><h3>রঙ মেলাও</h3><p>রঙ মেলানোর গেম খেলো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="color" onclick="doSmallTask('color',0.10,'fun')">কাজটা করো</button></div>
       <div class="feat"><div class="ic">❌</div><h3>টিক-ট্যাক-টো</h3><p>কম্পিউটারের সাথে খেলো</p><p><b>৳০.২০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="tictac" onclick="doSmallTask('tictac',0.20,'fun')">কাজটা করো</button></div>
+      <div class="task-cat">📅 প্রতিদিনের অন্য কাজ<small>ছোট ছোট কাজ, প্রতিটা দিনে একবার</small></div>
+      <div class="feat"><div class="ic">📅</div><h3>প্রতিদিন চেক-ইন</h3><p>আজকের চেক-ইন করো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" id="checkin-btn" data-task="checkin" onclick="doSmallTask('checkin',0.10,'')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">📤</div><h3>সাইট শেয়ার করো</h3><p>বন্ধুদের কাছে সাইট পাঠাও</p><p><b>৳০.২০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="share" onclick="doSmallTask('share',0.20,'share')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🏠</div><h3>হোম পেজ দেখো</h3><p>সাইটের হোম পেজ ঘুরে দেখো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="visit" onclick="doSmallTask('visit',0.10,'home')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">📜</div><h3>নিয়ম পড়ো</h3><p>সাইটের নিয়মগুলো পড়ো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="rules" onclick="doSmallTask('rules',0.10,'rules')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">👤</div><h3>প্রোফাইল ঠিক করো</h3><p>নামসহ প্রোফাইল ঠিক আছে কিনা দেখো</p><p><b>৳০.৫০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="profile" onclick="doSmallTask('profile',0.50,'home')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">💳</div><h3>বিকাশ নম্বর বসাও</h3><p>ওয়ালেটে বিকাশ নম্বর বসাও</p><p><b>৳০.৫০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="bkash" onclick="doSmallTask('bkash',0.50,'wallet')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">👥</div><h3>রেফারেল লিংক শেয়ার</h3><p>তোমার লিংক বন্ধুকে পাঠাও (বোনাস আলাদা নিয়মে)</p><p><b>৳০.২০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="refshare" onclick="doSmallTask('refshare',0.20,'refshare')">কাজটা করো</button></div>
+      <div class="task-cat">⭐ বড় কাজ<small>শীঘ্রই আসছে</small></div>
+      <div class="feat"><div class="ic">✍️</div><h3>সাইনআপ / রেজিস্ট্রেশন কাজ</h3><p>অন্য সাইটে সাইনআপ করলে</p><p><b>৳২.০০</b> · দিনে একবারই</p><p class="chip">⭐ বেশি আয় · শীঘ্রই আসছে</p><button class="ghost" disabled>শীঘ্রই আসছে</button></div>
       <div class="feat"><div class="ic">📝</div><h3>সার্ভে / মতামত</h3><p>মতামত দিয়ে আয়</p><p><b>৳১.০০</b> · দিনে একবারই</p><p class="chip">শীঘ্রই আসছে</p><button class="ghost" disabled>শীঘ্রই আসছে</button></div>
       <div class="feat"><div class="ic">📱</div><h3>অ্যাপ ইনস্টল</h3><p>অ্যাপ ইনস্টল করে আয়</p><p><b>৳২.০০</b> · দিনে একবারই</p><p class="chip">শীঘ্রই আসছে</p><button class="ghost" disabled>শীঘ্রই আসছে</button></div>
       <div class="feat"><div class="ic">🌐</div><h3>ওয়েবসাইট ভিজিট</h3><p>যাচাই করা ভিজিট</p><p><b>৳০.৫০</b> · দিনে একবারই</p><p class="chip">শীঘ্রই আসছে</p><button class="ghost" disabled>শীঘ্রই আসছে</button></div>
@@ -1138,7 +1060,7 @@ function openTaskRunner(id, amount, title, seconds){
   };
   tick();
   clearInterval(runnerTimer);
-  runnerTimer = setInterval(() => { left--; tick(); if(left < 0) clearInterval(runnerTimer); }, 1000);
+  runnerTimer = setInterval(() => { if(document.hidden){ $('runner-msg').textContent='⏸️ স্ক্রিনে ফিরে আসো, বিজ্ঞাপন না দেখলে টাইমার চলবে না।'; return; } left--; tick(); if(left < 0) clearInterval(runnerTimer); }, 1000);
 }
 function closeTaskRunner(){
   clearInterval(runnerTimer);
@@ -1159,7 +1081,7 @@ async function doSmallTask(id, amount, target){
   taskMark('Started', id); renderTaskButtons();
   const card = document.querySelector('.task-btn[data-task="' + id + '"]');
   const title = card && card.closest('.feat') ? card.closest('.feat').querySelector('h3').textContent : 'কাজ';
-  if(id === 'video'){
+  if(id.startsWith('video')){ currentVideoTask={id:id,amount:amount};
     show('ads');
     msg('🎬 ভিডিওটা পুরো দেখো, শেষ হলে নিচে ✅ Claim বাটন আসবে।');
     setTimeout(() => watchRewarded(), 400);
@@ -1181,7 +1103,7 @@ async function doSmallTask(id, amount, target){
     try{ if(navigator.share) await navigator.share({title:'easy Earn', text:'কাজ করো, আয় করো, এগিয়ে যাও!', url}); else await navigator.clipboard.writeText(url); }catch(e){}
   }
   if(target === 'refshare') copyRef();
-  const seconds = id === 'banner' ? 15 : id === 'checkin' ? 5 : 8;
+  const seconds = id.startsWith('banner') ? 15 : id === 'checkin' ? 5 : 8;
   openTaskRunner(id, amount, title, seconds);
 }
 
@@ -1191,14 +1113,14 @@ async function dailyCheckin(){
   await submitClaim('checkin', 0.10);
 }
 
-let videoClaimReady = false, videoTimer = null;
+let videoClaimReady = false, videoTimer = null, currentVideoTask = {id:'video',amount:0.20};
 function tryAutoplayVideoAds(){
   document.querySelectorAll('#video-ad-box video').forEach(v => {
     try{ v.muted = true; v.setAttribute('muted',''); v.setAttribute('playsinline',''); v.autoplay = true; const pr = v.play(); if(pr && pr.catch) pr.catch(()=>{}); }catch(e){}
   });
 }
 async function watchRewarded(){
-  if(taskSet('Done').has('video')){ msg('ভিডিওর কাজটা আজ করা হয়েছে ✅ বাকি কাজগুলো করো, কাল আবার ভিডিও দেখা যাবে।'); return; }
+  if(taskSet('Done').has(currentVideoTask.id)){ msg('এই ভিডিওর কাজটা আজ করা হয়েছে ✅ বাকি ভিডিওগুলো করো, কাল আবার করা যাবে।'); return; } $('claim-video-btn').textContent='✅ Claim — '+taka(currentVideoTask.amount);
   $('video-ad-box').scrollIntoView({behavior:'smooth'});
   tryAutoplayVideoAds();
   if(window.AmanahAds && AmanahAds.showRewarded){
@@ -1217,6 +1139,8 @@ function startVideoWatchTimer(){
   $('watch-timer').textContent = '📺 উপরের ভিডিও বিজ্ঞাপনটা দেখো… আর ' + bnNum(left) + ' সেকেন্ড';
   clearInterval(videoTimer);
   videoTimer = setInterval(() => {
+    const r=$('video-ad-box').getBoundingClientRect();
+    if(document.hidden || r.bottom < 0 || r.top > innerHeight){ $('watch-timer').textContent='⏸️ ভিডিওটা স্ক্রিনে রাখো, না হলে টাইমার চলবে না।'; return; }
     left--; tryAutoplayVideoAds();
     if(left > 0){ $('watch-timer').textContent = '📺 উপরের ভিডিও বিজ্ঞাপনটা দেখো… আর ' + bnNum(left) + ' সেকেন্ড'; return; }
     clearInterval(videoTimer);
@@ -1230,7 +1154,7 @@ async function claimVideoReward(){
   videoClaimReady = false;
   $('claim-video-btn').classList.add('hide');
   $('watch-timer').textContent = '';
-  const ok = await submitClaim('task-video', 2, true);
+  const ok = await submitClaim('task-'+currentVideoTask.id, currentVideoTask.amount, true);
   if(ok) claimNow();
 }
 
