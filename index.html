@@ -408,6 +408,101 @@ footer{max-width:720px;margin:8px auto 0;border-top:1px solid rgba(245,197,66,.1
     <div class="adbox" style="text-align:center"><script>atOptions={'key':'608eac5fafc7b4fb56a715154994566a','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync="false" src="https://brijmohan.org/22/608eac5fafc7b4fb56a715154994566a"></script></div>
     <div class="card" style="text-align:center"><h2>🎁 স্পনসর অফার</h2><p class="muted">নতুন অফার দেখতে নিচের বাটনে চাপ দাও</p><a class="bigbtn" style="display:inline-block;text-decoration:none" href="https://asiaso.org/4/b696c4403bbfdccd3deb274018bb1235" target="_blank" rel="noopener noreferrer">▶ অফার দেখো</a></div>
     <div class="feats">
+      <div class="feat"><div class="ic">🎬</div><h3>ভিডিও, সাইনআপ আর গেমে বেশি আয়</h3><p>যে কাজে আয় বেশি, সেখানে পুরস্কারও বেশি। ১০০টা ব্যানার দেখলে ৳০.২০।</p></div>
+      <div class="feat"><div class="ic">👛</div><h3>নিজের ওয়ালেট</h3><p>কাজ/গেম শেষ হলে <b>Claim</b> বাটন আসবে, Claim চাপলেই টাকা ওয়ালেটে যোগ হয়ে My Balance-এ দেখা যাবে।</p></div>
+      <div class="feat"><div class="ic">💸</div><h3>৭ দিন পর টাকা তোলা</h3><p>অ্যাকাউন্ট খোলার ৭ দিনের আগে টাকা তোলা যাবে না। মালিক আগে কোম্পানি থেকে টাকা পাবেন, তারপর ব্যালেন্স ছাড়বেন — <b>পরিশোধে ৭–১৫ দিন লাগতে পারে</b>। তোলা-যাবে ব্যালেন্স ৳৫০ হলেই অনুরোধ পাঠাও।</p></div>
+      <div class="feat"><div class="ic">📅</div><h3>প্রতিটা কাজ দিনে একবারই</h3><p>অনেকগুলো ছোট কাজ আছে, প্রতিটা দিনে একবারই করা যাবে। অল্প অল্প করে জমবে, তাই ৳৫০ জমতে একটু সময় লাগবে।</p></div>
+      <div class="feat"><div class="ic">📱</div><h3>এক ফোনে এক অ্যাকাউন্ট</h3><p>একটা ফোনে শুধু একটা অ্যাকাউন্টই খোলা যাবে। একই ফোনে আরেকটা অ্যাকাউন্ট খুলতে গেলে সতর্কবার্তা আসবে।</p></div>
+      <div class="feat"><div class="ic">👥</div><h3>রেফারে ৳১ বোনাস</h3><p>বন্ধু শুধু অ্যাকাউন্ট খুললেই বোনাস নয়। বন্ধু অ্যাক্টিভ থেকে কাজ করে <b>টাকা উইথড্র করলে তবেই</b> তুমি ৳১ পাবে, এর আগে নয়।</p></div>
+    </div>
+
+    <div class="card" id="authcard" style="margin-top:30px">
+      <h2 id="auth-title">লগইন করো</h2>
+      <p class="sub" id="auth-sub">তোমার ইমেইল আর পাসওয়ার্ড দিয়ে ঢোকো।</p>
+      <div class="tabs">
+        <button id="tab-login" class="on" onclick="setAuth(false)">লগইন</button>
+        <button id="tab-signup" onclick="setAuth(true)">রেজিস্ট্রেশন</button>
+      </div>
+      <div id="name-wrap" class="hide"><label for="name">তোমার নাম</label><input id="name" placeholder="যেমন: রাহিম উদ্দিন"></div>
+      <div id="phone-wrap" class="hide"><label for="phone">মোবাইল নম্বর (অবশ্যই দিতে হবে)</label><input id="phone" type="tel" placeholder="01XXXXXXXXX" inputmode="numeric" maxlength="14" autocomplete="tel"><p class="muted" style="margin-top:6px">⚠️ <b>এক নম্বরে এক অ্যাকাউন্ট।</b> যে নম্বর দিয়ে একবার অ্যাকাউন্ট খুলবে, সেই নম্বর দিয়ে আর অ্যাকাউন্ট খোলা যাবে না।</p></div>
+      <label for="email">ইমেইল</label>
+      <input id="email" type="email" placeholder="তোমার ইমেইল লেখো" autocomplete="email">
+      <label for="password">পাসওয়ার্ড</label>
+      <input id="password" type="password" placeholder="পাসওয়ার্ড লেখো" autocomplete="current-password">
+      <div id="ref-wrap" class="hide"><label for="refcode">রেফারেল কোড (যদি থাকে)</label><input id="refcode" placeholder="বন্ধুর কোড থাকলে বসাও"><p class="muted" style="margin-top:6px">বন্ধুর কোডে যোগ দিলে বন্ধু ৳১ পাবে শুধু তুমি অ্যাক্টিভ থেকে টাকা উইথড্র করার পর, এর আগে নয়।</p></div>
+      <div id="device-warning" class="hide" style="margin:14px 0;padding:14px;border:1px solid #f5c542;border-radius:12px;background:#2a2103;color:#ffe9a8;font-weight:700">⚠️ এক ফোনে শুধু একটা অ্যাকাউন্টই খোলা যাবে। এই ফোনে আগে একটা অ্যাকাউন্ট ব্যবহার হয়েছে; নতুন অ্যাকাউন্ট না খুলে আগের অ্যাকাউন্টেই লগইন করো।</div>
+      <p class="muted" style="margin-top:10px">⚠️ নিয়ম: <b>এক ফোনে এক অ্যাকাউন্ট</b>। একই ফোনে দ্বিতীয় অ্যাকাউন্ট খোলা যাবে না।</p>
+      <button id="auth-btn" class="bigbtn" onclick="doAuth()">লগইন করো ➜</button>
+      <button class="ghost" onclick="toggleAuth()" id="auth-toggle">অ্যাকাউন্ট নেই? রেজিস্ট্রেশন করো</button>
+    </div>
+
+  <div class="adbox" style="min-height:250px"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="504122950" data-format="Video" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div><ins data-hz-slot="pk_live_94137ebcf2695aa4c8545781"></ins></div></section>
+
+  <!-- ===== DASHBOARD ===== -->
+  <section id="view-home" class="hide">
+    <div class="welcome">স্বাগতম, <span id="uname"></span> 👋</div>
+    <p class="muted" style="margin-bottom:16px">বিজ্ঞাপন দেখে আয় করো। কাজ/গেম শেষ হলে Claim বাটন আসবে, Claim চাপলেই টাকা তোমার ওয়ালেটে যোগ হবে।</p>
+    <div class="bigbal"><div class="ic">💰</div><div class="lbl">My Balance</div><div class="amt" id="total-balance">৳0</div><div class="hint">কাজ/গেম শেষে Claim চাপলেই টাকা এখানে যোগ হয়</div><div class="grid"><div>👛 ওয়ালেটে আছে<b id="total-pending">৳0</b></div><div>👛 তোলা যাবে<b id="total-available">৳0</b></div></div></div>
+    <div class="bal">
+      <div class="balcard"><div class="ic">👛</div><div class="lbl">ওয়ালেট ব্যালেন্স</div><div class="amt" id="pending">৳0</div><div class="hint">সরাসরি যোগ হয়</div></div>
+      <div class="balcard main"><div class="ic">💰</div><div class="lbl">তোলা যাবে</div><div class="amt" id="available">৳0</div><div class="hint">বিকাশে তোলো</div></div>
+    </div>
+    <div class="card">
+      <h2>🎬 আজকের আয় শুরু করো</h2>
+      <div class="ratebox">
+        <div class="rate"><div class="big">🎬</div><div class="small">ভিডিও দেখে বেশি আয়</div></div>
+        <div class="rate"><div class="big" id="today-count">০টা</div><div class="small">আজকের করা কাজ</div></div>
+        <div class="rate"><div class="big">৳১</div><div class="small">রেফার বোনাস, বন্ধু উইথড্র করলে</div></div>
+        <div class="rate"><div class="big">৳৫০</div><div class="small">সর্বনিম্ন তোলা · জমতে সময় লাগবে</div></div>
+      </div>
+      <p class="sub">প্রতিটা কাজ দিনে একবারই করা যাবে, অল্প অল্প করে জমবে বলে ৳৫০ জমতে একটু সময় লাগবে। কাজ শেষ হলে <b>Claim</b> বাটন আসবে, Claim চাপলেই টাকা ওয়ালেটে যোগ হবে। <small>টাকা তোলার আগে ছোট্ট অ্যাডমিন যাচাই হবে।</small></p>
+      <button class="bigbtn" onclick="show('tasks')">🧩 সব কাজ দেখো, ইচ্ছেমতো আয় করো</button>
+      <button class="ghost" onclick="show('ads')">▶️ বিজ্ঞাপন দেখে আয় করো</button>
+      <button class="ghost" onclick="show('fun')">🎲 টাইম পাস — গেম খেলো, টাকা জমাও</button>
+      <button class="ghost" onclick="show('wallet')">💸 টাকা তুলতে যাও</button>
+    </div>
+    <p class="adlabel">— বিজ্ঞাপন —</p>
+    <div class="adbox"><ins class="hz-ad" data-hz-slot="pk_live_f261264224a0331c5baa2e68" style="display:block"></ins></div>
+    <div class="adbox"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="840120606" data-format="Display" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="125x125,180x150,200x200,250x250,300x250,300x300,336x280" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+    <div class="adbox" style="overflow-x:auto;text-align:center"><script>atOptions={'key':'8b3bb0d90f459b3abf8a87e8e3a5c282','format':'iframe','height':90,'width':728,'params':{}};</script><script data-cfasync="false" src="https://brijmohan.org/22/8b3bb0d90f459b3abf8a87e8e3a5c282"></script></div>
+    <div class="card"><h2>🧾 সাম্প্রতিক লেনদেন</h2><div id="txlist"><p class="muted">এখনো কিছু নেই। বিজ্ঞাপন দেখে প্রথম আয় করো!</p></div></div>
+  </section>
+
+  <!-- ===== ADS ===== -->
+  <section id="view-ads" class="hide">
+    <div class="card" style="text-align:center">
+      <div style="font-size:52px">🎬</div>
+      <h2 style="font-size:27px">বিজ্ঞাপন দেখো, আয় করো</h2>
+      <div class="ratebox">
+        <div class="rate"><div class="big">🎬</div><div class="small">ভিডিও বিজ্ঞাপনে বেশি আয়</div></div>
+        <div class="rate"><div class="big" id="today-count2">০টা</div><div class="small">আজকের করা কাজ</div></div>
+      </div>
+      <p class="sub">নিচের বাটনে চাপ দিয়ে <b>পুরো ভিডিও</b> দেখো। শেষ হলেই <b>Claim</b> বাটন আসবে, Claim চাপলেই টাকা তোমার ওয়ালেটে যোগ হবে। একটা কাজ আজ হয়ে গেলে ওটা কাল আবার করা যাবে, বাকি কাজগুলো আজই করা যাবে।</p>
+      <button class="bigbtn" id="watch-btn" onclick="watchRewarded()">▶️ ভিডিও দেখো, আয় করো</button>
+      <div id="video-ad-box" style="margin-top:16px">
+        <p class="adlabel">— 🎬 ভিডিও বিজ্ঞাপন (শব্দ ছাড়া নিজে চলবে) —</p>
+        <div class="adbox" style="min-height:250px"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="504122950" data-format="Video" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+        <div class="adbox" style="min-height:250px"><ins data-hz-slot="pk_live_94137ebcf2695aa4c8545781"></ins></div>
+      </div>
+      <p class="muted" id="watch-timer" style="margin-top:10px"></p>
+      <button class="bigbtn hide" id="claim-video-btn" onclick="claimVideoReward()">✅ Claim — ৳0.20</button>
+      <p class="muted" style="margin-top:10px">বিজ্ঞাপন না এলে একটু পরে আবার চেষ্টা করো।</p>
+      <div id="ad-pending" class="hide" style="margin-top:14px;padding:14px;border:1px solid #f5c542;border-radius:12px;background:#2a2103;color:#ffe9a8;font-weight:700">⏳ বিজ্ঞাপন অনুমোদনের অপেক্ষায় আছে। অনুমোদন হলেই এখানে বিজ্ঞাপন চলবে, একটু ধৈর্য ধরো।</div>
+    </div>
+    <p class="adlabel">— স্পনসর বিজ্ঞাপন —</p>
+
+    <div class="card" style="text-align:center"><h2>🎁 স্পনসর অফার</h2><p class="muted">নতুন অফার দেখতে নিচের বাটনে চাপ দাও</p><a class="bigbtn" style="display:inline-block;text-decoration:none" href="https://asiaso.org/4/b696c4403bbfdccd3deb274018bb1235" target="_blank" rel="noopener noreferrer">▶ অফার দেখো</a></div>
+    <div class="adbox"><div data-amanah-ad data-size="MEDIUM_RECTANGLE"></div></div>
+    <div class="adbox"><ins class="hz-ad" data-hz-slot="pk_live_f261264224a0331c5baa2e68" style="display:block"></ins></div>
+    <div class="adbox"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="840120606" data-format="Display" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="125x125,180x150,200x200,250x250,300x250,300x300,336x280" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+    <div class="card"><h2>🏆 আমার পুরস্কারের দাবি</h2><div id="claimlist"><p class="muted">এখনো কিছু নেই</p></div></div>
+  </section>
+
+  <!-- ===== TASKS ===== -->
+  <section id="view-tasks" class="hide">
+    <div class="welcome">🧩 সব কাজ</div>
+    <p class="muted" style="margin-bottom:16px"><b>সহজ হিসাব:</b> ১) <b>▶ Start</b> চাপো &nbsp; ২) বিজ্ঞাপন/টাইমার শেষ করো &nbsp; ৩) <b>✅ Claim</b> চাপো — টাকা সাথে সাথে উপরে <b>My Balance</b>-এ যোগ হবে। প্রতিটা কাজ দিনে একবার।</p>
+    <div class="feats">
       <div class="task-cat">🎬 ভিডিও ও বিজ্ঞাপন কাজ<small>ভিডিও পুরো দেখো, স্ক্রিন ছেড়ে গেলে টাইমার থামবে</small></div>
       <div class="feat"><div class="ic">🎬</div><h3>ভিডিও বিজ্ঞাপন ১</h3><p>পুরো ভিডিও বিজ্ঞাপন দেখো</p><p><b>৳০.২০</b> · দিনে একবারই</p><p class="chip">⭐ বেশি আয় · ✅ চালু</p><button class="bigbtn task-btn" data-task="video" onclick="doSmallTask('video',0.20,'ads')">কাজটা করো</button></div>
       <div class="feat"><div class="ic">🎬</div><h3>ভিডিও বিজ্ঞাপন 2</h3><p>পুরো ভিডিও বিজ্ঞাপন দেখো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="video2" onclick="doSmallTask('video2',0.10,'ads')">কাজটা করো</button></div>
