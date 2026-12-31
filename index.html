@@ -448,6 +448,13 @@ footer{max-width:720px;margin:8px auto 0;border-top:1px solid rgba(245,197,66,.1
   <!-- ===== DASHBOARD ===== -->
   <section id="view-home" class="hide">
     <button class="ghost" type="button" onclick="goBack()" style="width:auto;padding:12px 18px;font-size:18px;margin-bottom:12px">← ফিরে যাও</button>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px">
+      <button class="bigbtn" style="font-size:22px;padding:22px 8px" onclick="doSmallTask('video',0.10,'ads')">🎬 ভিডিও দেখো</button>
+      <button class="bigbtn" style="font-size:22px;padding:22px 8px" onclick="document.getElementById('spin-sec').scrollIntoView({behavior:'smooth'})">🎡 স্পিন</button>
+      <button class="bigbtn" style="font-size:22px;padding:22px 8px" onclick="document.getElementById('quiz-sec').scrollIntoView({behavior:'smooth'})">🧠 কুইজ</button>
+      <button class="bigbtn" style="font-size:22px;padding:22px 8px" onclick="document.getElementById('offer-sec').scrollIntoView({behavior:'smooth'})">🎁 অফার</button>
+    </div>
+    
     <div class="welcome">স্বাগতম, <span id="uname"></span> 👋</div>
     <p class="muted" style="margin-bottom:16px">বিজ্ঞাপন দেখে আয় করো। কাজ/গেম শেষ হলে Claim বাটন আসবে, Claim চাপলেই টাকা তোমার ওয়ালেটে যোগ হবে।</p>
     <div class="bigbal"><div class="ic">💰</div><div class="lbl">My Balance</div><div class="amt" id="total-balance">৳0</div><div class="hint">কাজ/গেম শেষে Claim চাপলেই টাকা এখানে যোগ হয়</div><div class="grid"><div>👛 ওয়ালেটে আছে<b id="total-pending">৳0</b></div><div>👛 তোলা যাবে<b id="total-available">৳0</b></div></div></div>
@@ -475,14 +482,14 @@ footer{max-width:720px;margin:8px auto 0;border-top:1px solid rgba(245,197,66,.1
     <div class="adbox" style="overflow-x:auto;text-align:center"><script>atOptions={'key':'8b3bb0d90f459b3abf8a87e8e3a5c282','format':'iframe','height':90,'width':728,'params':{}};</script><script data-cfasync="false" src="https://brijmohan.org/22/8b3bb0d90f459b3abf8a87e8e3a5c282"></script></div>
     <div class="welcome" style="margin-top:18px">🎮 এখানেই খেলো, এখানেই আয়</div><div class="funbalance">💰 গেম থেকে আয় (ওয়ালেটে): <span id="fun-taka">৳০.০০</span></div>
     <div class="card" style="text-align:center;padding:28px 18px"><div style="font-size:64px">🎬</div><h2 style="font-size:30px">১. ভিডিও দেখে ইনকাম</h2><p style="font-size:22px"><b>প্রতিবার ৳০.১০</b> · আনলিমিটেড (এড আসা পর্যন্ত)</p><div class="adbox" style="text-align:center;overflow-x:auto"><script>atOptions={'key':'608eac5fafc7b4fb56a715154994566a','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync="false" src="https://brijmohan.org/22/608eac5fafc7b4fb56a715154994566a"></script></div><button class="bigbtn task-btn" data-task="video" style="font-size:24px;padding:20px" onclick="doSmallTask('video',0.10,'ads')">▶ ভিডিও দেখো</button></div>
-    <h2 style="text-align:center;font-size:28px">২. 🎡 স্পিন গেম</h2><div class="card"><h2>🎡 স্পিন করে টাকা নাও</h2>
+    <h2 id="spin-sec" style="text-align:center;font-size:28px">২. 🎡 স্পিন গেম</h2><div class="card"><h2>🎡 স্পিন করে টাকা নাও</h2>
       <p class="sub">দিনে ৫ বার স্পিন করা যাবে, প্রতিবার ৳০.০১–৳০.১০ Claim চাপলেই ওয়ালেটে যোগ হবে। স্পিন করলেই আগে একটা বিজ্ঞাপন আসবে, তারপর স্পিন হবে।</p>
       <div class="wheelwrap"><div id="wheel">🎡<br>স্পিন</div></div>
       <p class="muted" id="spin-msg" style="text-align:center"></p>
       <div class="adbox" style="text-align:center;overflow-x:auto"><script>atOptions={'key':'608eac5fafc7b4fb56a715154994566a','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync="false" src="https://brijmohan.org/22/608eac5fafc7b4fb56a715154994566a"></script></div><div class="adbox" style="text-align:center;overflow-x:auto"><script>atOptions={'key':'e2bd84486d788ad7a27ffa5b017bf9a5','format':'iframe','height':60,'width':468,'params':{}};</script><script data-cfasync="false" src="https://brijmohan.org/22/e2bd84486d788ad7a27ffa5b017bf9a5"></script></div><button class="bigbtn" id="spin-btn" onclick="spinWheel()">🎡 স্পিন করো</button>
     </div>
     
-    <h2 style="text-align:center;font-size:28px">৩. 🧠 কুইজ গেম</h2><div class="card"><h2>🧠 কুইজ গেম</h2>
+    <h2 id="quiz-sec" style="text-align:center;font-size:28px">৩. 🧠 কুইজ গেম</h2><div class="card"><h2>🧠 কুইজ গেম</h2>
       <p class="muted" id="quiz-progress"></p>
       <p class="funbig" id="quiz-q"></p>
       <div id="quiz-opts"></div>
@@ -490,7 +497,7 @@ footer{max-width:720px;margin:8px auto 0;border-top:1px solid rgba(245,197,66,.1
       <div class="adbox" style="text-align:center;overflow-x:auto"><script>atOptions={'key':'608eac5fafc7b4fb56a715154994566a','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync="false" src="https://brijmohan.org/22/608eac5fafc7b4fb56a715154994566a"></script></div><button class="bigbtn" id="quiz-next" onclick="nextQuiz()">পরের প্রশ্ন ➜</button>
     </div>
     
-    <div class="card" style="text-align:center;padding:24px 18px"><div style="font-size:48px">🎁</div><h2 style="font-size:28px">৪. ডাইরেক্ট লিংক অফার</h2><p class="muted">অফারগুলো দেখো</p><a class="bigbtn" style="display:block;margin:10px 0;font-size:20px;padding:16px" href="https://asiafilm.org/4/4ab460e182ddbd26050e662c4d23afc4" target="_blank" rel="nofollow noopener">🎁 স্পনসর অফার ১</a><a class="bigbtn" style="display:block;margin:10px 0;font-size:20px;padding:16px" href="https://full-measure.org/4/91fbb1dd73985e15198633dcb2d328aa" target="_blank" rel="nofollow noopener">🎁 স্পনসর অফার ২</a><a class="bigbtn" style="display:block;margin:10px 0;font-size:20px;padding:16px" href="https://asiafilm.org/4/c9c432fbbea643e403436b81f3dad368" target="_blank" rel="nofollow noopener">🎁 স্পনসর অফার ৩</a><a class="bigbtn" style="display:block;margin:10px 0;font-size:20px;padding:16px" href="https://asiafilm.org/4/7c0e4dc2213d31f0fdd1f1a2ec279dd5" target="_blank" rel="nofollow noopener">🎁 স্পনসর অফার ৪</a><a class="bigbtn" style="display:block;margin:10px 0;font-size:20px;padding:16px" href="https://asiafilm.org/4/47b9821631cb2659088a50fcb6f4688d" target="_blank" rel="nofollow noopener">🎁 স্পনসর অফার ৫</a></div>
+    <div class="card" style="text-align:center;padding:24px 18px"><div style="font-size:48px">🎁</div><h2 id="offer-sec" style="font-size:28px">৪. ডাইরেক্ট লিংক অফার</h2><p class="muted">অফারগুলো দেখো</p><a class="bigbtn" style="display:block;margin:10px 0;font-size:20px;padding:16px" href="https://asiafilm.org/4/4ab460e182ddbd26050e662c4d23afc4" target="_blank" rel="nofollow noopener">🎁 স্পনসর অফার ১</a><a class="bigbtn" style="display:block;margin:10px 0;font-size:20px;padding:16px" href="https://full-measure.org/4/91fbb1dd73985e15198633dcb2d328aa" target="_blank" rel="nofollow noopener">🎁 স্পনসর অফার ২</a><a class="bigbtn" style="display:block;margin:10px 0;font-size:20px;padding:16px" href="https://asiafilm.org/4/c9c432fbbea643e403436b81f3dad368" target="_blank" rel="nofollow noopener">🎁 স্পনসর অফার ৩</a><a class="bigbtn" style="display:block;margin:10px 0;font-size:20px;padding:16px" href="https://asiafilm.org/4/7c0e4dc2213d31f0fdd1f1a2ec279dd5" target="_blank" rel="nofollow noopener">🎁 স্পনসর অফার ৪</a><a class="bigbtn" style="display:block;margin:10px 0;font-size:20px;padding:16px" href="https://asiafilm.org/4/47b9821631cb2659088a50fcb6f4688d" target="_blank" rel="nofollow noopener">🎁 স্পনসর অফার ৫</a></div>
     <div class="card"><h2>🧾 সাম্প্রতিক লেনদেন</h2><div id="txlist"><p class="muted">এখনো কিছু নেই। বিজ্ঞাপন দেখে প্রথম আয় করো!</p></div></div>
   </section>
 
