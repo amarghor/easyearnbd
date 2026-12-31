@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://easy-earn-bd.netlify.app/sitemap.xml

@@ -1,0 +1,1817 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>easy Earn — কাজ করো, আয় করো, এগিয়ে যাও!</title>
+<meta name="description" content="easy Earn — প্রতিটা কাজ দিনে একবারই, এক ফোনে এক অ্যাকাউন্ট। ভিডিও বিজ্ঞাপন, সাইনআপ কাজ আর গেম খেলে আয় করো। ৳৫০ জমতে সময় লাগবে; সর্বনিম্ন ৳৫০ হলেই বিকাশে টাকা তোলো। রেফারে ৳১, শুধু বন্ধু অ্যাক্টিভ থেকে টাকা উইথড্র করলে।">
+<link rel="canonical" href="https://amarghor.github.io/easy-earn/">
+<meta property="og:title" content="easy Earn">
+<meta property="og:description" content="কাজ করো, আয় করো, এগিয়ে যাও!">
+<meta property="og:url" content="https://amarghor.github.io/easy-earn/">
+<meta name="kadam-verification" content="kadam82c36275b34d83f7a4d325f7251a323d" />
+<meta name="pureadz-verify" content="5Uxv8QHVBJleByhdc19IclVt">
+<meta name="adexchange-verification" content="pub-1798645358wD0Zlld7vP">
+<meta name="adexchange-site-verification" content="pub-1798645358wD0Zlld7vP">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script async src="https://amanahads.com/api/ads/serve.js" data-key="amanah_32f5e3b0ee8b4c2db5dc0c8f6bb8ee4f"></script>
+<script async src="https://cdn.pureadz.com/ad.js"></script>
+<link rel="stylesheet" href="https://cdn.adexchange.bd/sdk/live/css/adexchange-wrapper.css"><script async src="https://cdn.adexchange.bd/adexchange.js" data-publisher="pub-196" data-site="brs_c6wanubmcu4b2oruuxadmkiy" data-channel="stable" data-consent-aware="true"></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#070604;color:#f7efdb;font-family:'Hind Siliguri',system-ui,sans-serif;min-height:100vh;overflow-x:hidden;
+background-image:radial-gradient(600px 320px at 50% -80px,rgba(245,197,66,.22),transparent 70%),radial-gradient(500px 300px at 100% 40%,rgba(217,154,22,.08),transparent 70%)}
+.wrap{max-width:680px;margin:0 auto;padding:0 16px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(10,8,4,.92);backdrop-filter:blur(8px);border-bottom:1px solid #3a2f14}
+.hbar{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.logo{font-size:26px;font-weight:700;color:#f5c542;letter-spacing:.3px;line-height:1}
+.logo span{color:#fff}
+.logo small{display:block;font-size:11px;color:#cbb26a;font-weight:500;margin-top:3px;letter-spacing:0}
+.badge{border:1px solid #f5c542;color:#f5c542;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:600;white-space:nowrap}
+main{padding:20px 0 30px}
+/* hero */
+.hero{text-align:center;padding:26px 6px 8px}
+.hero .coin{font-size:54px;line-height:1;filter:drop-shadow(0 6px 18px rgba(245,197,66,.45))}
+.hero h1{font-size:40px;line-height:1.25;font-weight:700;margin:14px 0 8px}
+.hero h1 .gold{background:linear-gradient(135deg,#ffe08a,#f5c542 55%,#d99a16);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:18px;color:#e6d5a8;line-height:1.6;max-width:480px;margin:0 auto}
+.hero .cta{display:inline-block;margin-top:18px;background:linear-gradient(135deg,#ffd970,#f5c542 55%,#d99a16);color:#1a1200;font-weight:700;font-size:18px;padding:15px 34px;border-radius:999px;text-decoration:none;box-shadow:0 8px 26px rgba(245,197,66,.35)}
+.pills{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.pill{background:#171204;border:1px solid #3a2f14;color:#e6d5a8;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+/* sections */
+.sec-title{font-size:27px;font-weight:700;text-align:center;margin:34px 0 6px}
+.sec-sub{text-align:center;color:#cbb26a;font-size:16px;margin-bottom:18px;line-height:1.6}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.step{background:linear-gradient(180deg,#1a1508,#120e05);border:1px solid #3a2f14;border-radius:18px;padding:20px 12px;text-align:center}
+.step .num{width:40px;height:40px;margin:0 auto 10px;border-radius:50%;background:linear-gradient(135deg,#ffd970,#d99a16);color:#1a1200;font-weight:700;font-size:19px;display:flex;align-items:center;justify-content:center}
+.step .ic{font-size:30px}
+.step h3{font-size:18px;margin:8px 0 5px;color:#ffd970}
+.step p{font-size:14.5px;color:#d8c491;line-height:1.55}
+.feats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.feat{background:#141005;border:1px solid #3a2f14;border-radius:18px;padding:18px 16px}
+.feat .ic{font-size:30px}
+.feat h3{font-size:18px;color:#ffd970;margin:8px 0 4px}
+.feat p{font-size:14.5px;color:#d8c491;line-height:1.55}
+/* cards & forms */
+.card{background:linear-gradient(180deg,#181307,#100c04);border:1px solid #3a2f14;border-radius:20px;padding:22px 18px;margin-bottom:16px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.card h2{color:#ffd970;font-size:23px;margin-bottom:8px;line-height:1.35}
+.card .sub{color:#d8c491;font-size:15.5px;line-height:1.6;margin-bottom:14px}
+label{display:block;font-size:15px;font-weight:600;color:#e6d5a8;margin:12px 0 6px}
+input,select{width:100%;padding:15px 14px;border-radius:13px;border:1.5px solid #4a3d18;background:#0b0903;color:#fff;font-size:17px;font-family:inherit;outline:none}
+input:focus,select:focus{border-color:#f5c542;box-shadow:0 0 0 3px rgba(245,197,66,.18)}
+button{width:100%;padding:16px;border:0;border-radius:14px;background:linear-gradient(135deg,#ffd970,#f5c542 55%,#d99a16);color:#1a1200;font-weight:700;font-size:18px;font-family:inherit;cursor:pointer;margin-top:14px;box-shadow:0 6px 20px rgba(245,197,66,.28)}
+button:active{transform:scale(.99)}
+button.ghost{background:transparent;border:1.5px solid #f5c542;color:#f5c542;box-shadow:none}
+button.small{width:auto;padding:9px 16px;font-size:15px;margin:0;border-radius:10px}
+.tabs{display:flex;background:#0b0903;border:1px solid #3a2f14;border-radius:14px;padding:5px;margin-bottom:8px}
+.tabs button{flex:1;margin:0;padding:12px;font-size:17px;background:transparent;color:#cbb26a;box-shadow:none;border-radius:10px}
+.tabs button.on{background:linear-gradient(135deg,#ffd970,#d99a16);color:#1a1200}
+.msg{text-align:center;color:#ffd970;min-height:24px;margin:6px 0 12px;font-size:16px;font-weight:600;line-height:1.5}
+/* balances */
+.bal{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+.balcard{border-radius:20px;padding:22px 14px;text-align:center;border:1px solid #3a2f14;background:linear-gradient(180deg,#1a1508,#100c04)}
+.balcard.main{background:linear-gradient(150deg,#3a2a05,#171204 70%);border-color:#8a6a14}
+.balcard .ic{font-size:28px}
+.balcard .lbl{color:#e6d5a8;font-size:15px;font-weight:600;margin-top:4px}
+.balcard .amt{font-size:38px;font-weight:700;color:#ffd970;line-height:1.25;word-break:break-all}
+.balcard .hint{color:#a89468;font-size:13px;line-height:1.5}
+.bigbal{border-radius:24px;padding:26px 18px;text-align:center;border:2px solid #d99a16;background:linear-gradient(150deg,#4a3406,#171204 72%);margin-bottom:16px;box-shadow:0 10px 30px rgba(217,154,22,.25)}
+.bigbal .ic{font-size:44px}.bigbal .lbl{color:#ffe9a8;font-size:34px;font-weight:800;margin-top:4px;line-height:1.2}
+.bigbal .amt{font-size:56px;font-weight:800;color:#ffd970;line-height:1.2;word-break:break-all}
+.bigbal .hint{color:#d8c491;font-size:15px;line-height:1.6}
+.bigbal .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.bigbal .grid div{background:rgba(0,0,0,.35);border:1px solid #8a6a14;border-radius:16px;padding:14px 8px;color:#e6d5a8;font-size:14.5px;line-height:1.5}
+.bigbal .grid b{display:block;color:#ffd970;font-size:26px;word-break:break-all}
+.welcome{font-size:26px;font-weight:700;line-height:1.4;margin-bottom:6px}
+.welcome span{color:#ffd970}
+.bigbtn{font-size:20px;padding:18px}
+.row{display:flex;justify-content:space-between;gap:10px;padding:13px 0;border-bottom:1px solid #2a2210;font-size:15.5px;align-items:center;line-height:1.5}
+.row:last-child{border-bottom:0}
+.row small{color:#a89468}
+.chip{display:inline-block;background:#241a05;border:1px solid #4a3d18;color:#ffd970;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600}
+.adbox{display:flex;justify-content:center;margin:14px auto;max-width:100%;overflow:hidden;border-radius:14px}
+.adlabel{text-align:center;color:#8a7a4d;font-size:12px;margin-top:10px}
+.ratebox{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+.rate{background:#0b0903;border:1.5px solid #8a6a14;border-radius:16px;padding:16px 10px;text-align:center}
+.rate .big{font-size:30px;font-weight:700;color:#ffd970;line-height:1.3}
+.rate .small{color:#d8c491;font-size:14.5px;line-height:1.55}
+@media(max-width:360px){.ratebox{grid-template-columns:1fr}}
+.muted{color:#c9b47e;font-size:15px;line-height:1.65}
+.codebox{background:#0b0903;border:1.5px dashed #8a6a14;border-radius:16px;padding:18px;text-align:center;margin:14px 0}
+.codebox .code{font-size:36px;font-weight:700;color:#ffd970;letter-spacing:3px}
+
+/* admin panel */
+.adminstats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
+.statcard{background:linear-gradient(150deg,#2a1f05,#120e05 75%);border:1px solid #8a6a14;border-radius:18px;padding:16px 12px;text-align:center}
+.statcard .ic{font-size:26px}.statcard .lbl{color:#e6d5a8;font-size:14px;font-weight:600;margin-top:2px}
+.statcard .amt{font-size:28px;font-weight:700;color:#ffd970;line-height:1.3;word-break:break-all}
+.adminitem{background:#0b0903;border:1px solid #3a2f14;border-radius:16px;padding:16px;margin-bottom:12px}
+.adminitem:last-child{margin-bottom:0}
+.adminitem .who{font-size:18px;font-weight:700;color:#fff;line-height:1.4;word-break:break-all}
+.adminitem .meta{color:#c9b47e;font-size:14.5px;line-height:1.65;margin-top:3px;word-break:break-all}
+.paynum{font-size:30px;font-weight:700;color:#ffd970;letter-spacing:1px;text-align:center;background:#171204;border:1.5px dashed #8a6a14;border-radius:14px;padding:12px 6px;margin:12px 0;word-break:break-all}
+.payamt{font-size:26px;font-weight:700;color:#ffd970}
+.adminbtns{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+.adminbtns button{flex:1;min-width:130px;margin:0;padding:14px 10px;font-size:17px}
+.adminbtns button.copybtn{flex:1 1 100%}
+.balrow{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.balrow span{flex:1;min-width:110px;background:#171204;border:1px solid #3a2f14;border-radius:12px;padding:10px;text-align:center;color:#e6d5a8;font-size:14px;line-height:1.5}
+.balrow b{display:block;color:#ffd970;font-size:19px}
+.paidchip{background:#0d2b12;border-color:#1f6b2e;color:#7ee08f}
+footer{text-align:center;color:#8a7a4d;font-size:14px;line-height:1.7;padding:10px 16px 26px}
+footer b{color:#cbb26a}
+/* top nav (below header, sticky with it) */
+nav#topnav{position:relative;z-index:51;pointer-events:auto;background:rgba(14,11,4,.97);border-top:1px solid #3a2f14;display:flex;gap:6px;padding:8px 0 10px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+nav#topnav::-webkit-scrollbar{display:none}
+nav#topnav button{pointer-events:auto;touch-action:manipulation;background:#171204;border:1px solid #3a2f14;color:#e6d5a8;width:auto;flex:1 0 auto;min-width:70px;min-height:54px;padding:8px 8px;font-size:15px;font-weight:700;margin:0;box-shadow:none;border-radius:14px;line-height:1.3;cursor:pointer}
+nav#topnav button .ic{display:block;font-size:20px;line-height:1.2}
+nav#topnav button.on{color:#1a1200;background:linear-gradient(135deg,#ffd970,#d99a16);border-color:#ffd970}
+nav#topnav button.hide{display:none!important}
+.hide{display:none!important}
+@media(max-width:520px){
+ .hero h1{font-size:33px}.hero p{font-size:16.5px}
+ .steps{grid-template-columns:1fr;gap:10px}
+ .step{display:flex;gap:14px;text-align:left;align-items:flex-start;padding:16px}
+ .step .num{margin:0;flex:none}.step .ic{display:none}
+ .feats{grid-template-columns:1fr 1fr;gap:10px}
+ .balcard .amt{font-size:30px}
+ .sec-title{font-size:24px}
+}
+@media(max-width:360px){.feats{grid-template-columns:1fr}.bal{grid-template-columns:1fr}}
+
+/* টাইম পাস */
+.funbalance{text-align:center;font-size:20px;font-weight:700;color:#ffd970;background:#171204;border:1.5px dashed #8a6a14;border-radius:14px;padding:14px;margin:14px 0}
+.quizopt{display:block;width:100%;text-align:left;margin:8px 0;padding:15px;font-size:17px}
+.quizopt.right{background:#0d2b12!important;color:#7ee08f!important;border-color:#1f6b2e!important}
+.quizopt.wrong{background:#3a0d0d!important;color:#ff9a9a!important;border-color:#8a1f1f!important}
+.memgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}
+.memcard{aspect-ratio:1;font-size:34px;margin:0;padding:0;background:#171204;border:1px solid #8a6a14;border-radius:14px;cursor:pointer}
+.memcard.open{background:#2a1f05}.memcard.done{opacity:.45}
+.wheelwrap{text-align:center;padding:10px 0}
+#wheel{width:220px;height:220px;margin:10px auto;border-radius:50%;border:8px solid #d99a16;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;color:#1a1200;background:conic-gradient(#ffd970 0 45deg,#fff3c4 45deg 90deg,#d99a16 90deg 135deg,#ffe9a8 135deg 180deg,#ffd970 180deg 225deg,#fff3c4 225deg 270deg,#d99a16 270deg 315deg,#ffe9a8 315deg 360deg);transition:transform 3.2s cubic-bezier(.15,.9,.25,1)}
+
+/* লুডু / সাপ / টিকট্যাকটো / 2048 */
+.ludoboard{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;margin:14px 0}
+.ludocell{aspect-ratio:1;background:#241a05;border:1px solid #5a4712;border-radius:8px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;font-size:11px;color:#8a6a14;min-height:0}
+.ludocell.track{background:#171204}
+.ludocell.startyou{background:#3a0d0d;border-color:#c0392b}
+.ludocell.startcpu{background:#0d1f3a;border-color:#2e6bc0}
+.ludocell.center{background:#2a1f05;color:#ffd970;font-size:20px}
+.token{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;font-size:11px;font-weight:800;color:#fff;margin:1px}
+.token.you{background:#d63a2f;border:2px solid #ffb3ab}
+.token.cpu{background:#2e6bc0;border:2px solid #a9ccff}
+.dicebox{text-align:center;font-size:54px;line-height:1.2}
+.tokbtns{display:flex;gap:8px}.tokbtns button{flex:1}
+.tokbtns button:disabled{opacity:.4}
+#snake-canvas{display:block;margin:12px auto;background:#0d0a02;border:2px solid #8a6a14;border-radius:12px;max-width:320px;width:100%;height:auto}
+.pad{display:grid;grid-template-columns:repeat(3,64px);gap:6px;justify-content:center;margin:10px 0}
+.pad button{margin:0;padding:14px 0;font-size:20px}
+.tttgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+.tttcell{aspect-ratio:1;font-size:44px;font-weight:800;margin:0;padding:0;background:#171204;border:1.5px solid #8a6a14;border-radius:14px;color:#ffd970;cursor:pointer}
+.g2048{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0;touch-action:none}
+.g2048cell{aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;border-radius:12px;background:#241a05;color:#e6d5a8}
+.lbrow{display:flex;justify-content:space-between;padding:11px 4px;border-bottom:1px solid #3a2f14;font-size:17px}
+.funbig{font-size:21px;line-height:1.7;color:#fff}
+
+#ad-overlay{display:none;position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.92);align-items:center;justify-content:center;padding:16px}
+#ad-overlay.open{display:flex}
+.ad-overlay-box{background:#141005;border:1px solid #f5c542;border-radius:16px;max-width:360px;width:100%;padding:16px;text-align:center;max-height:92vh;overflow:auto}
+#ad-overlay-close{margin-top:12px}
+#ad-overlay-close:disabled{opacity:.5}
+/* Claim popup: কাজ/গেম/ভিডিও শেষ হলেই আসে, Claim চাপলেই টাকা ব্যালেন্সে */
+#claim-overlay{display:none;position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,.88);align-items:center;justify-content:center;padding:16px}
+#claim-overlay.open{display:flex}
+.claim-box{background:linear-gradient(160deg,#2a1f05,#141005 75%);border:2px solid #f5c542;border-radius:22px;max-width:380px;width:100%;padding:28px 22px;text-align:center;box-shadow:0 14px 44px rgba(245,197,66,.35)}
+.claim-box .claim-ic{font-size:54px;line-height:1.1}
+.claim-box h2{color:#ffd970;font-size:27px;margin:8px 0 4px;line-height:1.35}
+.claim-box .claim-label{color:#e6d5a8;font-size:16px;line-height:1.6}
+.claim-box .claim-amt{font-size:52px;font-weight:800;color:#ffd970;line-height:1.25;margin:8px 0 2px}
+.claim-box .claim-bal{color:#ffe9a8;font-size:18px;font-weight:700;line-height:1.6;margin-top:10px;background:rgba(0,0,0,.35);border:1px solid #8a6a14;border-radius:14px;padding:12px 8px}
+#claim-now-btn{font-size:24px;padding:20px;margin-top:18px}
+#claim-now-btn:disabled{opacity:.55}
+
+/* ===== Professional polish (visual layer only) ===== */
+:root{
+  --bg:#080705;--surface:#151106;--surface-2:#1b1609;--surface-3:#100d05;
+  --border:rgba(245,197,66,.20);--border-strong:rgba(245,197,66,.42);
+  --text:#fff8e6;--muted:#d8c491;--muted-2:#a89468;
+  --gold:#f5c542;--gold-2:#ffd970;--gold-3:#d99a16;
+  --radius:18px;--radius-lg:24px;
+  --shadow:0 14px 34px rgba(0,0,0,.34);
+  --shadow-gold:0 10px 28px rgba(245,197,66,.24);
+}
+html{-webkit-text-size-adjust:100%;text-rendering:optimizeLegibility}
+body{background-color:var(--bg);color:var(--text);line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:rgba(245,197,66,.85);color:#1a1200}
+.wrap{width:100%;max-width:720px;padding-left:18px;padding-right:18px}
+main{padding:22px 0 36px}
+.msg:empty{display:none}
+.msg{max-width:620px;margin-left:auto;margin-right:auto}
+
+/* Clean sticky header + navigation */
+header{background:rgba(9,8,5,.94);border-bottom:1px solid var(--border);box-shadow:0 10px 28px rgba(0,0,0,.28);backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15)}
+.hbar{min-height:66px;gap:16px;padding:11px 0}
+.logo{font-size:27px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.logo small{font-size:11.5px;font-weight:600;color:var(--muted);margin-top:4px}
+.badge{display:inline-flex;align-items:center;min-height:36px;padding:6px 13px;background:rgba(245,197,66,.08);border-color:var(--border-strong);box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+nav#topnav{gap:7px;padding:9px 0 11px;border-top-color:rgba(245,197,66,.13);scroll-padding-inline:4px}
+nav#topnav button{min-width:72px;min-height:54px;padding:8px 9px;border-color:var(--border);border-radius:14px;background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,0)),#171204;transition:transform .16s ease,border-color .16s ease,background .16s ease,color .16s ease}
+nav#topnav button.on{border-color:var(--gold-2);box-shadow:0 7px 18px rgba(245,197,66,.22)}
+nav#topnav button:focus-visible,.hero .cta:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid rgba(255,217,112,.72);outline-offset:3px}
+
+/* Hero and section rhythm */
+.hero{margin-top:4px;padding:34px 22px 28px;border:1px solid var(--border);border-radius:28px;background:radial-gradient(420px 220px at 50% -70px,rgba(245,197,66,.20),transparent 72%),linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,0)),linear-gradient(180deg,#181307,#0f0c04);box-shadow:var(--shadow)}
+.hero .coin{font-size:46px}
+.hero h1{font-size:clamp(34px,8vw,46px);letter-spacing:-.025em;margin:15px 0 10px}
+.hero p{font-size:17px;color:var(--muted);max-width:520px}
+.hero .cta{display:inline-flex;align-items:center;justify-content:center;min-height:54px;margin-top:21px;padding:14px 30px;box-shadow:var(--shadow-gold);transition:transform .16s ease,box-shadow .16s ease,filter .16s ease}
+.pills{gap:8px;margin-top:19px}
+.pill{padding:7px 12px;font-size:13.5px;line-height:1.35;background:rgba(255,255,255,.025);border-color:var(--border)}
+.sec-title{font-size:clamp(24px,6vw,30px);letter-spacing:-.02em;margin:38px 0 7px}
+.sec-sub{max-width:560px;margin:0 auto 20px;color:var(--muted);font-size:15.5px}
+
+/* Consistent cards */
+.step,.feat,.card,.balcard,.statcard,.adminitem{border-color:var(--border);box-shadow:0 10px 28px rgba(0,0,0,.24)}
+.step,.feat{border-radius:var(--radius);background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,0)),linear-gradient(180deg,var(--surface-2),var(--surface-3))}
+.step{padding:21px 15px}.feat{padding:19px 17px}
+.step h3,.feat h3{letter-spacing:-.01em}
+.card{border-radius:var(--radius-lg);padding:24px 21px;margin-bottom:18px;background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,0)),linear-gradient(180deg,#181307,#100c04);box-shadow:var(--shadow)}
+.card h2{font-size:clamp(21px,5.4vw,25px);letter-spacing:-.015em;margin-bottom:9px}
+.card .sub{color:var(--muted);margin-bottom:16px}
+.row{padding:14px 0;border-bottom-color:rgba(245,197,66,.12)}
+.chip{border-color:var(--border-strong);background:rgba(245,197,66,.07)}
+.codebox,.rate,.funbalance{border-color:var(--border-strong);background:rgba(0,0,0,.28)}
+
+/* Forms and buttons */
+label{margin:15px 0 7px;color:#f3e3b2}
+input,select{min-height:54px;padding:14px 15px;border:1px solid rgba(245,197,66,.30);border-radius:14px;background:#0b0903;transition:border-color .16s ease,box-shadow .16s ease,background .16s ease}
+input::placeholder{color:#8f7d50;opacity:1}
+input:focus,select:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(245,197,66,.16);background:#0e0b04}
+button{min-height:52px;padding:14px 18px;border-radius:14px;line-height:1.3;box-shadow:var(--shadow-gold);transition:transform .15s ease,box-shadow .15s ease,filter .15s ease,opacity .15s ease}
+button:disabled{cursor:not-allowed;opacity:.58;box-shadow:none}
+button.ghost{border-color:var(--border-strong);background:rgba(245,197,66,.045)}
+button.small{min-height:42px;padding:9px 15px;border-radius:11px}
+.bigbtn{min-height:58px}
+.tabs{gap:4px;padding:5px;border-color:var(--border);border-radius:15px;background:#0b0903}
+.tabs button{min-height:48px;border-radius:11px}
+@media(hover:hover){
+  button:not(:disabled):hover,.hero .cta:hover{filter:brightness(1.045);transform:translateY(-1px)}
+  nav#topnav button:hover{border-color:var(--border-strong)}
+  .step:hover,.feat:hover{border-color:var(--border-strong)}
+}
+
+/* Balance, wallet and admin */
+.bigbal{border:1px solid var(--border-strong);border-radius:26px;padding:28px 20px;margin-bottom:18px;background:radial-gradient(420px 210px at 50% -80px,rgba(255,217,112,.24),transparent 72%),linear-gradient(155deg,#453006,#171204 74%);box-shadow:0 16px 38px rgba(0,0,0,.34),0 10px 30px rgba(217,154,22,.18)}
+.bigbal .lbl{font-size:clamp(28px,7vw,36px);letter-spacing:-.02em}
+.bigbal .amt{font-size:clamp(44px,12vw,60px);letter-spacing:-.03em}
+.bigbal .grid{gap:11px}
+.bigbal .grid div{border-color:rgba(245,197,66,.28);border-radius:16px;padding:15px 9px}
+.balcard,.statcard{border-radius:var(--radius);background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,0)),linear-gradient(180deg,var(--surface-2),var(--surface-3))}
+.adminitem{border-radius:var(--radius);padding:17px}
+.paynum{border-color:var(--border-strong);border-radius:15px}
+.balrow span{border-color:var(--border);border-radius:13px}
+
+/* Ads stay contained without changing ad units */
+.adlabel{letter-spacing:.02em;color:var(--muted-2);margin:18px 0 8px}
+.adbox{width:100%;margin:12px auto;border:1px solid rgba(245,197,66,.13);border-radius:16px;background:rgba(255,255,255,.018)}
+.adbox iframe,.adbox ins,.adbox img,.adbox video{max-width:100%!important}
+#ad-overlay,#claim-overlay{padding:18px;background:rgba(0,0,0,.90);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.ad-overlay-box{border-color:var(--border-strong);border-radius:20px;padding:18px;box-shadow:var(--shadow)}
+.claim-box{border:1px solid var(--border-strong);border-radius:24px;padding:29px 22px;box-shadow:0 20px 52px rgba(0,0,0,.48),0 12px 38px rgba(245,197,66,.22)}
+.claim-box .claim-amt{font-size:clamp(42px,12vw,54px);letter-spacing:-.025em}
+
+/* Games */
+.memcard,.tttcell{border-color:var(--border-strong);border-radius:15px}
+.quizopt{min-height:54px;border-radius:14px}
+.lbrow{border-bottom-color:rgba(245,197,66,.13);padding:12px 3px}
+footer{max-width:720px;margin:8px auto 0;border-top:1px solid rgba(245,197,66,.13);padding:22px 18px 30px}
+
+/* Mobile */
+@media(max-width:560px){
+  .wrap{padding-left:14px;padding-right:14px}
+  main{padding-top:16px}
+  .hbar{min-height:61px;padding:10px 0}
+  .logo{font-size:24px}.logo small{font-size:10.5px}
+  .badge{min-height:34px;padding:5px 10px;font-size:12.5px}
+  nav#topnav{gap:6px;padding:8px 0 10px}
+  nav#topnav button{min-width:66px;min-height:52px;padding:7px 7px;font-size:14px;border-radius:13px}
+  nav#topnav button .ic{font-size:19px}
+  .hero{padding:29px 17px 24px;border-radius:24px}
+  .hero .coin{font-size:42px}.hero p{font-size:16px}
+  .hero .cta{width:100%;max-width:340px;padding-left:20px;padding-right:20px}
+  .pill{font-size:13px;padding:6px 10px}
+  .steps{gap:10px}.step{padding:17px}
+  .feats{grid-template-columns:1fr;gap:10px}.feat{padding:17px}
+  .card{padding:21px 17px;border-radius:21px}
+  .bigbal{padding:24px 16px;border-radius:23px}
+  .adminbtns button{min-width:0}
+}
+@media(max-width:420px){
+  .logo small{display:none}
+  .badge{font-size:12px}
+  .bal,.adminstats,.ratebox{grid-template-columns:1fr}
+  .bigbal .grid{grid-template-columns:1fr}
+  .row{align-items:flex-start}
+  .claim-box{padding:25px 18px}
+  #claim-now-btn{font-size:21px;padding:17px 14px}
+}
+@media(max-width:340px){
+  .wrap{padding-left:11px;padding-right:11px}
+  .logo{font-size:22px}.badge{display:none}
+  nav#topnav button{min-width:61px;font-size:13px}
+  .hero h1{font-size:31px}
+  .card{padding:19px 14px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+}
+
+/* ===== Human simple redesign ===== */
+#appbar{display:flex;align-items:center;gap:10px;padding:10px 0 12px}
+#back-btn{flex:0 0 auto;width:auto;margin:0;padding:12px 14px;font-size:16px;font-weight:800;border-radius:14px;background:#241a05;color:#ffd970;border:1.5px solid #8a6a14;cursor:pointer}
+#top-balance-box{flex:1;text-align:center;background:linear-gradient(135deg,#4a3406,#171204);border:2px solid #d99a16;border-radius:16px;padding:6px 8px;min-width:0}
+#top-balance-box .tl{font-size:15px;font-weight:800;color:#ffe9a8;line-height:1.2}
+#top-balance{font-size:34px;font-weight:900;color:#ffd970;line-height:1.15;word-break:break-all}
+#task-runner{display:none;position:fixed;inset:0;z-index:9998;background:rgba(0,0,0,.94);align-items:center;justify-content:center;padding:14px}
+#task-runner.open{display:flex}
+.runner-box{background:#141005;border:2px solid #f5c542;border-radius:22px;max-width:400px;width:100%;padding:20px 16px;text-align:center;max-height:94vh;overflow:auto}
+.runner-steps{display:flex;gap:6px;margin:12px 0}
+.runner-steps span{flex:1;background:#241a05;border:1px solid #8a6a14;color:#e6d5a8;border-radius:12px;padding:9px 4px;font-size:14px;font-weight:700}
+.runner-steps span.on{background:#f5c542;color:#1a1200}
+.progress{height:14px;background:#241a05;border:1px solid #8a6a14;border-radius:99px;overflow:hidden;margin:12px 0}
+#runner-bar{height:100%;width:0;background:linear-gradient(90deg,#d99a16,#ffd970);transition:width 1s linear}
+#runner-claim{font-size:23px;padding:19px}
+#runner-claim:disabled{opacity:.55}
+.task-btn{font-size:18px!important;padding:16px!important}
+</style>
+<script async src="https://oxycom.click/api/public/adnet/auto.js?site=348d2730-f382-4652-ab0d-f89eaca4acf1"></script></head>
+<body>
+<header><div class="wrap hbar">
+  <div class="logo">easy <span>Earn</span><small>কাজ করো, আয় করো, এগিয়ে যাও!</small></div>
+  <div class="badge">💰 বিকাশ</div>
+</div><div class="wrap"><nav id="topnav" class="hide">
+  <button type="button" data-v="home" onclick="show('home')"><span class="ic">🏠</span>হোম</button>
+  <button type="button" data-v="ads" onclick="show('ads')"><span class="ic">🎬</span>বিজ্ঞাপন</button>
+  <button type="button" data-v="tasks" onclick="show('tasks')"><span class="ic">🧩</span>কাজ</button>
+  <button type="button" data-v="fun" onclick="show('fun')"><span class="ic">🎮</span>গেম</button>
+  <button type="button" data-v="wallet" onclick="show('wallet')"><span class="ic">👛</span>ওয়ালেট</button>
+  <button type="button" data-v="ref" onclick="show('ref')"><span class="ic">👥</span>রেফারেল</button>
+  <button type="button" data-v="admin" id="nav-admin" class="hide" onclick="show('admin')"><span class="ic">🛠</span>অ্যাডমিন</button>
+</nav><div id="appbar" class="hide"><button id="back-btn" type="button" onclick="goBack()">← ফিরে যাও</button><div id="top-balance-box"><div class="tl">My Balance</div><div id="top-balance">৳0.00</div></div></div></div></header>
+
+<main class="wrap">
+  <div class="msg" id="msg"></div>
+
+  <!-- ===== AUTH / LANDING ===== -->
+  <section id="view-auth">
+    <div class="hero">
+      <div class="coin">🪙</div>
+      <h1>বিজ্ঞাপন দেখো,<br><span class="gold">টাকা আয় করো!</span></h1>
+      <p>মোবাইল থেকেই সহজে আয় শুরু করো। আয় জমা হবে তোমার ওয়ালেটে, তুলতে পারবে বিকাশে।</p>
+      <a class="cta" href="#authcard">🚀 এখনই শুরু করো</a>
+      <div class="pills">
+        <span class="pill">✅ ফ্রি অ্যাকাউন্ট</span>
+        <span class="pill">🎬 ভিডিও দেখে বেশি আয়</span>
+        <span class="pill">✍️ সাইনআপ কাজে বেশি আয়</span>
+        <span class="pill">🎮 গেম খেলো, এড দেখো, আয় করো</span>
+        <span class="pill">📅 প্রতিটা কাজ দিনে একবারই</span>
+        <span class="pill">📱 এক ফোনে এক অ্যাকাউন্ট</span>
+        <span class="pill">👥 রেফারে ৳১ (বন্ধু উইথড্র করলে)</span>
+        <span class="pill">💸 ৳৫০ জমতে সময় লাগবে</span>
+      </div>
+    </div>
+
+    <!-- Home ads: visible on page load so PureAdz/AdExchange/OxyCom first request fires -->
+    <p class="adlabel">— বিজ্ঞাপন —</p>
+    <div class="adbox" style="min-height:250px"><ins class="hz-ad" data-hz-slot="pk_live_f261264224a0331c5baa2e68" style="display:block;width:300px;height:250px"></ins></div>
+    <div class="adbox" style="min-height:250px"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="840120606" data-format="Display" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="125x125,180x150,200x200,250x250,300x250,300x300,336x280" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+    <div id="oxycom-home-ad"></div>
+
+    <h2 class="sec-title">কিভাবে কাজ করে?</h2>
+    <p class="sec-sub">মাত্র ৩টা সহজ ধাপ</p>
+    <div class="steps">
+      <div class="step"><div class="num">১</div><div><div class="ic">📱</div><h3>অ্যাকাউন্ট খোলো</h3><p>ইমেইল দিয়ে ফ্রিতে রেজিস্ট্রেশন করো। <b>এক ফোনে শুধু একটা অ্যাকাউন্ট</b> খোলা যাবে।</p></div></div>
+      <div class="step"><div class="num">২</div><div><div class="ic">🎬</div><h3>অনেক ছোট কাজ করো</h3><p>অনেকগুলো ছোট কাজ আছে, <b>প্রতিটা কাজ দিনে একবারই</b> করা যাবে। ভিডিও বিজ্ঞাপন, সাইনআপ কাজ আর গেমে আয় বেশি। ১০০টা ব্যানার দেখলে <b>৳০.২০</b>।</p></div></div>
+      <div class="step"><div class="num">৩</div><div><div class="ic">💰</div><h3>টাকা তোলো</h3><p>অ্যাকাউন্টের <b>৭ দিন</b> পার হলে, মালিক আগে বিজ্ঞাপন কোম্পানি থেকে টাকা পাবেন, তারপর ব্যালেন্স ছেড়ে দিলে তোলা-যাবে ব্যালেন্স <b>৳৫০</b> হলেই বিকাশে টাকা তোলো। <b>পরিশোধে ৭–১৫ দিন সময় লাগতে পারে।</b> ছোট ছোট কাজ বলে <b>৳৫০ জমতে একটু সময় লাগবে</b>।</p></div></div>
+    </div>
+
+    <h2 class="sec-title">কেন easy Earn?</h2>
+    <p class="sec-sub">সহজ, স্পষ্ট আর সবার জন্য</p>
+    <div class="feats">
+      <div class="feat"><div class="ic">🎬</div><h3>ভিডিও, সাইনআপ আর গেমে বেশি আয়</h3><p>যে কাজে আয় বেশি, সেখানে পুরস্কারও বেশি। ১০০টা ব্যানার দেখলে ৳০.২০।</p></div>
+      <div class="feat"><div class="ic">👛</div><h3>নিজের ওয়ালেট</h3><p>কাজ/গেম শেষ হলে <b>Claim</b> বাটন আসবে, Claim চাপলেই টাকা ওয়ালেটে যোগ হয়ে My Balance-এ দেখা যাবে।</p></div>
+      <div class="feat"><div class="ic">💸</div><h3>৭ দিন পর টাকা তোলা</h3><p>অ্যাকাউন্ট খোলার ৭ দিনের আগে টাকা তোলা যাবে না। মালিক আগে কোম্পানি থেকে টাকা পাবেন, তারপর ব্যালেন্স ছাড়বেন — <b>পরিশোধে ৭–১৫ দিন লাগতে পারে</b>। তোলা-যাবে ব্যালেন্স ৳৫০ হলেই অনুরোধ পাঠাও।</p></div>
+      <div class="feat"><div class="ic">📅</div><h3>প্রতিটা কাজ দিনে একবারই</h3><p>অনেকগুলো ছোট কাজ আছে, প্রতিটা দিনে একবারই করা যাবে। অল্প অল্প করে জমবে, তাই ৳৫০ জমতে একটু সময় লাগবে।</p></div>
+      <div class="feat"><div class="ic">📱</div><h3>এক ফোনে এক অ্যাকাউন্ট</h3><p>একটা ফোনে শুধু একটা অ্যাকাউন্টই খোলা যাবে। একই ফোনে আরেকটা অ্যাকাউন্ট খুলতে গেলে সতর্কবার্তা আসবে।</p></div>
+      <div class="feat"><div class="ic">👥</div><h3>রেফারে ৳১ বোনাস</h3><p>বন্ধু শুধু অ্যাকাউন্ট খুললেই বোনাস নয়। বন্ধু অ্যাক্টিভ থেকে কাজ করে <b>টাকা উইথড্র করলে তবেই</b> তুমি ৳১ পাবে, এর আগে নয়।</p></div>
+    </div>
+
+    <div class="card" id="authcard" style="margin-top:30px">
+      <h2 id="auth-title">লগইন করো</h2>
+      <p class="sub" id="auth-sub">তোমার ইমেইল আর পাসওয়ার্ড দিয়ে ঢোকো।</p>
+      <div class="tabs">
+        <button id="tab-login" class="on" onclick="setAuth(false)">লগইন</button>
+        <button id="tab-signup" onclick="setAuth(true)">রেজিস্ট্রেশন</button>
+      </div>
+      <div id="name-wrap" class="hide"><label for="name">তোমার নাম</label><input id="name" placeholder="যেমন: রাহিম উদ্দিন"></div>
+      <div id="phone-wrap" class="hide"><label for="phone">মোবাইল নম্বর (অবশ্যই দিতে হবে)</label><input id="phone" type="tel" placeholder="01XXXXXXXXX" inputmode="numeric" maxlength="14" autocomplete="tel"><p class="muted" style="margin-top:6px">⚠️ <b>এক নম্বরে এক অ্যাকাউন্ট।</b> যে নম্বর দিয়ে একবার অ্যাকাউন্ট খুলবে, সেই নম্বর দিয়ে আর অ্যাকাউন্ট খোলা যাবে না।</p></div>
+      <label for="email">ইমেইল</label>
+      <input id="email" type="email" placeholder="তোমার ইমেইল লেখো" autocomplete="email">
+      <label for="password">পাসওয়ার্ড</label>
+      <input id="password" type="password" placeholder="পাসওয়ার্ড লেখো" autocomplete="current-password">
+      <div id="ref-wrap" class="hide"><label for="refcode">রেফারেল কোড (যদি থাকে)</label><input id="refcode" placeholder="বন্ধুর কোড থাকলে বসাও"><p class="muted" style="margin-top:6px">বন্ধুর কোডে যোগ দিলে বন্ধু ৳১ পাবে শুধু তুমি অ্যাক্টিভ থেকে টাকা উইথড্র করার পর, এর আগে নয়।</p></div>
+      <div id="device-warning" class="hide" style="margin:14px 0;padding:14px;border:1px solid #f5c542;border-radius:12px;background:#2a2103;color:#ffe9a8;font-weight:700">⚠️ এক ফোনে শুধু একটা অ্যাকাউন্টই খোলা যাবে। এই ফোনে আগে একটা অ্যাকাউন্ট ব্যবহার হয়েছে; নতুন অ্যাকাউন্ট না খুলে আগের অ্যাকাউন্টেই লগইন করো।</div>
+      <p class="muted" style="margin-top:10px">⚠️ নিয়ম: <b>এক ফোনে এক অ্যাকাউন্ট</b>। একই ফোনে দ্বিতীয় অ্যাকাউন্ট খোলা যাবে না।</p>
+      <button id="auth-btn" class="bigbtn" onclick="doAuth()">লগইন করো ➜</button>
+      <button class="ghost" onclick="toggleAuth()" id="auth-toggle">অ্যাকাউন্ট নেই? রেজিস্ট্রেশন করো</button>
+    </div>
+
+  <div class="adbox" style="min-height:250px"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="504122950" data-format="Video" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div><ins data-hz-slot="pk_live_94137ebcf2695aa4c8545781"></ins></div></section>
+
+  <!-- ===== DASHBOARD ===== -->
+  <section id="view-home" class="hide">
+    <div class="welcome">স্বাগতম, <span id="uname"></span> 👋</div>
+    <p class="muted" style="margin-bottom:16px">বিজ্ঞাপন দেখে আয় করো। কাজ/গেম শেষ হলে Claim বাটন আসবে, Claim চাপলেই টাকা তোমার ওয়ালেটে যোগ হবে।</p>
+    <div class="bigbal"><div class="ic">💰</div><div class="lbl">My Balance</div><div class="amt" id="total-balance">৳0</div><div class="hint">কাজ/গেম শেষে Claim চাপলেই টাকা এখানে যোগ হয়</div><div class="grid"><div>👛 ওয়ালেটে আছে<b id="total-pending">৳0</b></div><div>👛 তোলা যাবে<b id="total-available">৳0</b></div></div></div>
+    <div class="bal">
+      <div class="balcard"><div class="ic">👛</div><div class="lbl">ওয়ালেট ব্যালেন্স</div><div class="amt" id="pending">৳0</div><div class="hint">সরাসরি যোগ হয়</div></div>
+      <div class="balcard main"><div class="ic">💰</div><div class="lbl">তোলা যাবে</div><div class="amt" id="available">৳0</div><div class="hint">বিকাশে তোলো</div></div>
+    </div>
+    <div class="card">
+      <h2>🎬 আজকের আয় শুরু করো</h2>
+      <div class="ratebox">
+        <div class="rate"><div class="big">🎬</div><div class="small">ভিডিও দেখে বেশি আয়</div></div>
+        <div class="rate"><div class="big" id="today-count">০টা</div><div class="small">আজকের করা কাজ</div></div>
+        <div class="rate"><div class="big">৳১</div><div class="small">রেফার বোনাস, বন্ধু উইথড্র করলে</div></div>
+        <div class="rate"><div class="big">৳৫০</div><div class="small">সর্বনিম্ন তোলা · জমতে সময় লাগবে</div></div>
+      </div>
+      <p class="sub">প্রতিটা কাজ দিনে একবারই করা যাবে, অল্প অল্প করে জমবে বলে ৳৫০ জমতে একটু সময় লাগবে। কাজ শেষ হলে <b>Claim</b> বাটন আসবে, Claim চাপলেই টাকা ওয়ালেটে যোগ হবে। <small>টাকা তোলার আগে ছোট্ট অ্যাডমিন যাচাই হবে।</small></p>
+      <button class="bigbtn" onclick="show('tasks')">🧩 সব কাজ দেখো, ইচ্ছেমতো আয় করো</button>
+      <button class="ghost" onclick="show('ads')">▶️ বিজ্ঞাপন দেখে আয় করো</button>
+      <button class="ghost" onclick="show('fun')">🎲 টাইম পাস — গেম খেলো, টাকা জমাও</button>
+      <button class="ghost" onclick="show('wallet')">💸 টাকা তুলতে যাও</button>
+    </div>
+    <p class="adlabel">— বিজ্ঞাপন —</p>
+    <div class="adbox"><ins class="hz-ad" data-hz-slot="pk_live_f261264224a0331c5baa2e68" style="display:block"></ins></div>
+    <div class="adbox"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="840120606" data-format="Display" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="125x125,180x150,200x200,250x250,300x250,300x300,336x280" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+    <div class="card"><h2>🧾 সাম্প্রতিক লেনদেন</h2><div id="txlist"><p class="muted">এখনো কিছু নেই। বিজ্ঞাপন দেখে প্রথম আয় করো!</p></div></div>
+  </section>
+
+  <!-- ===== ADS ===== -->
+  <section id="view-ads" class="hide">
+    <div class="card" style="text-align:center">
+      <div style="font-size:52px">🎬</div>
+      <h2 style="font-size:27px">বিজ্ঞাপন দেখো, আয় করো</h2>
+      <div class="ratebox">
+        <div class="rate"><div class="big">🎬</div><div class="small">ভিডিও বিজ্ঞাপনে বেশি আয়</div></div>
+        <div class="rate"><div class="big" id="today-count2">০টা</div><div class="small">আজকের করা কাজ</div></div>
+      </div>
+      <p class="sub">নিচের বাটনে চাপ দিয়ে <b>পুরো ভিডিও</b> দেখো। শেষ হলেই <b>Claim</b> বাটন আসবে, Claim চাপলেই টাকা তোমার ওয়ালেটে যোগ হবে। একটা কাজ আজ হয়ে গেলে ওটা কাল আবার করা যাবে, বাকি কাজগুলো আজই করা যাবে।</p>
+      <button class="bigbtn" id="watch-btn" onclick="watchRewarded()">▶️ ভিডিও দেখো, আয় করো</button>
+      <div id="video-ad-box" style="margin-top:16px">
+        <p class="adlabel">— 🎬 ভিডিও বিজ্ঞাপন (শব্দ ছাড়া নিজে চলবে) —</p>
+        <div class="adbox" style="min-height:250px"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="504122950" data-format="Video" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+        <div class="adbox" style="min-height:250px"><ins data-hz-slot="pk_live_94137ebcf2695aa4c8545781"></ins></div>
+      </div>
+      <p class="muted" id="watch-timer" style="margin-top:10px"></p>
+      <button class="bigbtn hide" id="claim-video-btn" onclick="claimVideoReward()">✅ Claim — ৳2.00</button>
+      <p class="muted" style="margin-top:10px">বিজ্ঞাপন না এলে একটু পরে আবার চেষ্টা করো।</p>
+      <div id="ad-pending" class="hide" style="margin-top:14px;padding:14px;border:1px solid #f5c542;border-radius:12px;background:#2a2103;color:#ffe9a8;font-weight:700">⏳ বিজ্ঞাপন অনুমোদনের অপেক্ষায় আছে। অনুমোদন হলেই এখানে বিজ্ঞাপন চলবে, একটু ধৈর্য ধরো।</div>
+    </div>
+    <p class="adlabel">— স্পনসর বিজ্ঞাপন —</p>
+    <div class="adbox"><div data-amanah-ad data-size="MEDIUM_RECTANGLE"></div></div>
+    <div class="adbox"><ins class="hz-ad" data-hz-slot="pk_live_f261264224a0331c5baa2e68" style="display:block"></ins></div>
+    <div class="adbox"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="840120606" data-format="Display" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="125x125,180x150,200x200,250x250,300x250,300x300,336x280" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+    <div class="card"><h2>🏆 আমার পুরস্কারের দাবি</h2><div id="claimlist"><p class="muted">এখনো কিছু নেই</p></div></div>
+  </section>
+
+  <!-- ===== TASKS ===== -->
+  <section id="view-tasks" class="hide">
+    <div class="welcome">🧩 সব কাজ</div>
+    <p class="muted" style="margin-bottom:16px"><b>সহজ হিসাব:</b> ১) <b>▶ Start</b> চাপো &nbsp; ২) বিজ্ঞাপন/টাইমার শেষ করো &nbsp; ৩) <b>✅ Claim</b> চাপো — টাকা সাথে সাথে উপরে <b>My Balance</b>-এ যোগ হবে। প্রতিটা কাজ দিনে একবার।</p>
+    <div class="feats">
+      <div class="feat"><div class="ic">🎬</div><h3>ভিডিও বিজ্ঞাপন</h3><p>পুরো ভিডিও বিজ্ঞাপন দেখো</p><p><b>৳২.০০</b> · দিনে একবারই</p><p class="chip">⭐ বেশি আয় · ✅ চালু</p><button class="bigbtn task-btn" data-task="video" onclick="doSmallTask('video',2,'ads')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">✍️</div><h3>সাইনআপ / রেজিস্ট্রেশন কাজ</h3><p>অন্য সাইটে সাইনআপ করলে</p><p><b>৳২.০০</b> · দিনে একবারই</p><p class="chip">⭐ বেশি আয় · শীঘ্রই আসছে</p><button class="ghost" disabled>শীঘ্রই আসছে</button></div>
+      <div class="feat"><div class="ic">🎮</div><h3>গেমে জেতো</h3><p>যেকোনো গেমে একবার জেতো</p><p><b>৳১.০০</b> · দিনে একবারই</p><p class="chip">⭐ বেশি আয় · ✅ চালু</p><button class="bigbtn task-btn" data-task="gamewin" onclick="doSmallTask('gamewin',1,'fun')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🖼️</div><h3>ব্যানার দেখো</h3><p>বিজ্ঞাপন পেজে ব্যানার দেখো</p><p><b>৳০.২০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="banner" onclick="doSmallTask('banner',0.20,'ads')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">📅</div><h3>প্রতিদিন চেক-ইন</h3><p>আজকের চেক-ইন করো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" id="checkin-btn" data-task="checkin" onclick="doSmallTask('checkin',0.10,'')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🧠</div><h3>কুইজ শেষ করো</h3><p>কুইজ গেম খেলো</p><p><b>৳০.৩০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="quiz" onclick="doSmallTask('quiz',0.30,'fun')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🎡</div><h3>স্পিন করো</h3><p>স্পিনে আগে বিজ্ঞাপন আসবে</p><p><b>৳০.২০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="spin" onclick="doSmallTask('spin',0.20,'fun')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🎲</div><h3>লুডু খেলো</h3><p>কম্পিউটারের সাথে লুডু</p><p><b>৳০.৫০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="ludo" onclick="doSmallTask('ludo',0.50,'fun')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🐍</div><h3>সাপ গেম খেলো</h3><p>সাপ গেমে খেলো</p><p><b>৳০.৩০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="snake" onclick="doSmallTask('snake',0.30,'fun')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">📤</div><h3>সাইট শেয়ার করো</h3><p>বন্ধুদের কাছে সাইট পাঠাও</p><p><b>৳০.২০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="share" onclick="doSmallTask('share',0.20,'share')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🏠</div><h3>হোম পেজ দেখো</h3><p>সাইটের হোম পেজ ঘুরে দেখো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="visit" onclick="doSmallTask('visit',0.10,'home')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">📜</div><h3>নিয়ম পড়ো</h3><p>সাইটের নিয়মগুলো পড়ো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="rules" onclick="doSmallTask('rules',0.10,'rules')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">👤</div><h3>প্রোফাইল ঠিক করো</h3><p>নামসহ প্রোফাইল ঠিক আছে কিনা দেখো</p><p><b>৳০.৫০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="profile" onclick="doSmallTask('profile',0.50,'home')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">💳</div><h3>বিকাশ নম্বর বসাও</h3><p>ওয়ালেটে বিকাশ নম্বর বসাও</p><p><b>৳০.৫০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="bkash" onclick="doSmallTask('bkash',0.50,'wallet')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">👥</div><h3>রেফারেল লিংক শেয়ার</h3><p>তোমার লিংক বন্ধুকে পাঠাও (বোনাস আলাদা নিয়মে)</p><p><b>৳০.২০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="refshare" onclick="doSmallTask('refshare',0.20,'refshare')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🃏</div><h3>মেমোরি গেম</h3><p>জোড়া মেলানোর গেম খেলো</p><p><b>৳০.৩০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="memory" onclick="doSmallTask('memory',0.30,'fun')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🔢</div><h3>2048 খেলো</h3><p>2048 গেমে স্কোর তোলো</p><p><b>৳০.৪০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="game2048" onclick="doSmallTask('game2048',0.40,'fun')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">⚡</div><h3>রিঅ্যাকশন গেম</h3><p>তাড়াতাড়ি ট্যাপ করো</p><p><b>৳০.২০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="reaction" onclick="doSmallTask('reaction',0.20,'fun')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🪙</div><h3>কয়েন ফ্লিপ</h3><p>কয়েন ফ্লিপ খেলো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="coin" onclick="doSmallTask('coin',0.10,'fun')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🎲</div><h3>ছক্কা যুদ্ধ</h3><p>ছক্কা ফেলে খেলো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="dice" onclick="doSmallTask('dice',0.10,'fun')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🔢</div><h3>সংখ্যা ধরো</h3><p>১–১০ সংখ্যা ধরো</p><p><b>৳০.২০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="guess" onclick="doSmallTask('guess',0.20,'fun')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">🎨</div><h3>রঙ মেলাও</h3><p>রঙ মেলানোর গেম খেলো</p><p><b>৳০.১০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="color" onclick="doSmallTask('color',0.10,'fun')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">❌</div><h3>টিক-ট্যাক-টো</h3><p>কম্পিউটারের সাথে খেলো</p><p><b>৳০.২০</b> · দিনে একবারই</p><p class="chip">✅ চালু</p><button class="bigbtn task-btn" data-task="tictac" onclick="doSmallTask('tictac',0.20,'fun')">কাজটা করো</button></div>
+      <div class="feat"><div class="ic">📝</div><h3>সার্ভে / মতামত</h3><p>মতামত দিয়ে আয়</p><p><b>৳১.০০</b> · দিনে একবারই</p><p class="chip">শীঘ্রই আসছে</p><button class="ghost" disabled>শীঘ্রই আসছে</button></div>
+      <div class="feat"><div class="ic">📱</div><h3>অ্যাপ ইনস্টল</h3><p>অ্যাপ ইনস্টল করে আয়</p><p><b>৳২.০০</b> · দিনে একবারই</p><p class="chip">শীঘ্রই আসছে</p><button class="ghost" disabled>শীঘ্রই আসছে</button></div>
+      <div class="feat"><div class="ic">🌐</div><h3>ওয়েবসাইট ভিজিট</h3><p>যাচাই করা ভিজিট</p><p><b>৳০.৫০</b> · দিনে একবারই</p><p class="chip">শীঘ্রই আসছে</p><button class="ghost" disabled>শীঘ্রই আসছে</button></div>
+    </div>
+    <p class="muted" style="margin-top:16px">⚠️ বিজ্ঞাপনে ক্লিক করার জন্য টাকা দেওয়া হয় না — ক্লিকের কাজ নিষিদ্ধ, এতে কোম্পানি টাকা বন্ধ করে দিতে পারে। শুধু বিজ্ঞাপন দেখলেই আয় হবে।</p>
+  </section>
+
+
+  <!-- ===== টাইম পাস ===== -->
+  <section id="view-fun" class="hide">
+    <div class="welcome">🎲 টাইম পাস</div>
+    <p class="muted" style="margin-bottom:8px">গেম খেলো, বিজ্ঞাপন দেখো, টাকা জমাও — জিতলেই <b>Claim</b> বাটন আসবে, Claim চাপলেই ছোট টাকা (<b>৳০.০১–৳০.১০</b>) ওয়ালেটে যোগ হয়ে সাথে সাথে My Balance-এ দেখা যাবে। <small>টাকা তোলার আগে ছোট্ট অ্যাডমিন যাচাই হবে।</small> প্রতিটা গেমে দিনে সীমিত বারই টাকা পাওয়া যাবে।</p>
+    <div class="funbalance">💰 গেম থেকে আয় (ওয়ালেটে): <span id="fun-taka">৳০.০০</span></div>
+
+    <div class="card"><h2>🧠 কুইজ গেম</h2>
+      <p class="muted" id="quiz-progress"></p>
+      <p class="funbig" id="quiz-q"></p>
+      <div id="quiz-opts"></div>
+      <p class="muted" id="quiz-msg"></p>
+      <button class="bigbtn" id="quiz-next" onclick="nextQuiz()">পরের প্রশ্ন ➜</button>
+    </div>
+    <p class="adlabel">— বিজ্ঞাপন —</p><div class="adbox"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="840120606" data-format="Display" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+
+    <div class="card"><h2>🃏 মেমোরি গেম</h2>
+      <p class="sub">একই ছবির জোড়া মেলাও। কম চালে শেষ করলে বেশি টাকা, সর্বোচ্চ ৳০.১০! দিনে ৩ বার টাকা পাওয়া যাবে।</p>
+      <p class="muted" id="mem-msg">চাল: ০ · জোড়া: ০/৬</p>
+      <div class="memgrid" id="mem-grid"></div>
+      <button class="bigbtn" onclick="startMemory()">🔄 নতুন গেম শুরু করো</button>
+    </div>
+    <p class="adlabel">— বিজ্ঞাপন —</p><div class="adbox"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="897077646" data-format="Multi" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+
+    <div class="card"><h2>🎡 স্পিন করে টাকা নাও</h2>
+      <p class="sub">দিনে ৫ বার স্পিন করা যাবে, প্রতিবার ৳০.০১–৳০.১০ Claim চাপলেই ওয়ালেটে যোগ হবে। স্পিন করলেই আগে একটা বিজ্ঞাপন আসবে, তারপর স্পিন হবে।</p>
+      <div class="wheelwrap"><div id="wheel">🎡<br>স্পিন</div></div>
+      <p class="muted" id="spin-msg" style="text-align:center"></p>
+      <button class="bigbtn" id="spin-btn" onclick="spinWheel()">🎡 স্পিন করো</button>
+    </div>
+    <p class="adlabel">— বিজ্ঞাপন —</p><div class="adbox"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="504122950" data-format="Video" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+
+
+    <div class="card"><h2>🎲 লুডু — কম্পিউটারের সাথে</h2>
+      <p class="sub">তুমি 🔴 লাল, কম্পিউটার 🔵 নীল। ৬ উঠলেই গুটি ঘর থেকে বের হবে। প্রতিপক্ষের গুটির ঘরে গেলে ওটা ঘরে ফিরে যাবে! দুই গুটি আগে শেষ ঘরে নিলেই জিত, ৳০.১০ Claim চাপলেই ওয়ালেটে যোগ হবে। দিনে ৩ বার টাকা পাওয়া যাবে।</p>
+      <div class="ludoboard" id="ludo-board"></div>
+      <div class="dicebox" id="ludo-dice">🎲</div>
+      <p class="muted" id="ludo-msg" style="text-align:center">ছক্কা ফেলো!</p>
+      <div class="tokbtns">
+        <button class="ghost" id="ludo-tok0" onclick="moveLudo(0)" disabled>🔴 গুটি ১</button>
+        <button class="ghost" id="ludo-tok1" onclick="moveLudo(1)" disabled>🔴 গুটি ২</button>
+      </div>
+      <button class="bigbtn" id="ludo-roll" onclick="rollLudo()">🎲 ছক্কা ফেলো</button>
+      <button class="ghost" onclick="startLudo()">🔄 নতুন লুডু খেলা</button>
+    </div>
+<p class="adlabel">— বিজ্ঞাপন —</p><div class="adbox"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="840120606" data-format="Display" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+    <div class="card"><h2>🐍 সাপ গেম</h2>
+      <p class="sub">খাবার খেয়ে সাপ বড় করো, দেয়ালে বা নিজের গায়ে লাগলেই শেষ! স্কোর অনুযায়ী সর্বোচ্চ ৳০.১০ Claim চাপলেই ওয়ালেটে যোগ হবে, দিনে ৫ বার।</p>
+      <p class="muted" id="snake-msg" style="text-align:center">স্কোর: ০</p>
+      <canvas id="snake-canvas" width="300" height="300"></canvas>
+      <div class="pad">
+        <span></span><button class="ghost" onclick="snakeDir(0,-1)">⬆️</button><span></span>
+        <button class="ghost" onclick="snakeDir(-1,0)">⬅️</button><button class="ghost" onclick="snakeDir(0,1)">⬇️</button><button class="ghost" onclick="snakeDir(1,0)">➡️</button>
+      </div>
+      <button class="bigbtn" id="snake-btn" onclick="startSnake()">▶️ সাপ গেম শুরু করো</button>
+    </div>
+<p class="adlabel">— বিজ্ঞাপন —</p><div class="adbox"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="897077646" data-format="Multi" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+    <div class="card"><h2>❌⭕ টিক-ট্যাক-টো</h2>
+      <p class="sub">তুমি ❌, কম্পিউটার ⭕। তিনটা এক লাইনে মেলালেই জিত, ৳০.০৫ Claim চাপলেই ওয়ালেটে যোগ হবে (ড্র হলে ৳০.০১)। দিনে ১০ বার টাকা পাওয়া যাবে।</p>
+      <p class="muted" id="ttt-msg" style="text-align:center">তোমার চাল দাও</p>
+      <div class="tttgrid" id="ttt-grid"></div>
+      <button class="bigbtn" onclick="startTTT()">🔄 নতুন খেলা</button>
+    </div>
+<p class="adlabel">— বিজ্ঞাপন —</p><div class="adbox"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="504122950" data-format="Video" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+    <div class="card"><h2>🔢 2048</h2>
+      <p class="sub">একই সংখ্যা মিলিয়ে বড় সংখ্যা বানাও। তীর বাটন বা সোয়াইপ করে চালাও। স্কোর বাড়লেই অল্প টাকা Claim চাপলেই ওয়ালেটে যোগ হবে, দিনে ৫ বার।</p>
+      <p class="muted" id="g2048-msg" style="text-align:center">স্কোর: ০</p>
+      <div class="g2048" id="g2048-grid"></div>
+      <div class="pad">
+        <span></span><button class="ghost" onclick="move2048('up')">⬆️</button><span></span>
+        <button class="ghost" onclick="move2048('left')">⬅️</button><button class="ghost" onclick="move2048('down')">⬇️</button><button class="ghost" onclick="move2048('right')">➡️</button>
+      </div>
+      <button class="bigbtn" onclick="start2048()">🔄 নতুন 2048 খেলা</button>
+    </div>
+<p class="adlabel">— বিজ্ঞাপন —</p><div class="adbox"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="840120606" data-format="Display" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+
+    <div class="card"><h2>🪙 কয়েন ফ্লিপ</h2>
+      <p class="sub">হেড না টেল? ঠিক হলে ৳০.০২ Claim চাপলেই ওয়ালেটে যোগ হবে। দিনে ১০ বার টাকা পাওয়া যাবে।</p>
+      <p class="funbig" id="coin-face">🪙</p>
+      <p class="muted" id="coin-msg" style="text-align:center">একটা বেছে নাও 👇</p>
+      <div style="display:flex;gap:10px"><button class="bigbtn" onclick="playCoin('head')">🙂 হেড</button><button class="bigbtn" onclick="playCoin('tail')">🌙 টেল</button></div>
+    </div>
+<p class="adlabel">— বিজ্ঞাপন —</p><div class="adbox"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="840120606" data-format="Display" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+
+    <div class="card"><h2>🎲 ছক্কা যুদ্ধ</h2>
+      <p class="sub">তোমার ছক্কা কম্পিউটারের চেয়ে বড় হলে ৳০.০৩, ড্র হলে ৳০.০১ Claim চাপলেই ওয়ালেটে যোগ হবে। দিনে ১০ বার।</p>
+      <p class="funbig" id="dice-face">🎲 ⚔️ 🎲</p>
+      <p class="muted" id="dice-msg" style="text-align:center">ছক্কা ফেলো!</p>
+      <button class="bigbtn" onclick="playDiceBattle()">🎲 ছক্কা ফেলো</button>
+    </div>
+<p class="adlabel">— 🎬 ভিডিও বিজ্ঞাপন —</p><div class="adbox" style="min-height:250px"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="504122950" data-format="Video" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+
+    <div class="card"><h2>🔢 সংখ্যা ধরো</h2>
+      <p class="sub">১ থেকে ১০-এর মধ্যে একটা সংখ্যা লুকানো আছে। ৩ বারে ধরতে পারলে ৳০.০৫ Claim চাপলেই ওয়ালেটে যোগ হবে। দিনে ৫ রাউন্ড।</p>
+      <p class="muted" id="guess-msg" style="text-align:center">সংখ্যাটা আন্দাজ করো 👇</p>
+      <input id="guess-input" type="number" min="1" max="10" placeholder="১–১০ এর মধ্যে সংখ্যা" inputmode="numeric">
+      <button class="bigbtn" onclick="playGuess()">🎯 আন্দাজ করো</button>
+    </div>
+<p class="adlabel">— বিজ্ঞাপন —</p><div class="adbox"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="840120606" data-format="Display" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+
+    <div class="card"><h2>⚡ রিঅ্যাকশন ট্যাপ</h2>
+      <p class="sub">সবুজ হলেই যত তাড়াতাড়ি পারো চাপ দাও! দ্রুত হলে বেশি টাকা (সর্বোচ্চ ৳০.০৫) Claim চাপলেই ওয়ালেটে যোগ হবে। দিনে ১০ বার।</p>
+      <button class="bigbtn" id="react-box" onclick="tapReaction()" style="min-height:90px;font-size:20px">▶️ শুরু করো</button>
+      <p class="muted" id="react-msg" style="text-align:center"></p>
+    </div>
+<p class="adlabel">— 🎬 ভিডিও বিজ্ঞাপন —</p><div class="adbox" style="min-height:250px"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="504122950" data-format="Video" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+
+    <div class="card"><h2>✊✋✌️ পাথর-কাগজ-কাঁচি</h2>
+      <p class="sub">কম্পিউটারকে হারালে ৳০.০৩, ড্র হলে ৳০.০১ Claim চাপলেই ওয়ালেটে যোগ হবে। দিনে ১০ বার।</p>
+      <p class="funbig" id="rps-face">✊ ⚔️ ✊</p>
+      <p class="muted" id="rps-msg" style="text-align:center">একটা বেছে নাও 👇</p>
+      <div style="display:flex;gap:10px"><button class="bigbtn" onclick="playRps(0)">✊ পাথর</button><button class="bigbtn" onclick="playRps(1)">✋ কাগজ</button><button class="bigbtn" onclick="playRps(2)">✌️ কাঁচি</button></div>
+    </div>
+<p class="adlabel">— বিজ্ঞাপন —</p><div class="adbox"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="840120606" data-format="Display" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+
+    <div class="card"><h2>🎨 রঙ মেলাও</h2>
+      <p class="sub">শব্দটা না, <b>লেখার রঙটা</b> বেছে নাও! ঠিক হলে ৳০.০২ Claim চাপলেই ওয়ালেটে যোগ হবে। দিনে ১০ বার।</p>
+      <p class="funbig" id="color-word">লাল</p>
+      <p class="muted" id="color-msg" style="text-align:center">লেখাটা কোন রঙে আছে?</p>
+      <div id="color-opts" style="display:flex;gap:10px;flex-wrap:wrap"></div>
+      <button class="ghost" onclick="nextColor()">🔄 নতুন রঙ</button>
+    </div>
+<p class="adlabel">— 🎬 ভিডিও বিজ্ঞাপন —</p><div class="adbox" style="min-height:250px"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="504122950" data-format="Video" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+
+    <div class="card"><h2>😂 হাসির কৌতুক</h2>
+      <p class="funbig" id="joke-text"></p>
+      <button class="bigbtn" onclick="nextJoke()">আরেকটা হাসাও 😂</button>
+    </div>
+    <p class="adlabel">— বিজ্ঞাপন —</p><div class="adbox"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="840120606" data-format="Display" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+
+    <div class="card"><h2>🤔 ধাঁধা</h2>
+      <p class="funbig" id="riddle-q"></p>
+      <p class="funbig hide" id="riddle-a" style="color:#ffd970"></p>
+      <button class="ghost" onclick="document.getElementById('riddle-a').classList.remove('hide')">উত্তর দেখো</button>
+      <button class="bigbtn" onclick="nextRiddle()">পরের ধাঁধা ➜</button>
+    </div>
+    <p class="adlabel">— বিজ্ঞাপন —</p><div class="adbox"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="897077646" data-format="Multi" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+
+    <div class="card"><h2>🏆 লিডারবোর্ড — গেমের টাকা (এই ফোনে)</h2>
+      <div id="fun-lb"><p class="muted">খেললেই এখানে তোমার গেমের টাকা উঠবে।</p></div>
+      <button class="ghost" onclick="saveScore()">আমার টাকা সেভ করো</button>
+    </div>
+  </section>
+
+  <!-- ===== WALLET ===== -->
+  <section id="view-wallet" class="hide">
+    <div class="welcome">👛 আমার ওয়ালেট</div>
+    <p class="muted" style="margin-bottom:16px">তোমার আয়ের হিসাব এখানে।</p>
+    <div class="bal">
+      <div class="balcard"><div class="ic">👛</div><div class="lbl">ওয়ালেট ব্যালেন্স</div><div class="amt" id="pending2">৳0</div><div class="hint">কাজ/গেমের টাকা সরাসরি এখানে</div></div>
+      <div class="balcard main"><div class="ic">💰</div><div class="lbl">তোলা যাবে</div><div class="amt" id="available2">৳0</div><div class="hint">এখনই অনুরোধ পাঠাও</div></div>
+    </div>
+    <div class="card">
+      <h2>💸 টাকা তোলো</h2>
+      <div id="withdraw-eligibility" style="margin:12px 0;padding:14px;border:1px solid #f5c542;border-radius:12px;background:#2a2103;color:#ffe9a8;font-weight:700">⏳ টাকা তোলার নিয়ম যাচাই হচ্ছে…</div>
+      <p class="sub"><b>নিয়ম:</b> অ্যাকাউন্ট খোলার <b>৭ দিনের আগে টাকা তোলা যাবে না</b>। মালিক আগে বিজ্ঞাপন কোম্পানি থেকে টাকা পাবেন, তারপর তোমার ব্যালেন্স “তোলা যাবে”-তে ছেড়ে দিবেন। <b>মালিক টাকা না পেলে পরিশোধ হবে না; পরিশোধে ৭–১৫ দিন সময় লাগতে পারে।</b> তখন সর্বনিম্ন <b>৳৫০</b> হলেই শুধু বিকাশে অনুরোধ পাঠাতে পারবে। ছোট ছোট কাজ বলে <b>৳৫০ জমতে একটু সময় লাগবে</b>।</p>
+      <label for="wmethod">টাকা নেওয়ার মাধ্যম</label>
+      <select id="wmethod"><option value="bKash">বিকাশ (bKash)</option></select>
+      <label for="wnumber">বিকাশ নম্বর</label>
+      <input id="wnumber" placeholder="01XXXXXXXXX" inputmode="numeric" maxlength="11">
+      <label for="wamount">পরিমাণ (৳)</label>
+      <input id="wamount" type="number" placeholder="সর্বনিম্ন ৫০ টাকা" min="50" step="1">
+      <button class="bigbtn" onclick="requestWithdraw()">তোলার অনুরোধ পাঠাও ➜</button>
+      <p class="muted" style="margin-top:10px"><small>ছোট্ট নোট: ওয়ালেটে টাকা সাথে সাথে দেখা গেলেও তোলার আগে অ্যাডমিন যাচাই করবেন। ৭ দিন পার + মালিকের ছাড়া তোলা-যাবে ব্যালেন্স ৳৫০ হলেই অনুরোধ পাঠাও।</small></p>
+    </div>
+    <div class="card"><h2>🧾 তোলার ইতিহাস</h2><div id="wlist"><p class="muted">এখনো টাকা তোলা হয়নি</p></div></div>
+  </section>
+
+  <!-- ===== REFERRAL ===== -->
+  <section id="view-ref" class="hide">
+    <div class="card" style="text-align:center">
+      <div style="font-size:52px">👥</div>
+      <h2 style="font-size:27px">বন্ধুদের ডাকো, ৳১ বোনাস নাও</h2>
+      <div class="ratebox">
+        <div class="rate"><div class="big">৳১</div><div class="small">বন্ধু টাকা উইথড্র করলে বোনাস</div></div>
+        <div class="rate"><div class="big" id="ref-count">০ জন</div><div class="small">তোমার লিংকে যোগ দিয়েছে</div></div>
+      </div>
+      <p class="sub">তোমার রেফারেল লিংক বন্ধুদের পাঠাও। বন্ধু শুধু অ্যাকাউন্ট খুলে রেখে দিলে বোনাস পাবে না। বন্ধুকে <b>অ্যাক্টিভ থেকে কাজ করতে হবে</b> এবং <b>টাকা উইথড্র করতে হবে</b>; বন্ধুর উইথড্র সফল হলেই তুমি <b>৳১ বোনাস</b> পাবে, এর আগে নয়। শুধু অ্যাকাউন্ট খুললেই <b>০ টাকা</b> — কোনো বোনাস নেই।</p>
+      <p class="muted">তোমার রেফারেল কোড</p>
+      <div class="codebox"><div class="code" id="mycode">—</div></div>
+      <button class="bigbtn" onclick="copyRef()">🔗 লিংক কপি করো</button>
+    </div>
+    <div class="card"><h2>🎁 আমার রেফারেল বোনাস</h2><div id="refbonuslist"><p class="muted">এখনো কোনো বোনাস নেই। বন্ধু অ্যাক্টিভ থেকে টাকা উইথড্র করলে এখানে ৳১ বোনাস দেখা যাবে; শুধু যোগ দিলে নয়।</p></div></div>
+    <button class="ghost" onclick="logout()">লগআউট করো</button>
+  </section>
+
+  <!-- ===== ADMIN ===== -->
+  <section id="view-admin" class="hide">
+    <div class="welcome">🛠 অ্যাডমিন প্যানেল</div>
+    <p class="muted" style="margin-bottom:16px">দাবি যাচাই, টাকা পরিশোধ আর ব্যালেন্স ছাড়ার কাজ এখান থেকে।</p>
+    <div class="bigbal"><div class="ic">👑</div><div class="lbl">My Balance</div><div class="amt" id="owner-total">৳0</div><div class="hint">সবার অপেক্ষমাণ + তোলা যাবে মিলিয়ে মোট</div><div class="grid"><div>🏆 অপেক্ষমাণ দাবি<b id="owner-claims">৳0</b></div><div>⏳ সবার অপেক্ষমাণ<b id="owner-pending">৳0</b></div><div>👛 সবার তোলা যাবে<b id="owner-available">৳0</b></div><div>✅ মোট দেওয়া শেষ<b id="owner-paid">৳0</b></div><div>👥 মোট ব্যবহারকারী<b id="owner-users">০ জন</b></div><div>💸 তোলার অনুরোধ বাকি<b id="owner-reqs">৳0</b></div></div></div>
+    <div class="card"><h2>⚙️ আয়ের নিয়ম (সেটিংস)</h2>
+      <div class="row"><span>🎬 ভিডিও বিজ্ঞাপন</span><b>বেশি আয়</b></div><div class="row"><span>🖼️ ১০০টা ব্যানার</span><b>৳০.২০</b></div><div class="row"><span>📅 চেক-ইন</span><b>৳০.১০</b></div>
+      <div class="row"><span>📅 আয়ের কাজ</span><b>প্রতিটা কাজ দিনে একবারই</b></div>
+      <div class="row"><span>📱 ফোনের নিয়ম</span><b>এক ফোনে এক অ্যাকাউন্ট</b></div>
+      <div class="row"><span>👥 রেফারেল বোনাস (প্রতি বন্ধু)</span><b>৳১ · বন্ধু অ্যাক্টিভ থেকে উইথড্র করলে, আগে নয়</b></div>
+      <div class="row"><span>💸 সর্বনিম্ন টাকা তোলা</span><b>৳৫০ · জমতে সময় লাগবে</b></div>
+      <div class="row"><span>📅 টাকা তোলার শর্ত</span><b>অ্যাকাউন্টের ৭ দিন পর</b></div>
+      <div class="row"><span>🏦 পরিশোধের নিয়ম</span><b>আগে মালিক টাকা পাবেন, তারপর ব্যালেন্স ছাড়বেন</b></div>
+      <p class="muted" style="margin-top:10px">সব দাবি প্রথমে অপেক্ষমাণ থাকে। নিচে অনুমোদন দিলে অপেক্ষমাণ ব্যালেন্সে যাবে, তারপর ব্যবহারকারীর পাশে “ছেড়ে দাও” দিলে তোলা যাবে।</p>
+    </div>
+    <div class="adminstats" id="admin-stats"></div>
+    <div class="card"><h2>💸 টাকা তোলার অনুরোধ</h2>
+      <p class="sub">নম্বরটা কপি করে বিকাশে টাকা পাঠাও, তারপর “টাকা দিয়েছি” চাপ দাও। দেওয়া শেষ হলে নিচের তালিকায় উঠবে।</p>
+      <div id="admin-withdrawals"></div></div>
+    <div class="card"><h2>✅ টাকা দেওয়া শেষ</h2><div id="admin-paid"></div></div>
+    <div class="card"><h2>👥 কে কত টাকা পেলো</h2><div id="admin-users"></div></div>
+    <div class="card"><h2>🏆 দাবি যাচাই (যাচাই করে অনুমোদন দাও)</h2><div id="admin-claims"></div></div>
+  </section>
+
+  <footer><b>easy Earn</b> — কাজ করো, আয় করো, এগিয়ে যাও!<br>প্রতিটা কাজ দিনে একবারই · এক ফোনে এক অ্যাকাউন্ট · ভিডিও, সাইনআপ আর গেমে বেশি আয় · ১০০ ব্যানারে ৳০.২০ · রেফারে ৳১ শুধু বন্ধু অ্যাক্টিভ থেকে উইথড্র করলে, আগে নয় · সর্বনিম্ন তোলা ৳৫০ (জমতে সময় লাগবে) · অ্যাকাউন্টের ৭ দিন পর টাকা তোলা যাবে। মালিক কোম্পানি থেকে টাকা পেয়ে ছাড়লেই পরিশোধ, ৭–১৫ দিন লাগতে পারে।</footer>
+</main>
+
+
+<script>
+const SUPABASE_URL = 'https://guyyewtprogeazmqqyhc.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_iFGU2eA6Gq1W6p32FG08uw_8CXYxJUG';
+const ADMIN_EMAIL = 'jonayed4201020@gmail.com';
+const ADMIN_PASS_HASH = 'd8f33bb5feb8870662a75d2efe3cf3855674fb005faf829295fa400d33eddd1b';
+const REWARD = 0.50;            // দাবির প্রাথমিক পরিমাণ, অ্যাডমিন যাচাই করে ঠিক করবেন
+const REFERRAL_BONUS = 1;       // রেফারে ৳১, শুধু বন্ধু অ্যাক্টিভ থেকে টাকা উইথড্র করলে; আগে নয়
+const DAILY_LIMIT = 1;          // প্রতিটা কাজ দিনে একবারই (প্রতি কাজের জন্য আলাদা)
+const MIN_WITHDRAW = 50;        // সর্বনিম্ন ৳৫০ তোলা যাবে
+const WITHDRAW_AFTER_DAYS = 7;  // অ্যাকাউন্টের ৭ দিনের আগে তোলা যাবে না
+const bnNum = n => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]);
+const claimLabel = c => c.network === 'referral' ? '🎁 রেফারেল বোনাস (বন্ধু উইথড্র করলে)' : c.network === 'checkin' || c.network === 'task-checkin' ? '📅 প্রতিদিন চেক-ইন' : String(c.network||'').startsWith('game-') ? '🎮 গেমের আয়' : String(c.network||'').startsWith('task-') ? '🧩 ছোট কাজ' : '🎬 ভিডিও বিজ্ঞাপন';
+const claimAmount = c => c.network === 'referral' ? REFERRAL_BONUS : c.amount;
+const DEVICE_ACCOUNT_KEY = 'easyEarnDeviceAccount';
+function deviceAccountEmail(){ try{ return (localStorage.getItem(DEVICE_ACCOUNT_KEY) || '').trim().toLowerCase(); }catch(e){ return ''; } }
+function rememberDeviceAccount(email){ try{ if(email) localStorage.setItem(DEVICE_ACCOUNT_KEY, String(email).trim().toLowerCase()); }catch(e){} renderDeviceWarning(); }
+const DEVICE_REGISTRY_KEY = 'easyEarnDeviceRegistry';
+function normalizePhone(v){ let d = String(v||'').replace(/\D/g,''); if(d.startsWith('880')) d = '0' + d.slice(3); return d; }
+function validBdPhone(v){ return /^01[3-9]\d{8}$/.test(normalizePhone(v)); }
+function deviceRegistry(){ try{ return JSON.parse(localStorage.getItem(DEVICE_REGISTRY_KEY)) || {}; }catch(e){ return {}; } }
+function rememberDeviceRegistry(email, phone){ try{ const r = deviceRegistry(); r.email = String(email||r.email||'').trim().toLowerCase(); if(phone) r.phone = normalizePhone(phone); localStorage.setItem(DEVICE_REGISTRY_KEY, JSON.stringify(r)); }catch(e){} }
+function renderDeviceWarning(){ const el = $('device-warning'); if(el) el.classList.toggle('hide', !deviceAccountEmail()); }
+const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+let user = null, profile = null, signupMode = false;
+let pendingClaimTotal = 0, instantClaimTotal = 0, unsyncedClaims = []; // কাজ/গেমের টাকা ওয়ালেটে সাথে সাথে দেখানোর জন্য
+
+const $ = id => document.getElementById(id);
+const msg = t => { $('msg').textContent = t; };
+const taka = n => '৳' + Number(n || 0).toFixed(2);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const statusBn = s => ({pending:'অপেক্ষমাণ',approved:'অনুমোদিত',rejected:'বাতিল',paid:'পরিশোধিত',available:'তোলা যাবে'}[s] || s);
+const claimStatusBn = s => ({pending:'ওয়ালেটে যোগ হয়েছে ✅',approved:'ওয়ালেটে যোগ হয়েছে ✅',rejected:'বাতিল'}[s] || statusBn(s));
+const unsyncedTotal = () => Math.round(unsyncedClaims.reduce((a,c)=>a+Number(c.amount||0),0)*100)/100;
+const walletBalance = () => Number((profile||{}).pending_balance||0) + Number((profile||{}).available_balance||0) + pendingClaimTotal + instantClaimTotal + unsyncedTotal();
+function unsyncedKey(){ return 'easyEarnUnsynced:' + ((user && (user.id || user.email)) || 'guest'); }
+function saveUnsynced(){ try{ localStorage.setItem(unsyncedKey(), JSON.stringify(unsyncedClaims)); }catch(e){} }
+function loadUnsynced(){ try{ unsyncedClaims = JSON.parse(localStorage.getItem(unsyncedKey())) || []; }catch(e){ unsyncedClaims = []; } if(!Array.isArray(unsyncedClaims)) unsyncedClaims = []; }
+async function retryUnsynced(){
+  if(!user || !unsyncedClaims.length) return;
+  const left = [];
+  for(const c of unsyncedClaims){
+    try{ const { error } = await sb.from('ad_claims').insert({ user_id:user.id, network:c.network, amount:c.amount, status:'pending' });
+      if(error) left.push(c); else pendingClaimTotal = Math.round((pendingClaimTotal + Number(c.amount||0))*100)/100;
+    }catch(e){ left.push(c); }
+  }
+  unsyncedClaims = left; saveUnsynced(); renderBalances();
+}
+function addToWalletInstant(amount){ instantClaimTotal = Math.round((instantClaimTotal + Number(amount||0))*100)/100; renderBalances(); }
+
+/* ===== সহজ Claim হিসাব: কাজ/গেম/ভিডিও শেষ -> Claim বাটন আসবে -> Claim চাপলেই টাকা My Balance/ওয়ালেটে ===== */
+let claimQueue = [], claimBusy = false, claimDoneState = false;
+function claimQueueKey(){ return 'easyEarnClaimQueue:' + ((user && (user.id || user.email)) || 'guest'); }
+function saveClaimQueue(){ try{ localStorage.setItem(claimQueueKey(), JSON.stringify(claimQueue)); }catch(e){} }
+function loadClaimQueue(){
+  try{ claimQueue = JSON.parse(localStorage.getItem(claimQueueKey())) || []; }catch(e){ claimQueue = []; }
+  if(!Array.isArray(claimQueue)) claimQueue = [];
+  claimQueue = claimQueue.filter(c => c && Number(c.amount) > 0 && c.network);
+  showClaimQueue();
+}
+function queueClaim(item, front){
+  if(!user){ msg('আগে লগইন করো, তারপর Claim করা যাবে 😊'); return false; }
+  item.amount = Math.round(Number(item.amount || 0) * 100) / 100;
+  if(item.amount <= 0) return false;
+  /* একই কাজের Claim দুইবার জমবে না */
+  if(item.taskId && claimQueue.some(c => c.taskId === item.taskId)){ showClaimQueue(); return true; }
+  if(front){ claimQueue.unshift(item); claimDoneState = false; } else claimQueue.push(item); saveClaimQueue(); showClaimQueue();
+  return true;
+}
+function showClaimQueue(){
+  const ov = $('claim-overlay'); if(!ov) return;
+  if(claimDoneState) return; /* সফল বার্তা দেখানো হচ্ছে, ঠিক আছে চাপলে পরেরটা আসবে */
+  const item = claimQueue[0];
+  if(!item){ ov.classList.remove('open'); return; }
+  $('claim-ic').textContent = '🎉';
+  $('claim-title').textContent = 'কাজ শেষ!';
+  $('claim-label').textContent = item.label || 'পুরস্কার তৈরি';
+  $('claim-amt').textContent = '+' + taka(item.amount);
+  $('claim-hint').textContent = 'Claim চাপলেই টাকা My Balance-এ যোগ হবে' + (claimQueue.length > 1 ? ' · আরও ' + bnNum(claimQueue.length - 1) + 'টা Claim বাকি' : '');
+  $('claim-balance').textContent = taka(walletBalance());
+  const btn = $('claim-now-btn');
+  btn.disabled = claimBusy;
+  btn.textContent = claimBusy ? 'যোগ হচ্ছে…' : '✅ Claim — ' + taka(item.amount);
+  ov.classList.add('open');
+}
+async function claimNow(){
+  if(claimDoneState){ /* সফল বার্তার পর: পরের Claim থাকলে সেটা, না থাকলে বন্ধ */
+    claimDoneState = false;
+    if(claimQueue.length) showClaimQueue(); else $('claim-overlay').classList.remove('open');
+    return;
+  }
+  const item = claimQueue[0];
+  if(!item || claimBusy) return;
+  if(!user){ msg('আগে লগইন করো 😊'); return; }
+  claimBusy = true; showClaimQueue();
+  const amount = item.amount;
+  /* Claim চাপার সাথে সাথে টাকা My Balance/ওয়ালেটে বাড়িয়ে দেখাও */
+  addToWalletInstant(amount);
+  if(item.kind === 'game' && typeof funTaka !== 'undefined'){
+    funTaka = Math.round((funTaka + amount) * 100) / 100;
+    funStore.set('easyFunTaka', funTaka); renderFunTaka(); saveScore(true);
+  }
+  $('claim-balance').textContent = taka(walletBalance());
+  let error = null;
+  try{
+    const res = await Promise.race([
+      sb.from('ad_claims').insert({ user_id:user.id, network:item.network, amount:amount, status:'pending' }),
+      new Promise(r => setTimeout(() => r({ error:{ message:'timeout' } }), 8000))
+    ]);
+    error = res && res.error;
+  }catch(e){ error = e; }
+  claimBusy = false;
+  if(error){ /* সার্ভারে সেভ না হলেও টাকা My Balance-এ যোগ হবে; পরে নিজে নিজে সিঙ্ক হবে */
+    instantClaimTotal = Math.round((instantClaimTotal - amount) * 100) / 100;
+    unsyncedClaims.push({ network:item.network, amount:amount }); saveUnsynced();
+  } else {
+    instantClaimTotal = Math.round((instantClaimTotal - amount) * 100) / 100;
+    pendingClaimTotal = Math.round((pendingClaimTotal + amount) * 100) / 100;
+  }
+  claimQueue.shift(); saveClaimQueue();
+  renderBalances();
+  if(item.taskId){ taskMark('Done', item.taskId); renderTaskButtons(); }
+  loadTodayCount();
+  msg('💰 +' + taka(amount) + ' My Balance-এ যোগ হয়েছে ✅ My Balance: ' + taka(walletBalance()));
+  /* পপআপেই নতুন My Balance দেখাও, যেন সাথে সাথে চোখে পড়ে */
+  claimDoneState = true;
+  $('claim-ic').textContent = '✅';
+  $('claim-title').textContent = 'টাকা যোগ হয়েছে!';
+  $('claim-label').textContent = (item.label || 'পুরস্কার') + ' · +' + taka(amount);
+  $('claim-amt').textContent = taka(walletBalance());
+  $('claim-hint').textContent = 'এটাই তোমার নতুন My Balance' + (claimQueue.length ? ' · আরও ' + bnNum(claimQueue.length) + 'টা Claim বাকি আছে' : '');
+  $('claim-balance').textContent = taka(walletBalance());
+  const btn = $('claim-now-btn');
+  btn.disabled = false;
+  btn.textContent = claimQueue.length ? 'পরের Claim দেখাও ➜' : 'ঠিক আছে ✅';
+  $('claim-overlay').classList.add('open');
+}
+
+function setAuth(signup){
+  signupMode = signup;
+  $('auth-title').textContent = signup ? 'রেজিস্ট্রেশন করো' : 'লগইন করো';
+  $('auth-sub').textContent = signup ? 'নাম, মোবাইল নম্বর, ইমেইল আর পাসওয়ার্ড দিয়ে ফ্রি অ্যাকাউন্ট খোলো। এক নম্বরে এক অ্যাকাউন্ট।' : 'তোমার ইমেইল আর পাসওয়ার্ড দিয়ে ঢোকো।';
+  $('auth-btn').textContent = signup ? 'অ্যাকাউন্ট খোলো ➜' : 'লগইন করো ➜';
+  $('auth-toggle').textContent = signup ? 'অ্যাকাউন্ট আছে? লগইন করো' : 'অ্যাকাউন্ট নেই? রেজিস্ট্রেশন করো';
+  $('tab-login').classList.toggle('on', !signup);
+  $('tab-signup').classList.toggle('on', signup);
+  $('name-wrap').classList.toggle('hide', !signup);
+  $('phone-wrap').classList.toggle('hide', !signup);
+  $('ref-wrap').classList.toggle('hide', !signup);
+}
+function toggleAuth(){ setAuth(!signupMode); }
+
+async function doAuth(){
+  const email = $('email').value.trim(), password = $('password').value;
+  if(!email || !password){ msg('ইমেইল আর পাসওয়ার্ড দাও'); return; }
+  if(signupMode){
+    const phone = normalizePhone($('phone').value);
+    if(!phone){ msg('⚠️ মোবাইল নম্বর দাও। নম্বর ছাড়া অ্যাকাউন্ট খোলা যাবে না।'); $('phone').focus(); return; }
+    if(!validBdPhone(phone)){ msg('⚠️ সঠিক ১১ ডিজিটের মোবাইল নম্বর দাও, যেমন 01XXXXXXXXX'); $('phone').focus(); return; }
+    const reg = deviceRegistry();
+    if(reg.phone && reg.phone === phone && reg.email && reg.email !== email.toLowerCase()){
+      msg('⚠️ এই মোবাইল নম্বর দিয়ে আগেই অ্যাকাউন্ট খোলা হয়েছে। এক নম্বরে এক অ্যাকাউন্ট — আগের অ্যাকাউন্টেই লগইন করো।'); return;
+    }
+    if(reg.email && reg.email === email.toLowerCase() && reg.phone && reg.phone !== phone){
+      msg('⚠️ এই ইমেইল দিয়ে আগেই অন্য নম্বরে অ্যাকাউন্ট খোলা হয়েছে। এক ফোনে এক অ্যাকাউন্ট — আগের অ্যাকাউন্টেই লগইন করো।'); return;
+    }
+    if(reg.phone === phone && reg.email === email.toLowerCase()){
+      msg('⚠️ এই নম্বর আর ইমেইল দিয়ে অ্যাকাউন্ট আগেই আছে। নতুন না খুলে লগইন করো।'); setAuth(false); return;
+    }
+    const existing = deviceAccountEmail();
+    if(existing && existing !== email.toLowerCase()){
+      renderDeviceWarning();
+      msg('⚠️ এক ফোনে শুধু একটা অ্যাকাউন্টই খোলা যাবে। এই ফোনে আগে অন্য অ্যাকাউন্ট ব্যবহার হয়েছে, আগের অ্যাকাউন্টেই লগইন করো।');
+      return;
+    }
+    if(existing === email.toLowerCase()){
+      renderDeviceWarning();
+      msg('⚠️ এই ফোনে এই অ্যাকাউন্টই আছে। নতুন অ্যাকাউন্ট না খুলে লগইন করো।');
+      setAuth(false);
+      return;
+    }
+  }
+  msg('অপেক্ষা করো…');
+  try{
+    if(signupMode){
+      const { data, error } = await sb.auth.signUp({ email, password,
+        options:{ data:{ name:$('name').value.trim(), phone:normalizePhone($('phone').value), mobile:normalizePhone($('phone').value), referred_by:$('refcode').value.trim().toUpperCase() } } });
+      if(error) throw error;
+      rememberDeviceAccount(email);
+      rememberDeviceRegistry(email, $('phone').value);
+      msg(data.session ? 'অ্যাকাউন্ট হয়ে গেছে ✅' : 'ইমেইলে যাচাই লিংক গেছে, ক্লিক করে লগইন করো');
+      if(data.session) await loadAll();
+    } else {
+      const { error } = await sb.auth.signInWithPassword({ email, password });
+      if(error) throw error;
+      rememberDeviceAccount(email);
+      rememberDeviceRegistry(email, deviceRegistry().email === email.toLowerCase() ? deviceRegistry().phone : '');
+      await loadAll();
+    }
+  }catch(e){ msg('হয়নি: ' + e.message); }
+}
+
+async function logout(){ sessionStorage.removeItem('easyEarnAdmin'); await sb.auth.signOut(); location.reload(); }
+
+async function sha256(t){ const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)); return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join(''); }
+function isOwner(){ return !!user && user.email === ADMIN_EMAIL; }
+async function adminUnlocked(){
+  if(!isOwner()) return false;
+  if(sessionStorage.getItem('easyEarnAdmin') === '1') return true;
+  const pass = prompt('অ্যাডমিন পাসওয়ার্ড দাও');
+  if(pass && await sha256(pass) === ADMIN_PASS_HASH){ sessionStorage.setItem('easyEarnAdmin','1'); return true; }
+  msg('অ্যাডমিন পাসওয়ার্ড ঠিক হয়নি');
+  return false;
+}
+let currentView = 'home', navReady = false;
+async function show(v, push){
+  if(v === 'admin' && !(await adminUnlocked())) v = 'home';
+  if(push !== false && navReady && v !== currentView){
+    try{ history.pushState({ view:v }, '', '#' + v); }catch(e){}
+  }
+  currentView = v;
+  ['home','ads','tasks','fun','wallet','ref','admin'].forEach(x => $('view-'+x).classList.toggle('hide', x !== v));
+  document.querySelectorAll('#topnav button').forEach(b => b.classList.toggle('on', b.dataset.v === v));
+  if(v === 'admin') loadAdmin();
+  if(v === 'tasks') renderTaskButtons();
+  if(v === 'ads'){ setTimeout(checkAdFill, 3500); setTimeout(tryAutoplayVideoAds, 1500); setTimeout(tryAutoplayVideoAds, 4000); }
+  window.scrollTo(0,0);
+}
+function goBack(){
+  const runner = $('task-runner');
+  if(runner && runner.classList.contains('open')){ closeTaskRunner(); return; }
+  if($('claim-overlay').classList.contains('open') && !claimBusy){ $('claim-overlay').classList.remove('open'); claimDoneState = false; return; }
+  if(currentView !== 'home'){ history.back(); setTimeout(() => { if(currentView !== 'home' && !history.state) show('home', false); }, 350); }
+  else msg('তুমি হোম পেজেই আছো 😊');
+}
+window.addEventListener('popstate', e => {
+  const v = (e.state && e.state.view) || 'home';
+  if(user) show(v, false);
+});
+function checkAdFill(){
+  const boxes = document.querySelectorAll('#view-ads .adbox');
+  const filled = [...boxes].some(b => b.querySelector('iframe,img,video') || b.textContent.trim().length > 0);
+  $('ad-pending').classList.toggle('hide', filled);
+}
+
+async function loadAll(){
+  const { data:{ user:u } } = await sb.auth.getUser();
+  user = u;
+  if(!user) return;
+  rememberDeviceAccount(user.email);
+  let { data:p } = await sb.from('profiles').select('*').eq('id', user.id).single();
+  if(!p){
+    const code = user.id.replace(/-/g,'').slice(0,8).toUpperCase();
+    const ins = await sb.from('profiles').insert({ id:user.id, email:user.email, name:'', referral_code:code }).select().single();
+    p = ins.data;
+  }
+  profile = p;
+  $('view-auth').classList.add('hide');
+  $('topnav').classList.remove('hide');
+  $('appbar').classList.remove('hide');
+  loadUnsynced();
+  $('nav-admin').classList.toggle('hide', user.email !== ADMIN_EMAIL);
+  $('uname').textContent = (profile && profile.name) || user.email;
+  $('mycode').textContent = profile ? profile.referral_code : '—';
+  renderBalances(); renderTaskButtons();
+  try{ history.replaceState({ view:'home' }, '', '#home'); }catch(e){}
+  navReady = true;
+  show('home', false);
+  retryUnsynced();
+  loadClaimQueue(); /* আগের না-করা Claim থাকলে আবার বাটন আসবে */
+  loadLists();
+}
+
+function withdrawEligibleAt(){ return profile && profile.created_at ? new Date(new Date(profile.created_at).getTime() + WITHDRAW_AFTER_DAYS*864e5) : null; }
+function renderWithdrawEligibility(){
+  const el = $('withdraw-eligibility'); if(!el || !profile) return;
+  const at = withdrawEligibleAt(), now = new Date();
+  if(at && now < at){
+    const days = Math.ceil((at - now)/864e5);
+    el.textContent = '⏳ তোমার অ্যাকাউন্টের ৭ দিন এখনো হয়নি। আর ' + bnNum(days) + ' দিন পর (' + at.toLocaleDateString('bn-BD') + ') টাকা তোলার অনুরোধ পাঠাতে পারবে, যদি তোলা-যাবে ব্যালেন্স ৳৫০ হয়।';
+  } else if(Number(profile.available_balance) < MIN_WITHDRAW){
+    el.textContent = '⏳ ৭ দিন পার হয়েছে। এখন মালিক বিজ্ঞাপন কোম্পানি থেকে টাকা পেয়ে ব্যালেন্স ছেড়ে দিলে এবং তোলা-যাবে ব্যালেন্স ৳৫০ হলেই টাকা তুলতে পারবে।';
+  } else {
+    el.textContent = '✅ তুমি এখন টাকা তোলার অনুরোধ পাঠাতে পারো।';
+  }
+}
+function renderBalances(){
+  if($('top-balance')) $('top-balance').textContent = taka(walletBalance());
+  if(!profile) return;
+  $('pending').textContent = $('pending2').textContent = taka(walletBalance());
+  $('available').textContent = $('available2').textContent = taka(profile.available_balance);
+  if($('total-balance')) $('total-balance').textContent = taka(walletBalance());
+  if($('total-pending')) $('total-pending').textContent = taka(walletBalance());
+  if($('total-available')) $('total-available').textContent = taka(profile.available_balance);
+  renderWithdrawEligibility();
+}
+
+async function refreshProfile(){
+  const { data } = await sb.from('profiles').select('*').eq('id', user.id).single();
+  if(data){ profile = data; renderBalances(); }
+}
+
+async function loadTodayCount(){
+  try{
+  const start = new Date(); start.setHours(0,0,0,0);
+  const { count } = await sb.from('ad_claims').select('*', { count:'exact', head:true })
+    .eq('user_id', user.id).neq('network','referral').gte('created_at', start.toISOString());
+  const n = count || 0;
+  const t = bnNum(n) + 'টা';
+  if($('today-count')) $('today-count').textContent = t;
+  if($('today-count2')) $('today-count2').textContent = t;
+  renderTaskButtons();
+  return n;
+  }catch(e){ return 0; }
+}
+
+async function loadLists(){
+  loadTodayCount();
+  sb.rpc('my_referral_count').then(({ data }) => {
+    if(data !== null && data !== undefined && $('ref-count')) $('ref-count').textContent = bnNum(data) + ' জন';
+  });
+  const tx = await sb.from('transactions').select('*').eq('user_id', user.id).order('created_at',{ascending:false}).limit(20);
+  if(tx.data && tx.data.length)
+    $('txlist').innerHTML = tx.data.map(t =>
+      `<div class="row"><span>${esc(t.note || t.type)}</span><span><b>${taka(t.amount)}</b> <span class="chip">${statusBn(t.status)}</span></span></div>`).join('');
+  const pc = await sb.from('ad_claims').select('amount,network').eq('user_id', user.id).eq('status','pending').neq('network','referral');
+  if(pc.data){ pendingClaimTotal = Math.round(pc.data.reduce((a,c)=>a+Number(claimAmount(c)||0),0)*100)/100; renderBalances(); }
+  const cl = await sb.from('ad_claims').select('*').eq('user_id', user.id).order('created_at',{ascending:false}).limit(20);
+  if(cl.data && cl.data.length)
+    $('claimlist').innerHTML = cl.data.map(c =>
+      `<div class="row"><span>${claimLabel(c)}</span><span><b>${taka(claimAmount(c))}</b> <span class="chip">${c.network==='referral'?statusBn(c.status):claimStatusBn(c.status)}</span></span></div>`).join('');
+  const rb = await sb.from('ad_claims').select('*').eq('user_id', user.id).eq('network','referral').order('created_at',{ascending:false}).limit(20);
+  if(rb.data && rb.data.length)
+    $('refbonuslist').innerHTML = rb.data.map(c =>
+      `<div class="row"><span>🎁 বন্ধু অ্যাক্টিভ থেকে উইথড্র করলে বোনাস</span><span><b>${taka(claimAmount(c))}</b> <span class="chip">${statusBn(c.status)}</span></span></div>`).join('');
+  const w = await sb.from('withdrawals').select('*').eq('user_id', user.id).order('created_at',{ascending:false}).limit(20);
+  if(w.data && w.data.length)
+    $('wlist').innerHTML = w.data.map(x =>
+      `<div class="row"><span>${esc(x.method)} ${esc(x.number)}</span><span><b>${taka(x.amount)}</b> <span class="chip">${statusBn(x.status)}</span></span></div>`).join('');
+}
+
+function taskDateKey(){ const d=new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+function taskStoreKey(kind){ return 'easyEarnTasks'+kind+':'+((user&&(user.id||user.email))||'guest')+':'+taskDateKey(); }
+function taskSet(kind){ try{ return new Set(JSON.parse(localStorage.getItem(taskStoreKey(kind)))||[]); }catch(e){ return new Set(); } }
+function taskMark(kind,id){ try{ const set=taskSet(kind); set.add(id); localStorage.setItem(taskStoreKey(kind), JSON.stringify([...set])); }catch(e){} }
+function renderTaskButtons(){
+  const done=taskSet('Done'), started=taskSet('Started');
+  document.querySelectorAll('.task-btn').forEach(b=>{
+    const id=b.dataset.task;
+    if(done.has(id)){ b.disabled=true; b.textContent='আজ করা হয়েছে ✅'; }
+    else { b.disabled=false;
+      const m=String(b.getAttribute('onclick')||'').match(/,\s*([0-9.]+)/);
+      if(claimQueue.some(c => c.taskId === id)) b.textContent='✅ Claim' + (m ? ' — ' + taka(Number(m[1])) : '');
+      else if(started.has(id)) b.textContent='▶ আবার Start';
+      else b.textContent='▶ Start — কাজ শুরু';
+    }
+  });
+}
+async function submitClaim(network, amount, front){
+  if(!user){ msg('আগে লগইন করো 😊'); return false; }
+  const taskId = String(network).startsWith('task-') ? String(network).slice(5) : network;
+  if(taskSet('Done').has(taskId)){ msg('এই কাজটা আজ করা হয়েছে ✅ কাল আবার করা যাবে।'); renderTaskButtons(); return false; }
+  /* কাজ শেষ: এখন Claim বাটন আসবে, Claim চাপলেই টাকা My Balance-এ যোগ হবে */
+  return queueClaim({ kind:'task', network:network, amount:(amount || REWARD), taskId:taskId,
+    label: claimLabel({ network:network }) + ' শেষ হয়েছে' }, front);
+}
+let pendingGameTask = null, runnerTask = null, runnerTimer = null;
+function openTaskRunner(id, amount, title, seconds){
+  runnerTask = { id:id, amount:amount };
+  $('runner-title').textContent = title || 'কাজ';
+  $('task-runner').classList.add('open');
+  $('runner-step3').classList.remove('on');
+  const btn = $('runner-claim'); btn.disabled = true;
+  let left = seconds;
+  const tick = () => {
+    $('runner-bar').style.width = Math.round((seconds - left) / seconds * 100) + '%';
+    if(left > 0){
+      $('runner-msg').textContent = '📺 বিজ্ঞাপনটা দেখো… আর ' + bnNum(left) + ' সেকেন্ড, তারপর Claim বাটন চালু হবে।';
+      btn.textContent = '⏳ অপেক্ষা করো… ' + bnNum(left) + ' সেকেন্ড';
+    } else {
+      clearInterval(runnerTimer);
+      $('runner-bar').style.width = '100%';
+      $('runner-step3').classList.add('on');
+      $('runner-msg').textContent = '✅ কাজ শেষ! এখন Claim চাপো, টাকা My Balance-এ যোগ হবে।';
+      btn.disabled = false;
+      btn.textContent = '✅ Claim — ' + taka(amount);
+    }
+  };
+  tick();
+  clearInterval(runnerTimer);
+  runnerTimer = setInterval(() => { left--; tick(); if(left < 0) clearInterval(runnerTimer); }, 1000);
+}
+function closeTaskRunner(){
+  clearInterval(runnerTimer);
+  $('task-runner').classList.remove('open');
+  runnerTask = null;
+}
+async function claimTaskRunner(){
+  if(!runnerTask) return;
+  const t = runnerTask;
+  closeTaskRunner();
+  const ok = await submitClaim(t.id === 'checkin' ? 'checkin' : 'task-' + t.id, t.amount, true);
+  if(ok) claimNow(); /* Claim চাপলেই টাকা যোগ, সফল পপআপে নতুন My Balance */
+}
+async function doSmallTask(id, amount, target){
+  if(!user){ msg('আগে লগইন করো, তারপর কাজ করো 😊'); const a=$('authcard'); if(a) a.scrollIntoView(); return; }
+  if(taskSet('Done').has(id)){ msg('এই কাজটা আজ করা হয়েছে ✅ কাল আবার করা যাবে।'); renderTaskButtons(); return; }
+  if(claimQueue.some(c => c.taskId === id)){ showClaimQueue(); return; }
+  taskMark('Started', id); renderTaskButtons();
+  const card = document.querySelector('.task-btn[data-task="' + id + '"]');
+  const title = card && card.closest('.feat') ? card.closest('.feat').querySelector('h3').textContent : 'কাজ';
+  if(id === 'video'){
+    show('ads');
+    msg('🎬 ভিডিওটা পুরো দেখো, শেষ হলে নিচে ✅ Claim বাটন আসবে।');
+    setTimeout(() => watchRewarded(), 400);
+    return;
+  }
+  if(target === 'fun'){
+    pendingGameTask = { id:id, amount:amount, title:title };
+    show('fun');
+    msg('🎮 গেম খেলো! জিতলেই Claim বাটন আসবে, Claim চাপলেই গেমের টাকা + কাজের ' + taka(amount) + ' My Balance-এ যোগ হবে।');
+    return;
+  }
+  if(id === 'bkash' && !/^01\d{9}$/.test(($('wnumber')||{}).value||'')){
+    show('wallet');
+    msg('আগে ওয়ালেটে সঠিক ১১ ডিজিটের বিকাশ নম্বর বসাও, তারপর ← ফিরে গিয়ে আবার Start চাপো 😊');
+    return;
+  }
+  if(target === 'share'){
+    const url = location.origin + location.pathname;
+    try{ if(navigator.share) await navigator.share({title:'easy Earn', text:'কাজ করো, আয় করো, এগিয়ে যাও!', url}); else await navigator.clipboard.writeText(url); }catch(e){}
+  }
+  if(target === 'refshare') copyRef();
+  const seconds = id === 'banner' ? 15 : id === 'checkin' ? 5 : 8;
+  openTaskRunner(id, amount, title, seconds);
+}
+
+async function dailyCheckin(){
+  if(!user){ msg('আগে লগইন করো, তারপর চেক-ইন করো 😊'); document.getElementById('authcard').scrollIntoView(); return; }
+  if(taskSet('Done').has('checkin')){ msg('আজকের চেক-ইন হয়ে গেছে ✅ কাল আবার করো।'); return; }
+  await submitClaim('checkin', 0.10);
+}
+
+let videoClaimReady = false, videoTimer = null;
+function tryAutoplayVideoAds(){
+  document.querySelectorAll('#video-ad-box video').forEach(v => {
+    try{ v.muted = true; v.setAttribute('muted',''); v.setAttribute('playsinline',''); v.autoplay = true; const pr = v.play(); if(pr && pr.catch) pr.catch(()=>{}); }catch(e){}
+  });
+}
+async function watchRewarded(){
+  if(taskSet('Done').has('video')){ msg('ভিডিওর কাজটা আজ করা হয়েছে ✅ বাকি কাজগুলো করো, কাল আবার ভিডিও দেখা যাবে।'); return; }
+  $('video-ad-box').scrollIntoView({behavior:'smooth'});
+  tryAutoplayVideoAds();
+  if(window.AmanahAds && AmanahAds.showRewarded){
+    AmanahAds.showRewarded({
+      onReward: () => { videoClaimReady = true; $('watch-timer').textContent = '✅ দেখা শেষ! নিচে Claim বাটন এসেছে, Claim চাপো।'; $('claim-video-btn').classList.remove('hide'); }, 
+      onNoAd: () => startVideoWatchTimer()
+    });
+  } else {
+    startVideoWatchTimer();
+  }
+}
+function startVideoWatchTimer(){
+  videoClaimReady = false;
+  $('claim-video-btn').classList.add('hide');
+  let left = 20;
+  $('watch-timer').textContent = '📺 উপরের ভিডিও বিজ্ঞাপনটা দেখো… আর ' + bnNum(left) + ' সেকেন্ড';
+  clearInterval(videoTimer);
+  videoTimer = setInterval(() => {
+    left--; tryAutoplayVideoAds();
+    if(left > 0){ $('watch-timer').textContent = '📺 উপরের ভিডিও বিজ্ঞাপনটা দেখো… আর ' + bnNum(left) + ' সেকেন্ড'; return; }
+    clearInterval(videoTimer);
+    videoClaimReady = true;
+    $('watch-timer').textContent = '✅ দেখা শেষ! নিচে Claim বাটন এসেছে, Claim চাপো।';
+    $('claim-video-btn').classList.remove('hide');
+  }, 1000);
+}
+async function claimVideoReward(){
+  if(!videoClaimReady){ msg('আগে পুরো ভিডিওটা দেখো 😊'); return; }
+  videoClaimReady = false;
+  $('claim-video-btn').classList.add('hide');
+  $('watch-timer').textContent = '';
+  const ok = await submitClaim('task-video', 2, true);
+  if(ok) claimNow();
+}
+
+async function requestWithdraw(){
+  const method = $('wmethod').value, number = $('wnumber').value.trim(), amount = parseFloat($('wamount').value);
+  if(!/^01\d{9}$/.test(number)){ msg('সঠিক ১১ ডিজিটের মোবাইল নম্বর দাও'); return; }
+  const eligibleAt = withdrawEligibleAt();
+  if(eligibleAt && new Date() < eligibleAt){ msg('অ্যাকাউন্টের ৭ দিন হয়নি। ' + eligibleAt.toLocaleDateString('bn-BD') + ' তারিখের পর টাকা তুলতে পারবে।'); return; }
+  if(!amount || amount < MIN_WITHDRAW){ msg('সর্বনিম্ন ৳৫০ তোলা যাবে'); return; }
+  if(profile && amount > Number(profile.available_balance)){ msg('তোলা-যাবে ব্যালেন্স কম আছে। মালিক কোম্পানি থেকে টাকা পেয়ে ব্যালেন্স ছাড়লে তোলা যাবে।'); return; }
+  const { error } = await sb.from('withdrawals').insert({ user_id:user.id, method, number, amount, status:'pending' });
+  if(error){ msg('হয়নি: ' + error.message); return; }
+  msg('তোলার অনুরোধ পাঠানো হয়েছে ✅');
+  loadLists();
+}
+
+function copyRef(){
+  const link = location.origin + location.pathname + '?ref=' + (profile ? profile.referral_code : '');
+  navigator.clipboard.writeText(link).then(() => msg('লিংক কপি হয়েছে ✅'));
+}
+
+const fmtDate = d => d ? new Date(d).toLocaleString('bn-BD',{day:'numeric',month:'long',year:'numeric',hour:'numeric',minute:'2-digit'}) : '—';
+function copyNumber(num, btn){
+  const done = () => { if(btn){ const t=btn.textContent; btn.textContent='✅ কপি হয়েছে'; setTimeout(()=>btn.textContent=t,1500); } msg('নম্বর কপি হয়েছে ✅ ' + num); };
+  if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(num).then(done).catch(()=>msg('নম্বর: ' + num));
+  else msg('নম্বর: ' + num);
+}
+async function loadAdmin(){
+  if(!(await adminUnlocked())){ show('home'); return; }
+  const [us, cl, w, paid] = await Promise.all([
+    sb.from('profiles').select('*').order('created_at',{ascending:false}).limit(200),
+    sb.from('ad_claims').select('*').eq('status','pending').order('created_at',{ascending:false}),
+    sb.from('withdrawals').select('*').eq('status','pending').order('created_at',{ascending:false}),
+    sb.from('withdrawals').select('*').eq('status','paid').order('created_at',{ascending:false}).limit(100)
+  ]);
+  const users = us.data || [], claims = cl.data || [], reqs = w.data || [], paids = paid.data || [];
+  const byId = {}; users.forEach(p => byId[p.id] = p);
+  const who = uid => { const p = byId[uid]; return p ? esc(p.name || p.email) : 'অজানা ব্যবহারকারী'; };
+  const emailOf = uid => { const p = byId[uid]; return p ? esc(p.email) : esc(uid); };
+  const sum = (arr,f) => arr.reduce((a,x)=>a+Number(f(x)||0),0);
+  const paidByUser = {}; paids.forEach(x => paidByUser[x.user_id] = (paidByUser[x.user_id]||0) + Number(x.amount||0));
+
+  const ownerPending = sum(users,p=>p.pending_balance), ownerAvailable = sum(users,p=>p.available_balance);
+  if($('owner-total')) $('owner-total').textContent = taka(ownerPending+ownerAvailable);
+  if($('owner-claims')) $('owner-claims').textContent = taka(sum(claims,c=>claimAmount(c)));
+  if($('owner-pending')) $('owner-pending').textContent = taka(ownerPending);
+  if($('owner-available')) $('owner-available').textContent = taka(ownerAvailable);
+  if($('owner-paid')) $('owner-paid').textContent = taka(sum(paids,x=>x.amount));
+  if($('owner-users')) $('owner-users').textContent = bnNum(users.length) + ' জন';
+  if($('owner-reqs')) $('owner-reqs').textContent = taka(sum(reqs,x=>x.amount));
+
+  $('admin-stats').innerHTML = [
+    ['👥','মোট ব্যবহারকারী', bnNum(users.length) + ' জন'],
+    ['💸','টাকা দেওয়া বাকি', taka(sum(reqs,x=>x.amount)) + '<br><small>' + bnNum(reqs.length) + 'টা অনুরোধ</small>'],
+    ['✅','মোট টাকা দেওয়া শেষ', taka(sum(paids,x=>x.amount))],
+    ['🏆','দাবি যাচাই বাকি', bnNum(claims.length) + 'টা'],
+    ['⏳','সবার অপেক্ষমাণ ব্যালেন্স', taka(sum(users,p=>p.pending_balance))],
+    ['👛','সবার তোলা-যাবে ব্যালেন্স', taka(sum(users,p=>p.available_balance))]
+  ].map(a=>`<div class="statcard"><div class="ic">${a[0]}</div><div class="lbl">${a[1]}</div><div class="amt">${a[2]}</div></div>`).join('');
+
+  $('admin-withdrawals').innerHTML = reqs.length ? reqs.map(x =>
+    `<div class="adminitem">
+       <div class="who">${who(x.user_id)}</div>
+       <div class="meta">${emailOf(x.user_id)}<br>📅 ${fmtDate(x.created_at)} · <span class="chip">${statusBn(x.status)}</span></div>
+       <div class="meta" style="margin-top:8px">${esc(x.method)} নম্বর:</div>
+       <div class="paynum">${esc(x.number)}</div>
+       <div class="meta">উত্তোলনের টাকা: <span class="payamt">${taka(x.amount)}</span></div>
+       <div class="adminbtns">
+         <button class="copybtn" onclick="copyNumber('${esc(x.number)}',this)">📋 নম্বর কপি করো</button>
+         <button onclick="adminRpc('approve_withdrawal','${x.id}')">✅ টাকা দিয়েছি</button>
+         <button class="ghost" onclick="adminRpc('reject_withdrawal','${x.id}')">❌ বাতিল</button>
+       </div>
+     </div>`).join('')
+    : '<p class="muted">কোনো টাকা তোলার অনুরোধ নেই 😊</p>';
+
+  $('admin-paid').innerHTML = paids.length ? paids.map(x =>
+    `<div class="adminitem">
+       <div class="who">${who(x.user_id)} <span class="chip paidchip">✅ দেওয়া শেষ</span></div>
+       <div class="meta">${emailOf(x.user_id)}<br>📅 ${fmtDate(x.created_at)}</div>
+       <div class="paynum">${esc(x.method)} · ${esc(x.number)}</div>
+       <div class="meta">দেওয়া টাকা: <span class="payamt">${taka(x.amount)}</span></div>
+       <div class="adminbtns"><button class="copybtn ghost" onclick="copyNumber('${esc(x.number)}',this)">📋 নম্বর কপি করো</button></div>
+     </div>`).join('')
+    : '<p class="muted">এখনো কাউকে টাকা দেওয়া হয়নি।</p>';
+
+  $('admin-users').innerHTML = users.length ? users.map(p => {
+    const got = paidByUser[p.id] || 0;
+    const total = Number(p.pending_balance||0) + Number(p.available_balance||0) + got;
+    return `<div class="adminitem">
+       <div class="who">${esc(p.name || p.email)}</div>
+       <div class="meta">${esc(p.email)}<br>${p.phone ? '📱 ' + esc(p.phone) + '<br>' : ''}👥 রেফারেল কোড: ${esc(p.referral_code)} · 📅 যোগ দিয়েছে ${fmtDate(p.created_at)}</div>
+       <div class="balrow">
+         <span>⏳ অপেক্ষমাণ<b>${taka(p.pending_balance)}</b></span>
+         <span>👛 তোলা যাবে<b>${taka(p.available_balance)}</b></span>
+         <span>✅ পেয়েছে<b>${taka(got)}</b></span>
+         <span>💰 মোট আয়<b>${taka(total)}</b></span>
+       </div>
+       <div class="adminbtns"><button onclick="releasePending('${p.id}')">🔓 ব্যালেন্স ছেড়ে দাও</button></div>
+     </div>`; }).join('')
+    : '<p class="muted">কেউ নেই</p>';
+
+  $('admin-claims').innerHTML = claims.length ? claims.map(c =>
+    `<div class="adminitem">
+       <div class="who">${claimLabel(c)} · <span class="payamt">${taka(claimAmount(c))}</span></div>${c.network === 'referral' ? '<div class="meta" style="color:#ffe9a8;font-weight:700">⚠️ বন্ধু অ্যাক্টিভ থেকে টাকা উইথড্র সফল হলেই এই ৳১ অনুমোদন দাও, এর আগে নয়।</div>' : ''}
+       <div class="meta">${who(c.user_id)}<br>${emailOf(c.user_id)}<br>📅 ${fmtDate(c.created_at)} · <span class="chip">${statusBn(c.status)}</span></div>
+       <div class="adminbtns">
+         <button onclick="adminRpc('approve_claim','${c.id}','${c.network}')">✅ অনুমোদন</button>
+         <button class="ghost" onclick="adminRpc('reject_claim','${c.id}')">❌ বাতিল</button>
+       </div>
+     </div>`).join('')
+    : '<p class="muted">কোনো দাবি নেই 😊</p>';
+}
+
+async function adminRpc(fn, id, network){
+  if(!(await adminUnlocked())) return;
+  const confirms = {
+    approve_withdrawal:'বিকাশে টাকা পাঠানো শেষ? তাহলে “টাকা দিয়েছি” হিসেবে সেভ হবে।',
+    reject_withdrawal:'এই টাকা তোলার অনুরোধ বাতিল করবে?',
+    reject_claim:'এই দাবি বাতিল করবে?'
+  };
+  if(fn === 'approve_claim' && network === 'referral' && !confirm('বন্ধু অ্যাক্টিভ থেকে টাকা উইথড্র সফল করেছে? তাহলেই রেফারেলের ৳১ অনুমোদন দাও। এর আগে অনুমোদন দিও না।')) return;
+  if(confirms[fn] && !confirm(confirms[fn])) return;
+  const arg = fn.includes('claim') ? { claim_id:id } : { w_id:id };
+  const { error } = await sb.rpc(fn, arg);
+  msg(error ? 'হয়নি: ' + error.message : (fn === 'approve_withdrawal' ? '✅ টাকা দেওয়া শেষের তালিকায় উঠেছে' : 'হয়ে গেছে ✅'));
+  loadAdmin(); refreshProfile();
+}
+
+async function releasePending(uid){
+  if(!(await adminUnlocked())) return;
+  const { error } = await sb.rpc('release_pending', { target_user:uid });
+  msg(error ? 'হয়নি: ' + error.message : 'ব্যালেন্স ছেড়ে দেওয়া হয়েছে ✅');
+  loadAdmin(); refreshProfile();
+}
+
+// referral from link
+const refParam = new URLSearchParams(location.search).get('ref');
+if(refParam){ setAuth(true); $('refcode').value = refParam.toUpperCase(); }
+renderDeviceWarning();
+
+/* ===== টাইম পাস ===== */
+const funStore={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const bnTaka = n => '৳' + bnNum(Number(n||0).toFixed(2));
+/* আগের হিসাব থাকলে ১ = ৳০.০১ হিসেবে টাকায় বদলে নেওয়া হয় */
+let funTaka=funStore.get('easyFunTaka',null);
+if(funTaka==null){funTaka=Math.round((funStore.get('easyFunPoints',0)||0))/100;funStore.set('easyFunTaka',funTaka);}
+function renderFunTaka(){const e=$('fun-taka');if(e)e.textContent=bnTaka(funTaka);}
+/* গেম শেষ/জিতলেই Claim বাটন আসবে; Claim চাপলেই টাকা My Balance/ওয়ালেটে যোগ হবে */
+function addGameTaka(amount,why,gameId,capKey,capLimit){
+ amount=Math.round(Number(amount||0)*100)/100;
+ if(amount<=0)return;
+ if(!user){msg('💰 গেমে জিতেছো! টাকা নিতে আগে লগইন করো 😊');return;}
+ if(capKey&&!capPlay(capKey,capLimit)){msg('আজকের এই গেমের টাকার সীমা শেষ 😊 কাল আবার খেলো। মাঝখানে বিজ্ঞাপন দেখে আয় করো!');return;}
+ queueClaim({kind:'game',network:'game-'+gameId,amount:amount,label:'🎮 '+why+' শেষ হয়েছে'});
+ if(pendingGameTask && !taskSet('Done').has(pendingGameTask.id)){
+   queueClaim({kind:'task',network:'task-'+pendingGameTask.id,amount:pendingGameTask.amount,taskId:pendingGameTask.id,label:'🧩 '+pendingGameTask.title+' কাজ শেষ হয়েছে'});
+   pendingGameTask = null;
+ }
+ msg('🎉 গেম শেষ! Claim বাটন এসেছে, Claim চাপলেই +'+bnTaka(amount)+' My Balance-এ যোগ হবে।');
+}
+const QUIZ=[
+ ['বাংলাদেশের রাজধানী কোনটি?',['ঢাকা','চট্টগ্রাম','খুলনা','রাজশাহী'],0],
+ ['পানির রাসায়নিক সংকেত কোনটি?',['CO2','H2O','O2','NaCl'],1],
+ ['সূর্য কোন দিকে ওঠে?',['পশ্চিমে','উত্তরে','পূর্বে','দক্ষিণে'],2],
+ ['বাংলাদেশের জাতীয় ফল কোনটি?',['আম','কাঁঠাল','লিচু','কলা'],1],
+ ['এক সপ্তাহে কয় দিন?',['৫ দিন','৬ দিন','৭ দিন','৮ দিন'],2],
+ ['মানুষের শরীরে হৃৎপিণ্ড কয়টি?',['১টি','২টি','৩টি','৪টি'],0],
+ ['পৃথিবীর সবচেয়ে বড় মহাসাগর কোনটি?',['আটলান্টিক','ভারত','প্রশান্ত','আর্কটিক'],2],
+ ['বাংলা বর্ণমালায় স্বরবর্ণ কয়টি?',['৯টি','১০টি','১১টি','১২টি'],2],
+ ['চাঁদে প্রথম পা রাখেন কে?',['ইউরি গ্যাগারিন','নিল আর্মস্ট্রং','বাজ অলড্রিন','মাইকেল কলিন্স'],1],
+ ['১২ × ৮ = কত?',['৮৪','৯৬','১০৮','৮৮'],1]
+];
+let quizI=Math.floor(Math.random()*QUIZ.length),quizDone=0,quizRight=0,quizAnswered=false;
+
+let adOverlayCb=null,adOverlayTimer=null;
+function showAdOverlay(cb){
+ const ov=$('ad-overlay'),btn=$('ad-overlay-close'),msg=$('ad-overlay-msg');
+ if(!ov){if(cb)cb();return;}
+ adOverlayCb=cb||null;ov.classList.add('open');btn.disabled=true;
+ let left=5;msg.textContent='বিজ্ঞাপন দেখো… '+bnNum(left)+' সেকেন্ড';
+ clearInterval(adOverlayTimer);
+ adOverlayTimer=setInterval(()=>{left--;if(left>0){msg.textContent='বিজ্ঞাপন দেখো… '+bnNum(left)+' সেকেন্ড';}else{clearInterval(adOverlayTimer);btn.disabled=false;msg.textContent='এবার বন্ধ করতে পারো ✅';closeAdOverlay();}},1000);
+}
+function closeAdOverlay(){
+ const ov=$('ad-overlay');if(ov)ov.classList.remove('open');
+ clearInterval(adOverlayTimer);
+ const cb=adOverlayCb;adOverlayCb=null;if(cb)cb();
+}
+document.addEventListener('DOMContentLoaded',()=>{const b=$('ad-overlay-close');if(b)b.addEventListener('click',closeAdOverlay);});
+function renderQuiz(){
+ const q=QUIZ[quizI];quizAnswered=false;
+ $('quiz-progress').textContent='প্রশ্ন '+(bnNum(quizDone+1))+' · ঠিক হয়েছে '+bnNum(quizRight)+'টা · ঠিক উত্তরে Claim বাটন আসবে, Claim চাপলেই ৳০.০২ ওয়ালেটে যোগ হবে, দিনে ১০ বার';
+ $('quiz-q').textContent=q[0];$('quiz-msg').textContent='';
+ $('quiz-opts').innerHTML=q[1].map((o,i)=>'<button type="button" class="ghost quizopt" onclick="answerQuiz(this,'+i+')">'+esc(o)+'</button>').join('');
+}
+function answerQuiz(btn,i){
+ if(quizAnswered)return;quizAnswered=true;quizDone++;
+ const right=QUIZ[quizI][2];
+ [...$('quiz-opts').children].forEach((b,j)=>{b.disabled=true;if(j===right)b.classList.add('right');});
+ if(i===right){quizRight++;$('quiz-msg').textContent='✅ ঠিক হয়েছে!';addGameTaka(0.02,'কুইজের ঠিক উত্তর','quiz','quiz',10);}
+ else{btn.classList.add('wrong');$('quiz-msg').textContent='❌ হয়নি, সবুজটাই ঠিক উত্তর।';}
+ renderFunTaka();
+}
+function nextQuiz(){showAdOverlay(()=>{quizI=(quizI+1+Math.floor(Math.random()*(QUIZ.length-1)))%QUIZ.length;renderQuiz();});}
+
+const MEM_ICONS=['🍎','🐱','🚗','⚽','🌸','🎸'];
+let memOpen=[],memMoves=0,memPairs=0,memLock=false;
+function startMemory(){
+ const cards=[...MEM_ICONS,...MEM_ICONS].sort(()=>Math.random()-.5);
+ memOpen=[];memMoves=0;memPairs=0;memLock=false;
+ $('mem-grid').innerHTML=cards.map((c,i)=>'<button type="button" class="memcard" data-icon="'+c+'" onclick="flipCard(this)">❓</button>').join('');
+ $('mem-msg').textContent='চাল: ০ · জোড়া: ০/৬';
+}
+function flipCard(card){
+ if(memLock||card.classList.contains('open')||card.classList.contains('done'))return;
+ card.textContent=card.dataset.icon;card.classList.add('open');memOpen.push(card);
+ if(memOpen.length<2)return;
+ memMoves++;const[a,b]=memOpen;memOpen=[];
+ if(a.dataset.icon===b.dataset.icon){
+   a.classList.add('done');b.classList.add('done');memPairs++;
+   if(memPairs===6){const amt=Math.min(0.10,Math.max(0.02,(12-memMoves)*0.01));$('mem-msg').textContent='🎉 শেষ! '+bnNum(memMoves)+' চালে সব জোড়া মিলেছে।';addGameTaka(amt,'মেমোরি গেম শেষ','memory','memory',3);saveScore(true);return;}
+ }else{
+   memLock=true;setTimeout(()=>{a.textContent='❓';b.textContent='❓';a.classList.remove('open');b.classList.remove('open');memLock=false;},750);
+ }
+ $('mem-msg').textContent='চাল: '+bnNum(memMoves)+' · জোড়া: '+bnNum(memPairs)+'/৬';
+}
+
+let wheelDeg=0,spinning=false;
+function spinWheel(){
+ if(spinning)return;
+ const today=new Date().toDateString();let rec=funStore.get('easyFunSpin',{day:today,n:0});
+ if(rec.day!==today)rec={day:today,n:0};
+ if(rec.n>=5){$('spin-msg').textContent='আজকের ৫টা স্পিন শেষ 😊 কাল আবার এসো।';return;}
+ /* স্পিন বাটনে PureAdz interstitial বাঁধা (data-hz-trigger) — আগে বিজ্ঞাপন, তারপর স্পিন।
+    বিজ্ঞাপন না এলে/অনুমোদন বাকি থাকলেও ৫ সেকেন্ড পর স্পিন হবেই। */
+ spinning=true;$('spin-btn').disabled=true;
+ $('spin-msg').textContent='📺 আগে বিজ্ঞাপনটা দেখো… তারপর স্পিন হবে';
+ showAdOverlay(()=>{rec.n++;funStore.set('easyFunSpin',rec);doSpin(rec);});
+}
+function doSpin(rec){
+ const prizes=[0.01,0.02,0.03,0.03,0.05,0.05,0.08,0.10];const idx=Math.floor(Math.random()*prizes.length);
+ wheelDeg+=1440+(360-idx*45);$('wheel').style.transform='rotate('+wheelDeg+'deg)';
+ $('spin-msg').textContent='ঘুরছে… আজ বাকি স্পিন: '+bnNum(5-rec.n)+'টা';
+ setTimeout(()=>{spinning=false;$('spin-btn').disabled=false;$('wheel').innerHTML='💰<br>'+bnTaka(prizes[idx]);$('spin-msg').textContent='🎉 '+bnTaka(prizes[idx])+' পেয়েছো! Claim চাপো।';addGameTaka(prizes[idx],'স্পিন থেকে','spin');},3300);
+}
+
+const JOKES=[
+ 'শিক্ষক: বলো তো, ২ আর ২ যোগ করলে কত হয়? ছাত্র: স্যার, বই দেখে বলি? শিক্ষক: কেন? ছাত্র: বইয়ে তো সব উত্তরই থাকে! 😂',
+ 'রোগী: ডাক্তার সাহেব, আমি সব ভুলে যাই। ডাক্তার: কবে থেকে? রোগী: কী কবে থেকে? 😂',
+ 'এক লোক বাজারে গিয়ে বলল, “ভাই, এমন একটা ঘড়ি দেন যেটা সময় নষ্ট করে না।” দোকানদার বলল, “তাহলে ঘড়ি না কিনলেই হয়!” 😂',
+ 'ছেলে: মা, আজ স্কুলে সবাই আমাকে বুদ্ধিমান বলেছে। মা: কেন? ছেলে: আমি চুপ করে ছিলাম! 😂',
+ 'বন্ধু: তোর ফোনের ব্যাটারি এত তাড়াতাড়ি শেষ হয় কেন? আমি: কারণ ও আমার মতোই সারাদিন ব্যস্ত থাকে! 😂',
+ 'শিক্ষক: পৃথিবী গোল কেন? ছাত্র: স্যার, চারকোনা হলে কোণায় ধাক্কা খেতাম! 😂'
+];
+let jokeI=Math.floor(Math.random()*JOKES.length);
+function nextJoke(){jokeI=(jokeI+1)%JOKES.length;$('joke-text').textContent=JOKES[jokeI];}
+
+const RIDDLES=[
+ ['কোন জিনিসটা ভাঙলেই কাজে লাগে?','ডিম 🥚'],
+ ['যতই কাটো, ততই বড় হয় — কী?','গর্ত 🕳️'],
+ ['মুখ আছে, কথা বলে না; বিছানা আছে, ঘুমায় না — কী?','নদী 🌊'],
+ ['কোন মাসে ২৮ দিন থাকে?','সব মাসেই থাকে! 📅'],
+ ['হাত আছে, ধরতে পারে না — কী?','ঘড়ি ⏰'],
+ ['যত নেবে, তত পেছনে ফেলবে — কী?','পায়ের ছাপ 👣']
+];
+let riddleI=Math.floor(Math.random()*RIDDLES.length);
+function renderRiddle(){$('riddle-q').textContent=RIDDLES[riddleI][0];$('riddle-a').textContent='উত্তর: '+RIDDLES[riddleI][1];$('riddle-a').classList.add('hide');}
+function nextRiddle(){riddleI=(riddleI+1)%RIDDLES.length;renderRiddle();}
+
+function lbRows(){return funStore.get('easyFunLB',[]).map(r=>({name:r.name,taka:r.taka!=null?Number(r.taka)||0:(Number(r.pts)||0)/100}));}
+function renderLeaderboard(){
+ const rows=lbRows().sort((a,b)=>b.taka-a.taka).slice(0,10);
+ $('fun-lb').innerHTML=rows.length?rows.map((r,i)=>'<div class="lbrow"><span>'+bnNum(i+1)+'. '+esc(r.name)+'</span><b>💰 '+bnTaka(r.taka)+'</b></div>').join(''):'<p class="muted">খেললেই এখানে তোমার গেমের টাকা উঠবে।</p>';
+}
+function saveScore(silent){
+ const name=(profile&&profile.name)||'আমি';
+ let rows=lbRows();const old=rows.find(r=>r.name===name);
+ if(old)old.taka=Math.max(old.taka,funTaka);else rows.push({name,taka:funTaka});
+ funStore.set('easyFunLB',rows);renderLeaderboard();
+ if(!silent)msg('🏆 গেমের টাকা সেভ হয়েছে!');
+}
+
+/* ===== লুডু (কম্পিউটারের সাথে, ২ গুটি করে) ===== */
+const LUDO_TRACK=24; /* 7x7 বোর্ডের চারপাশের ২৪ ঘর */
+const LUDO_PATH=(()=>{const p=[];for(let c=0;c<7;c++)p.push([0,c]);for(let r=1;r<7;r++)p.push([r,6]);for(let c=5;c>=0;c--)p.push([6,c]);for(let r=5;r>=1;r--)p.push([r,0]);return p;})();
+const DICE_FACE=['','⚀','⚁','⚂','⚃','⚄','⚅'];
+let ludo=null;
+function ludoAbs(side,pos){return (pos<0||pos>=LUDO_TRACK)?null:(pos+(side==='cpu'?12:0))%LUDO_TRACK;}
+function ludoMovable(side,dice){return ludo[side].map((pos,i)=>((pos===-1&&dice===6)||(pos>=0&&pos+dice<=LUDO_TRACK))?i:-1).filter(i=>i>=0);}
+function startLudo(){ludo={you:[-1,-1],cpu:[-1,-1],turn:'you',dice:0,over:false};$('ludo-dice').textContent='🎲';$('ludo-msg').textContent='ছক্কা ফেলো! ৬ উঠলেই গুটি বের হবে।';renderLudo();}
+function renderLudo(){
+ const cells={};
+ ['you','cpu'].forEach(side=>ludo[side].forEach((pos,i)=>{const a=ludoAbs(side,pos);if(a!==null){(cells[a]=cells[a]||[]).push('<span class="token '+side+'">'+bnNum(i+1)+'</span>');}}));
+ let html='';
+ for(let r=0;r<7;r++)for(let c=0;c<7;c++){
+   const idx=LUDO_PATH.findIndex(q=>q[0]===r&&q[1]===c);
+   if(idx>=0){const cls=idx===0?'track startyou':idx===12?'track startcpu':'track';html+='<div class="ludocell '+cls+'">'+((cells[idx]||[]).join('')||'·')+'</div>';}
+   else if(r===3&&c===3)html+='<div class="ludocell center">🏠</div>';
+   else if(r<3&&c<3)html+='<div class="ludocell">'+(r===1&&c===1?ludo.you.map((pos,i)=>pos===-1?'<span class="token you">'+bnNum(i+1)+'</span>':'').join(''):'')+'</div>';
+   else if(r>3&&c>3)html+='<div class="ludocell">'+(r===5&&c===5?ludo.cpu.map((pos,i)=>pos===-1?'<span class="token cpu">'+bnNum(i+1)+'</span>':'').join(''):'')+'</div>';
+   else html+='<div class="ludocell"></div>';
+ }
+ $('ludo-board').innerHTML=html;
+ const moves=(ludo.turn==='you'&&ludo.dice&&!ludo.over)?ludoMovable('you',ludo.dice):[];
+ [0,1].forEach(i=>{const b=$('ludo-tok'+i),pos=ludo.you[i];
+   b.disabled=!moves.includes(i);
+   b.textContent='🔴 গুটি '+bnNum(i+1)+(pos===-1?' (ঘরে)':pos>=LUDO_TRACK?' (শেষ ✅)':' (ধাপ '+bnNum(pos)+')');});
+ $('ludo-roll').disabled=ludo.over||ludo.turn!=='you'||!!ludo.dice;
+}
+function ludoApply(side,i){
+ const dice=ludo.dice;let captured=false;
+ if(ludo[side][i]===-1)ludo[side][i]=0;else ludo[side][i]+=dice;
+ const a=ludoAbs(side,ludo[side][i]),foe=side==='you'?'cpu':'you';
+ if(a!==null&&a!==0&&a!==12)ludo[foe].forEach((pos,j)=>{if(ludoAbs(foe,pos)===a){ludo[foe][j]=-1;captured=true;}});
+ return captured;
+}
+function ludoCheckWin(){
+ if(ludo.you.every(pos=>pos>=LUDO_TRACK)){ludo.over=true;$('ludo-msg').textContent='🎉 তুমি জিতেছো!';addGameTaka(0.10,'লুডু জিত','ludo','ludo',3);saveScore(true);renderLudo();return true;}
+ if(ludo.cpu.every(pos=>pos>=LUDO_TRACK)){ludo.over=true;$('ludo-msg').textContent='😢 কম্পিউটার জিতেছে। আবার খেলো!';renderLudo();return true;}
+ return false;
+}
+function rollLudo(){
+ if(!ludo||ludo.over||ludo.turn!=='you'||ludo.dice)return;
+ ludo.dice=1+Math.floor(Math.random()*6);
+ $('ludo-dice').textContent=DICE_FACE[ludo.dice];
+ const moves=ludoMovable('you',ludo.dice);
+ if(!moves.length){$('ludo-msg').textContent=bnNum(ludo.dice)+' উঠেছে — চাল দেওয়ার গুটি নেই। কম্পিউটারের চাল…';ludo.dice=0;ludo.turn='cpu';renderLudo();setTimeout(cpuLudo,1000);return;}
+ $('ludo-msg').textContent=bnNum(ludo.dice)+' উঠেছে! কোন গুটি চালবে বেছে নাও 👇';renderLudo();
+}
+function moveLudo(i){
+ if(!ludo||ludo.turn!=='you'||!ludo.dice||!ludoMovable('you',ludo.dice).includes(i))return;
+ const six=ludo.dice===6,captured=ludoApply('you',i);ludo.dice=0;
+ if(ludoCheckWin())return;
+ if(six||captured){$('ludo-msg').textContent=(captured?'💥 কম্পিউটারের গুটি কেটেছো! ':'৬ উঠেছিল! ')+'আবার ছক্কা ফেলো।';renderLudo();return;}
+ ludo.turn='cpu';$('ludo-msg').textContent='কম্পিউটারের চাল…';renderLudo();setTimeout(cpuLudo,1000);
+}
+function cpuLudo(){
+ if(!ludo||ludo.over)return;
+ ludo.dice=1+Math.floor(Math.random()*6);
+ $('ludo-dice').textContent=DICE_FACE[ludo.dice];
+ const moves=ludoMovable('cpu',ludo.dice);
+ if(!moves.length){$('ludo-msg').textContent='কম্পিউটারের '+bnNum(ludo.dice)+' — চাল নেই। তোমার চাল!';ludo.dice=0;ludo.turn='you';renderLudo();return;}
+ /* সেরা চাল: কাটা > শেষ করা > ঘর থেকে বের > সবচেয়ে এগোনো গুটি */
+ let best=moves[0],bestScore=-1;
+ moves.forEach(i=>{const pos=ludo.cpu[i],np=pos===-1?0:pos+ludo.dice,a=ludoAbs('cpu',np);let sc=np;
+   if(pos===-1)sc+=30;if(np>=LUDO_TRACK)sc+=40;
+   if(a!==null&&a!==0&&a!==12&&ludo.you.some(p=>ludoAbs('you',p)===a))sc+=50;
+   if(sc>bestScore){bestScore=sc;best=i;}});
+ setTimeout(()=>{
+   const six=ludo.dice===6,captured=ludoApply('cpu',best);ludo.dice=0;
+   if(ludoCheckWin())return;
+   if(six||captured){$('ludo-msg').textContent=captured?'💥 কম্পিউটার তোমার গুটি কেটেছে! আবার ওর চাল…':'কম্পিউটারের ৬! আবার ওর চাল…';renderLudo();setTimeout(cpuLudo,1100);return;}
+   ludo.turn='you';$('ludo-msg').textContent='তোমার চাল — ছক্কা ফেলো!';renderLudo();
+ },800);
+ renderLudo();
+}
+
+/* ===== সাপ গেম ===== */
+let snake=null,snakeTimer=null;
+function snakeFood(){let f;do{f={x:Math.floor(Math.random()*20),y:Math.floor(Math.random()*20)};}while(snake.body.some(b=>b.x===f.x&&b.y===f.y));return f;}
+function startSnake(){
+ clearInterval(snakeTimer);
+ snake={body:[{x:10,y:10},{x:9,y:10},{x:8,y:10}],dir:{x:1,y:0},next:{x:1,y:0},score:0,over:false};
+ snake.food=snakeFood();
+ $('snake-btn').textContent='🔄 আবার শুরু করো';
+ $('snake-msg').textContent='স্কোর: ০';
+ drawSnake();snakeTimer=setInterval(stepSnake,160);
+}
+function snakeDir(x,y){if(snake&&!snake.over&&(snake.dir.x!==-x||snake.dir.y!==-y))snake.next={x,y};}
+function stepSnake(){
+ if(!snake||snake.over)return;
+ snake.dir=snake.next;
+ const head={x:snake.body[0].x+snake.dir.x,y:snake.body[0].y+snake.dir.y};
+ if(head.x<0||head.y<0||head.x>=20||head.y>=20||snake.body.some(b=>b.x===head.x&&b.y===head.y)){
+   snake.over=true;clearInterval(snakeTimer);
+   const amt=Math.min(0.10,Math.floor(snake.score/10)*0.01);
+   $('snake-msg').textContent='💀 খেলা শেষ! স্কোর: '+bnNum(snake.score);
+   if(amt>0)addGameTaka(amt,'সাপ গেম','snake','snake',5);saveScore(true);return;
+ }
+ snake.body.unshift(head);
+ if(head.x===snake.food.x&&head.y===snake.food.y){snake.score+=10;snake.food=snakeFood();$('snake-msg').textContent='স্কোর: '+bnNum(snake.score);}
+ else snake.body.pop();
+ drawSnake();
+}
+function drawSnake(){
+ const cv=$('snake-canvas');if(!cv||!snake)return;const g=cv.getContext('2d'),cell=15;
+ g.fillStyle='#0d0a02';g.fillRect(0,0,300,300);
+ g.font='13px sans-serif';g.fillText('🍎',snake.food.x*cell+1,snake.food.y*cell+12);
+ snake.body.forEach((b,i)=>{g.fillStyle=i===0?'#ffd970':'#7ee08f';g.beginPath();g.arc(b.x*cell+7.5,b.y*cell+7.5,i===0?7:6,0,7);g.fill();});
+}
+
+/* ===== টিক-ট্যাক-টো ===== */
+let ttt=null;
+const TTT_LINES=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+function startTTT(){ttt={board:Array(9).fill(''),over:false};$('ttt-msg').textContent='তোমার চাল দাও ❌';renderTTT();}
+function renderTTT(){$('ttt-grid').innerHTML=ttt.board.map((v,i)=>'<button type="button" class="tttcell" onclick="playTTT('+i+')">'+v+'</button>').join('');}
+function tttWinner(b){for(const[a,c,d]of TTT_LINES)if(b[a]&&b[a]===b[c]&&b[a]===b[d])return b[a];return b.every(v=>v)?'draw':'';}
+function playTTT(i){
+ if(!ttt||ttt.over||ttt.board[i])return;
+ ttt.board[i]='❌';renderTTT();
+ if(tttEnd())return;
+ $('ttt-msg').textContent='কম্পিউটার ভাবছে…';
+ setTimeout(()=>{
+   const empty=ttt.board.map((v,j)=>v?'':j).filter(v=>v!=='');
+   const pick=mark=>empty.find(j=>{const b=[...ttt.board];b[j]=mark;return tttWinner(b)===mark;});
+   const move=pick('⭕')??pick('❌')??(ttt.board[4]===''?4:empty[Math.floor(Math.random()*empty.length)]);
+   if(move!==undefined)ttt.board[move]='⭕';
+   renderTTT();if(!tttEnd())$('ttt-msg').textContent='তোমার চাল দাও ❌';
+ },500);
+}
+function tttEnd(){
+ const w=tttWinner(ttt.board);if(!w)return false;ttt.over=true;
+ if(w==='❌'){$('ttt-msg').textContent='🎉 তুমি জিতেছো!';addGameTaka(0.05,'টিক-ট্যাক-টো জিত','tictac','ttt',10);}
+ else if(w==='⭕')$('ttt-msg').textContent='😢 কম্পিউটার জিতেছে। আবার খেলো!';
+ else{$('ttt-msg').textContent='🤝 ড্র হয়েছে!';addGameTaka(0.01,'টিক-ট্যাক-টো ড্র','tictac','ttt',10);}
+ saveScore(true);return true;
+}
+
+/* ===== 2048 ===== */
+let g2048=null;
+const G2048_COLORS={2:'#3a2f14',4:'#5a4712',8:'#8a5a14',16:'#b06a10',32:'#c9500f',64:'#d63a2f',128:'#8a6a14',256:'#a8841a',512:'#c9a227',1024:'#e0b62e',2048:'#ffd970'};
+function g2048Add(){const empty=[];g2048.grid.forEach((row,r)=>row.forEach((v,c)=>{if(!v)empty.push([r,c]);}));
+ if(empty.length){const[r,c]=empty[Math.floor(Math.random()*empty.length)];g2048.grid[r][c]=Math.random()<.9?2:4;}}
+function start2048(){g2048={grid:Array.from({length:4},()=>Array(4).fill(0)),score:0,over:false,awarded:0};g2048Add();g2048Add();render2048();}
+function render2048(){
+ $('g2048-grid').innerHTML=g2048.grid.flat().map(v=>'<div class="g2048cell" style="background:'+(G2048_COLORS[v]||'#241a05')+';color:'+(v>=128?'#1a1200':'#ffe9a8')+'">'+(v?bnNum(v):'')+'</div>').join('');
+ $('g2048-msg').textContent='স্কোর: '+bnNum(g2048.score)+(g2048.over?' · খেলা শেষ!':'');
+}
+function g2048Slide(line){
+ const nums=line.filter(v=>v);let gained=0;
+ for(let i=0;i<nums.length-1;i++)if(nums[i]===nums[i+1]){nums[i]*=2;gained+=nums[i];nums.splice(i+1,1);}
+ while(nums.length<4)nums.push(0);
+ return{line:nums,gained};
+}
+function move2048(dir){
+ if(!g2048||g2048.over)return;
+ const old=JSON.stringify(g2048.grid);let gained=0;
+ for(let i=0;i<4;i++){
+   let line;
+   if(dir==='left')line=[...g2048.grid[i]];
+   else if(dir==='right')line=[...g2048.grid[i]].reverse();
+   else if(dir==='up')line=g2048.grid.map(r=>r[i]);
+   else line=g2048.grid.map(r=>r[i]).reverse();
+   const res=g2048Slide(line);gained+=res.gained;
+   const out=(dir==='right'||dir==='down')?res.line.reverse():res.line;
+   if(dir==='left'||dir==='right')g2048.grid[i]=out;else out.forEach((v,r)=>g2048.grid[r][i]=v);
+ }
+ if(JSON.stringify(g2048.grid)===old)return;
+ g2048.score+=gained;g2048Add();
+ const milestone=Math.floor(g2048.score/200);
+ if(milestone>g2048.awarded){addGameTaka(Math.min(0.10,(milestone-g2048.awarded)*0.02),'2048 স্কোর','game2048','g2048',5);g2048.awarded=milestone;}
+ const full=g2048.grid.every(row=>row.every(v=>v));
+ const canMove=g2048.grid.some((row,r)=>row.some((v,c)=>(c<3&&row[c+1]===v)||(r<3&&g2048.grid[r+1][c]===v)));
+ if(full&&!canMove){g2048.over=true;saveScore(true);msg('🔢 2048 শেষ! স্কোর '+bnNum(g2048.score));}
+ render2048();
+}
+document.addEventListener('keydown',e=>{
+ const fun=$('view-fun');if(!fun||fun.classList.contains('hide'))return;
+ const map={ArrowLeft:'left',ArrowRight:'right',ArrowUp:'up',ArrowDown:'down'};
+ if(map[e.key]){e.preventDefault();move2048(map[e.key]);}
+});
+let g2048Touch=null;
+document.addEventListener('touchstart',e=>{const t=e.target.closest&&e.target.closest('#g2048-grid');if(t)g2048Touch={x:e.touches[0].clientX,y:e.touches[0].clientY};},{passive:true});
+document.addEventListener('touchend',e=>{
+ if(!g2048Touch)return;const dx=e.changedTouches[0].clientX-g2048Touch.x,dy=e.changedTouches[0].clientY-g2048Touch.y;g2048Touch=null;
+ if(Math.max(Math.abs(dx),Math.abs(dy))<24)return;
+ move2048(Math.abs(dx)>Math.abs(dy)?(dx>0?'right':'left'):(dy>0?'down':'up'));
+},{passive:true});
+
+
+/* ===== নতুন ছোট গেম (অল্প টাকা, দিনে সীমিত) ===== */
+function capPlay(key,limit){
+ const today=new Date().toDateString();let rec=funStore.get('easyFunCap_'+key,{day:today,n:0});
+ if(rec.day!==today)rec={day:today,n:0};
+ if(rec.n>=limit)return false;
+ rec.n++;funStore.set('easyFunCap_'+key,rec);return true;
+}
+function capMsg(id){const e=$(id);if(e)e.textContent='আজকের এই গেমের টাকার সীমা শেষ 😊 কাল আবার খেলো। মাঝখানে বিজ্ঞাপন দেখে আয় করো!';}
+function playCoin(pick){
+ if(!capPlay('coin',10)){capMsg('coin-msg');return;}
+ const flip=Math.random()<.5?'head':'tail';
+ $('coin-face').textContent=flip==='head'?'🙂 হেড':'🌙 টেল';
+ if(flip===pick){$('coin-msg').textContent='🎉 ঠিক হয়েছে!';addGameTaka(0.02,'কয়েন ফ্লিপ','coin');}
+ else $('coin-msg').textContent='😢 হয়নি, আবার চেষ্টা করো।';
+}
+function playDiceBattle(){
+ if(!capPlay('dice',10)){capMsg('dice-msg');return;}
+ const you=1+Math.floor(Math.random()*6),cpu=1+Math.floor(Math.random()*6);
+ $('dice-face').textContent=DICE_FACE[you]+' ⚔️ '+DICE_FACE[cpu];
+ if(you>cpu){$('dice-msg').textContent='🎉 তুমি জিতেছো! ('+bnNum(you)+' বনাম '+bnNum(cpu)+')';addGameTaka(0.03,'ছক্কা যুদ্ধ','dice');}
+ else if(you===cpu){$('dice-msg').textContent='🤝 ড্র! দুজনেই '+bnNum(you);addGameTaka(0.01,'ছক্কা যুদ্ধ ড্র','dice');}
+ else $('dice-msg').textContent='😢 কম্পিউটার জিতেছে ('+bnNum(you)+' বনাম '+bnNum(cpu)+')';
+}
+let guessNum=1+Math.floor(Math.random()*10),guessTries=0;
+function playGuess(){
+ const v=parseInt($('guess-input').value,10);
+ if(!v||v<1||v>10){$('guess-msg').textContent='১ থেকে ১০-এর মধ্যে সংখ্যা দাও 😊';return;}
+ guessTries++;
+ if(v===guessNum){
+   if(capPlay('guess',5)){addGameTaka(0.05,'সংখ্যা ধরা','guess');$('guess-msg').textContent='🎉 ধরেছো! সংখ্যাটা ছিল '+bnNum(guessNum);}
+   else capMsg('guess-msg');
+   guessNum=1+Math.floor(Math.random()*10);guessTries=0;$('guess-input').value='';return;
+ }
+ if(guessTries>=3){
+   $('guess-msg').textContent='😢 হয়নি, সংখ্যাটা ছিল '+bnNum(guessNum)+'। নতুন সংখ্যা লুকিয়েছি!';
+   guessNum=1+Math.floor(Math.random()*10);guessTries=0;$('guess-input').value='';return;
+ }
+ $('guess-msg').textContent=(v<guessNum?'⬆️ আরও বড় সংখ্যা!':'⬇️ আরও ছোট সংখ্যা!')+' বাকি চেষ্টা: '+bnNum(3-guessTries)+'টা';
+}
+let reactState='idle',reactStart=0,reactTimer=null;
+function tapReaction(){
+ const box=$('react-box');
+ if(reactState==='idle'){
+   reactState='waiting';box.textContent='⏳ অপেক্ষা করো… সবুজ হলেই চাপ দাও';box.style.background='#8a6a14';
+   $('react-msg').textContent='';
+   reactTimer=setTimeout(()=>{reactState='ready';reactStart=Date.now();box.textContent='🟢 এখন চাপ দাও!';box.style.background='#1e8a3c';},1200+Math.random()*2800);
+ }else if(reactState==='waiting'){
+   clearTimeout(reactTimer);reactState='idle';box.textContent='▶️ আবার শুরু করো';box.style.background='';
+   $('react-msg').textContent='😅 তাড়াতাড়ি চাপ দিয়েছো! সবুজ হওয়ার পর চাপ দিতে হবে।';
+ }else if(reactState==='ready'){
+   const ms=Date.now()-reactStart;reactState='idle';box.textContent='▶️ আবার খেলো';box.style.background='';
+   const amt=ms<=300?0.05:ms<=450?0.03:ms<=650?0.02:0.01;
+   if(capPlay('react',10)){addGameTaka(amt,'রিঅ্যাকশন ট্যাপ','reaction');$('react-msg').textContent='⚡ '+bnNum(ms)+' মিলিসেকেন্ড!';}
+   else capMsg('react-msg');
+ }
+}
+function playRps(pick){
+ if(!capPlay('rps',10)){capMsg('rps-msg');return;}
+ const icons=['✊','✋','✌️'],names=['পাথর','কাগজ','কাঁচি'];
+ const cpu=Math.floor(Math.random()*3);
+ $('rps-face').textContent=icons[pick]+' ⚔️ '+icons[cpu];
+ if(pick===cpu){$('rps-msg').textContent='🤝 ড্র! দুজনেই '+names[pick];addGameTaka(0.01,'পাথর-কাগজ-কাঁচি ড্র','rps');}
+ else if((pick-cpu+3)%3===1){$('rps-msg').textContent='🎉 তুমি জিতেছো! '+names[pick]+' হারিয়েছে '+names[cpu]+'কে';addGameTaka(0.03,'পাথর-কাগজ-কাঁচি','rps');}
+ else $('rps-msg').textContent='😢 কম্পিউটার জিতেছে। '+names[cpu]+' হারিয়েছে '+names[pick]+'কে';
+}
+const COLOR_GAME=[['লাল','#e23b3b'],['সবুজ','#2fae4e'],['নীল','#3b7de2'],['হলুদ','#e2c53b'],['বেগুনি','#9b4de2']];
+let colorAnswer=0;
+function nextColor(){
+ const wordI=Math.floor(Math.random()*COLOR_GAME.length);
+ colorAnswer=Math.floor(Math.random()*COLOR_GAME.length);
+ const w=$('color-word');w.textContent=COLOR_GAME[wordI][0];w.style.color=COLOR_GAME[colorAnswer][1];
+ $('color-msg').textContent='লেখাটা কোন রঙে আছে?';
+ $('color-opts').innerHTML=COLOR_GAME.map((c,i)=>'<button type="button" class="ghost" style="flex:1;min-width:90px" onclick="playColor('+i+')">'+c[0]+'</button>').join('');
+}
+function playColor(i){
+ if(i!==colorAnswer){$('color-msg').textContent='😢 হয়নি! শব্দটা না, লেখার রঙটা দেখো।';return;}
+ if(capPlay('color',10)){addGameTaka(0.02,'রঙ মেলানো','color');$('color-msg').textContent='🎉 ঠিক হয়েছে!';}
+ else capMsg('color-msg');
+ setTimeout(nextColor,900);
+}
+
+nextColor();
+renderFunTaka();renderQuiz();startMemory();startLudo();startTTT();start2048();nextJoke();renderRiddle();renderLeaderboard();
+
+sb.auth.getSession().then(({ data }) => { if(data.session) loadAll(); });
+</script>
+<div class="adbox"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="897077646" data-format="Multi" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+<div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-leaderboard"><div class="adexchange-ad" data-slot="676374896" data-format="Rich Media" data-mode="programmatic" data-demand="unified" data-group="leaderboard" data-primary-size="728x90" data-placement="floating" data-float="1" data-close="1" data-close-hours="6" data-sizes="728x90" data-ad-width="728" data-ad-height="90"></div></div></div>
+<ins data-hz-slot="pk_live_d7163a70aab28a54fa6e76d6" data-hz-trigger="spin-btn"></ins><div id="many-banners"><div class="adbox"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="840120606" data-format="Display" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div><div class="adbox"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="897077646" data-format="Multi" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div><div class="adbox"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="504122950" data-format="Video" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div><div class="adbox"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="840120606" data-format="Display" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div></div>
+<div id="ad-overlay" role="dialog" aria-modal="true" aria-label="বিজ্ঞাপন">
+ <div class="ad-overlay-box">
+  <p class="adlabel">— 📺 বিজ্ঞাপন —</p>
+  <div class="adbox" style="min-height:250px"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="504122950" data-format="Video" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+  <div class="adbox" style="min-height:250px;margin-top:10px"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="840120606" data-format="Display" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+  <p class="muted" id="ad-overlay-msg">বিজ্ঞাপন দেখো…</p>
+  <button class="bigbtn" id="ad-overlay-close" type="button" disabled>বন্ধ করো</button>
+ </div>
+</div>
+<div id="task-runner" role="dialog" aria-modal="true" aria-label="কাজ">
+ <div class="runner-box">
+  <button class="ghost" type="button" onclick="closeTaskRunner()" style="width:auto;margin:0 0 8px;padding:10px 14px">← ফিরে যাও</button>
+  <h2 id="runner-title" style="color:#ffd970;margin:4px 0">কাজ</h2>
+  <div class="runner-steps"><span class="on">১. Start ✅</span><span id="runner-step2" class="on">২. বিজ্ঞাপন দেখো</span><span id="runner-step3">৩. Claim</span></div>
+  <p class="adlabel">— 📺 বিজ্ঞাপন —</p>
+  <div class="adbox" style="min-height:250px"><div class="brava-wrap" data-provider="adexchange"><div class="brava-slot brava-rectangle"><div class="adexchange-ad" data-slot="504122950" data-format="Video" data-mode="programmatic" data-demand="unified" data-group="rectangle" data-primary-size="300x250" data-placement="in-page" data-float="0" data-close="1" data-close-hours="6" data-sizes="300x250" data-ad-width="300" data-ad-height="250"></div></div></div></div>
+  <div class="adbox" style="min-height:250px;margin-top:10px"><ins data-hz-slot="pk_live_94137ebcf2695aa4c8545781"></ins></div>
+  <p class="muted" id="runner-msg">বিজ্ঞাপন লোড হচ্ছে… টাইমার শেষ হলেই Claim বাটন চালু হবে।</p>
+  <div class="progress"><div id="runner-bar"></div></div>
+  <button class="bigbtn" id="runner-claim" type="button" disabled onclick="claimTaskRunner()">⏳ অপেক্ষা করো…</button>
+ </div>
+</div>
+<div id="claim-overlay" role="dialog" aria-modal="true" aria-label="Claim">
+ <div class="claim-box">
+  <div class="claim-ic" id="claim-ic">🎉</div>
+  <h2 id="claim-title">কাজ শেষ!</h2>
+  <p class="claim-label" id="claim-label"></p>
+  <div class="claim-amt" id="claim-amt">৳0.00</div>
+  <p class="claim-label" id="claim-hint">Claim চাপলেই টাকা My Balance-এ যোগ হবে</p>
+  <div class="claim-bal">My Balance: <span id="claim-balance">৳0.00</span></div>
+  <button class="bigbtn" id="claim-now-btn" type="button" onclick="claimNow()">✅ Claim</button>
+ </div>
+</div>
+</body>
+</html>
