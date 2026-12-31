@@ -519,7 +519,7 @@ footer{max-width:720px;margin:8px auto 0;border-top:1px solid rgba(245,197,66,.1
         <div class="adbox" style="min-height:250px"><script>atOptions={'key':'608eac5fafc7b4fb56a715154994566a','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync="false" src="https://brijmohan.org/22/608eac5fafc7b4fb56a715154994566a"></script></div>
         <div class="adbox" style="text-align:center;overflow-x:auto"><script>atOptions={'key':'608eac5fafc7b4fb56a715154994566a','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync="false" src="https://brijmohan.org/22/608eac5fafc7b4fb56a715154994566a"></script></div>
       </div>
-      <div class="adbox"><script>atOptions={'key':'608eac5fafc7b4fb56a715154994566a','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync="false" src="https://brijmohan.org/22/608eac5fafc7b4fb56a715154994566a"></script></div><div class="adbox" style="text-align:center;overflow-x:auto"><script>atOptions={'key':'e2bd84486d788ad7a27ffa5b017bf9a5','format':'iframe','height':60,'width':468,'params':{}};</script><script data-cfasync="false" src="https://brijmohan.org/22/e2bd84486d788ad7a27ffa5b017bf9a5"></script></div><p class="muted" id="watch-timer" style="margin-top:10px"></p>
+      <div class="adbox"><script>atOptions={'key':'608eac5fafc7b4fb56a715154994566a','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync="false" src="https://brijmohan.org/22/608eac5fafc7b4fb56a715154994566a"></script></div><div class="adbox" style="text-align:center;overflow-x:auto"><script>atOptions={'key':'e2bd84486d788ad7a27ffa5b017bf9a5','format':'iframe','height':60,'width':468,'params':{}};</script><script data-cfasync="false" src="https://brijmohan.org/22/e2bd84486d788ad7a27ffa5b017bf9a5"></script></div><div id="watch-big" style="font-size:72px;font-weight:900;color:#ffd970;line-height:1.1"></div><p id="watch-timer" style="margin-top:6px;font-size:22px;font-weight:700"></p>
       <button class="bigbtn hide" id="claim-video-btn" onclick="claimVideoReward()">✅ Claim — ৳0.20</button>
       <p class="muted" style="margin-top:10px">বিজ্ঞাপন না এলে একটু পরে আবার চেষ্টা করো।</p>
       <div id="ad-pending" class="hide" style="margin-top:14px;padding:14px;border:1px solid #f5c542;border-radius:12px;background:#2a2103;color:#ffe9a8;font-weight:700">⏳ বিজ্ঞাপন অনুমোদনের অপেক্ষায় আছে। অনুমোদন হলেই এখানে বিজ্ঞাপন চলবে, একটু ধৈর্য ধরো।</div>
@@ -1089,17 +1089,17 @@ function startVideoWatchTimer(){
   videoClaimReady = false;
   $('claim-video-btn').classList.add('hide');
   let left = 20, noAd = 0;
-  $('watch-timer').textContent = '📺 উপরের ভিডিও বিজ্ঞাপনটা দেখো… আর ' + bnNum(left) + ' সেকেন্ড';
+  $('watch-timer').textContent = '📺 ভিডিওটা দেখো, থামো…'; const wb=$('watch-big'); if(wb) wb.textContent=bnNum(left);
   clearInterval(videoTimer);
   videoTimer = setInterval(() => {
     if(!adRendered($('video-ad-box'))){ noAd++; $('watch-timer').textContent='⏳ এড আসার অপেক্ষা…'; if(noAd>=25){ clearInterval(videoTimer); endAdsToday(); $('watch-timer').textContent='আজকের মত কাজ শেষ ✅ এড আসছে না, কাল আবার কাজ করা যাবে।'; } return; }
     const r=$('video-ad-box').getBoundingClientRect();
     if(document.hidden || r.bottom < 0 || r.top > innerHeight){ $('watch-timer').textContent='⏸️ ভিডিওটা স্ক্রিনে রাখো, না হলে টাইমার চলবে না।'; return; }
     left--; tryAutoplayVideoAds();
-    if(left > 0){ $('watch-timer').textContent = '📺 উপরের ভিডিও বিজ্ঞাপনটা দেখো… আর ' + bnNum(left) + ' সেকেন্ড'; return; }
+    if(left > 0){ $('watch-timer').textContent = '📺 ভিডিওটা দেখো, থামো…'; const wb=$('watch-big'); if(wb) wb.textContent=bnNum(left); return; }
     clearInterval(videoTimer);
     videoClaimReady = true;
-    $('watch-timer').textContent = '✅ দেখা শেষ! নিচে Claim বাটন এসেছে, Claim চাপো।';
+    const wb2=$('watch-big'); if(wb2) wb2.textContent='✅'; $('watch-timer').textContent = 'দেখা শেষ! Claim চাপো।';
     $('claim-video-btn').classList.remove('hide');
   }, 1000);
 }
