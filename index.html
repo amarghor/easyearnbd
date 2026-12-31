@@ -604,7 +604,7 @@ footer{max-width:720px;margin:8px auto 0;border-top:1px solid rgba(245,197,66,.1
       <div style="font-size:52px">👥</div>
       <h2 style="font-size:27px">বন্ধুদের ডাকো, ৳১০ বোনাস নাও</h2>
       <div class="ratebox">
-        <div class="rate"><div class="big">৳১</div><div class="small">বন্ধু টাকা উইথড্র করলে বোনাস</div></div>
+        <div class="rate"><div class="big">৳১০</div><div class="small">বন্ধু টাকা উইথড্র করলে বোনাস</div></div>
         <div class="rate"><div class="big" id="ref-count">০ জন</div><div class="small">তোমার লিংকে যোগ দিয়েছে</div></div>
       </div>
       <p class="sub">তোমার রেফারেল লিংক বন্ধুদের পাঠাও। বন্ধু শুধু অ্যাকাউন্ট খুলে রেখে দিলে বোনাস পাবে না। বন্ধুকে <b>অ্যাক্টিভ থেকে কাজ করতে হবে</b> এবং <b>টাকা উইথড্র করতে হবে</b>; বন্ধুর উইথড্র সফল হলেই তুমি <b>৳১০ বোনাস</b> পাবে, এর আগে নয়। শুধু অ্যাকাউন্ট খুললেই <b>০ টাকা</b> — কোনো বোনাস নেই।</p>
@@ -678,7 +678,8 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const statusBn = s => ({pending:'অপেক্ষমাণ',approved:'অনুমোদিত',rejected:'বাতিল',paid:'পরিশোধিত',available:'তোলা যাবে'}[s] || s);
 const claimStatusBn = s => ({pending:'ওয়ালেটে যোগ হয়েছে ✅',approved:'ওয়ালেটে যোগ হয়েছে ✅',rejected:'বাতিল'}[s] || statusBn(s));
 const unsyncedTotal = () => Math.round(unsyncedClaims.reduce((a,c)=>a+Number(c.amount||0),0)*100)/100;
-const walletBalance = () => Number((profile||{}).pending_balance||0) + Number((profile||{}).available_balance||0) + pendingClaimTotal + instantClaimTotal + unsyncedTotal();
+let localClaimTotal = 0; try{ localClaimTotal = Number(localStorage.getItem('easyLocalTotal')||0); }catch(e){}
+const walletBalance = () => Math.round((Number((profile||{}).pending_balance||0) + Number((profile||{}).available_balance||0) + localClaimTotal)*100)/100;
 function unsyncedKey(){ return 'easyEarnUnsynced:' + ((user && (user.id || user.email)) || 'guest'); }
 function saveUnsynced(){ try{ localStorage.setItem(unsyncedKey(), JSON.stringify(unsyncedClaims)); }catch(e){} }
 function loadUnsynced(){ try{ unsyncedClaims = JSON.parse(localStorage.getItem(unsyncedKey())) || []; }catch(e){ unsyncedClaims = []; } if(!Array.isArray(unsyncedClaims)) unsyncedClaims = []; }
@@ -736,7 +737,7 @@ function claimNow(){
     if(!user){ msg('আগে লগইন করো 😊'); return; }
     const amount=item.amount;
     claimQueue.shift(); saveClaimQueue();
-    unsyncedClaims.push({network:item.network, amount:amount}); saveUnsynced();
+    unsyncedClaims.push({network:item.network, amount:amount}); saveUnsynced(); localClaimTotal=Math.round((localClaimTotal+amount)*100)/100; try{localStorage.setItem('easyLocalTotal',localClaimTotal);}catch(e){}
     if(item.kind==='game'){ try{ funTaka=Math.round((funTaka+amount)*100)/100; funStore.set('easyFunTaka',funTaka); renderFunTaka(); }catch(e){} }
     if(item.taskId){ try{ taskMark('Done',item.taskId); renderTaskButtons(); }catch(e){} }
     try{ renderBalances(); renderFunTaka(); const tc=$('today-count'); if(tc) tc.textContent=bnNum((parseInt(tc.textContent)||0)+1)+'টা'; }catch(e){}
@@ -1092,7 +1093,6 @@ function startVideoWatchTimer(){
   $('watch-timer').textContent = '📺 ভিডিওটা দেখো, থামো…'; const wb=$('watch-big'); if(wb) wb.textContent=bnNum(left);
   clearInterval(videoTimer);
   videoTimer = setInterval(() => {
-    if(!adRendered($('video-ad-box'))){ noAd++; $('watch-timer').textContent='⏳ এড আসার অপেক্ষা…'; if(noAd>=25){ clearInterval(videoTimer); endAdsToday(); $('watch-timer').textContent='আজকের মত কাজ শেষ ✅ এড আসছে না, কাল আবার কাজ করা যাবে।'; } return; }
     const r=$('video-ad-box').getBoundingClientRect();
     if(document.hidden || r.bottom < 0 || r.top > innerHeight){ $('watch-timer').textContent='⏸️ ভিডিওটা স্ক্রিনে রাখো, না হলে টাইমার চলবে না।'; return; }
     left--; tryAutoplayVideoAds();
