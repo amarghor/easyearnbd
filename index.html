@@ -515,7 +515,7 @@ footer{max-width:720px;margin:8px auto 0;border-top:1px solid rgba(245,197,66,.1
         <div class="adbox" style="min-height:250px"><ins data-hz-slot="pk_live_94137ebcf2695aa4c8545781"></ins></div>
         <div class="adbox" style="text-align:center;overflow-x:auto"><script>atOptions={'key':'608eac5fafc7b4fb56a715154994566a','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync="false" src="https://brijmohan.org/22/608eac5fafc7b4fb56a715154994566a"></script></div>
       </div>
-      <p class="muted" id="watch-timer" style="margin-top:10px"></p>
+      <div class="adbox"><div data-amanah-ad data-size="MEDIUM_RECTANGLE"></div></div><div class="adbox" style="text-align:center;overflow-x:auto"><script>atOptions={'key':'e2bd84486d788ad7a27ffa5b017bf9a5','format':'iframe','height':60,'width':468,'params':{}};</script><script data-cfasync="false" src="https://brijmohan.org/22/e2bd84486d788ad7a27ffa5b017bf9a5"></script></div><p class="muted" id="watch-timer" style="margin-top:10px"></p>
       <button class="bigbtn hide" id="claim-video-btn" onclick="claimVideoReward()">✅ Claim — ৳0.20</button>
       <p class="muted" style="margin-top:10px">বিজ্ঞাপন না এলে একটু পরে আবার চেষ্টা করো।</p>
       <div id="ad-pending" class="hide" style="margin-top:14px;padding:14px;border:1px solid #f5c542;border-radius:12px;background:#2a2103;color:#ffe9a8;font-weight:700">⏳ বিজ্ঞাপন অনুমোদনের অপেক্ষায় আছে। অনুমোদন হলেই এখানে বিজ্ঞাপন চলবে, একটু ধৈর্য ধরো।</div>
@@ -724,57 +724,29 @@ function showClaimQueue(){
   btn.textContent = claimBusy ? 'যোগ হচ্ছে…' : '✅ Claim — ' + taka(item.amount);
   ov.classList.add('open');
 }
-async function claimNow(){
-  if(claimDoneState){ /* সফল বার্তার পর: পরের Claim থাকলে সেটা, না থাকলে বন্ধ */
-    claimDoneState = false;
-    if(claimQueue.length) showClaimQueue(); else $('claim-overlay').classList.remove('open');
-    return;
-  }
-  const item = claimQueue[0];
-  if(!item || claimBusy) return;
-  if(!user){ msg('আগে লগইন করো 😊'); return; }
-  claimBusy = true; showClaimQueue();
-  const amount = item.amount;
-  /* Claim চাপার সাথে সাথে টাকা My Balance/ওয়ালেটে বাড়িয়ে দেখাও */
-  addToWalletInstant(amount);
-  if(item.kind === 'game' && typeof funTaka !== 'undefined'){
-    funTaka = Math.round((funTaka + amount) * 100) / 100;
-    funStore.set('easyFunTaka', funTaka); renderFunTaka(); saveScore(true);
-  }
-  $('claim-balance').textContent = taka(walletBalance());
-  let error = null;
+function claimNow(){
   try{
-    const res = await Promise.race([
-      sb.from('ad_claims').insert({ user_id:user.id, network:item.network, amount:amount, status:'pending' }),
-      new Promise(r => setTimeout(() => r({ error:{ message:'timeout' } }), 3000))
-    ]);
-    error = res && res.error;
-  }catch(e){ error = e; }
-  claimBusy = false;
-  if(error){ /* সার্ভারে সেভ না হলেও টাকা My Balance-এ যোগ হবে; পরে নিজে নিজে সিঙ্ক হবে */
-    instantClaimTotal = Math.round((instantClaimTotal - amount) * 100) / 100;
-    unsyncedClaims.push({ network:item.network, amount:amount }); saveUnsynced();
-  } else {
-    instantClaimTotal = Math.round((instantClaimTotal - amount) * 100) / 100;
-    pendingClaimTotal = Math.round((pendingClaimTotal + amount) * 100) / 100;
-  }
-  claimQueue.shift(); saveClaimQueue();
-  renderBalances();
-  if(item.taskId){ taskMark('Done', item.taskId); renderTaskButtons(); }
-  loadTodayCount();
-  msg('💰 +' + taka(amount) + ' My Balance-এ যোগ হয়েছে ✅ My Balance: ' + taka(walletBalance()));
-  /* পপআপেই নতুন My Balance দেখাও, যেন সাথে সাথে চোখে পড়ে */
-  claimDoneState = true;
-  $('claim-ic').textContent = '✅';
-  $('claim-title').textContent = 'টাকা যোগ হয়েছে!';
-  $('claim-label').textContent = (item.label || 'পুরস্কার') + ' · +' + taka(amount);
-  $('claim-amt').textContent = taka(walletBalance());
-  $('claim-hint').textContent = 'এটাই তোমার নতুন My Balance' + (claimQueue.length ? ' · আরও ' + bnNum(claimQueue.length) + 'টা Claim বাকি আছে' : '');
-  $('claim-balance').textContent = taka(walletBalance());
-  const btn = $('claim-now-btn');
-  btn.disabled = false;
-  btn.textContent = claimQueue.length ? 'পরের Claim দেখাও ➜' : 'ঠিক আছে ✅';
-  $('claim-overlay').classList.add('open');
+    if(claimDoneState){ claimDoneState=false; if(claimQueue.length) showClaimQueue(); else $('claim-overlay').classList.remove('open'); return; }
+    const item=claimQueue[0]; if(!item) { $('claim-overlay').classList.remove('open'); return; }
+    if(!user){ msg('আগে লগইন করো 😊'); return; }
+    const amount=item.amount;
+    claimQueue.shift(); saveClaimQueue();
+    unsyncedClaims.push({network:item.network, amount:amount}); saveUnsynced();
+    if(item.kind==='game'){ try{ funTaka=Math.round((funTaka+amount)*100)/100; funStore.set('easyFunTaka',funTaka); renderFunTaka(); }catch(e){} }
+    if(item.taskId){ try{ taskMark('Done',item.taskId); renderTaskButtons(); }catch(e){} }
+    try{ renderBalances(); }catch(e){}
+    /* সার্ভারে পাঠানো পেছনে হবে, Claim আটকাবে না */
+    try{ sb.from('ad_claims').insert({user_id:user.id, network:item.network, amount:amount, status:'pending'}).then(()=>{ unsyncedClaims=unsyncedClaims.filter(c=>!(c.network===item.network&&c.amount===amount)); saveUnsynced(); pendingClaimTotal=Math.round((pendingClaimTotal+amount)*100)/100; renderBalances(); }).catch(()=>{}); }catch(e){}
+    claimDoneState=true; claimBusy=false;
+    $('claim-ic').textContent='✅'; $('claim-title').textContent='টাকা যোগ হয়েছে!';
+    $('claim-label').textContent=(item.label||'পুরস্কার')+' · +'+taka(amount);
+    $('claim-amt').textContent=taka(walletBalance());
+    $('claim-hint').textContent='এটাই তোমার নতুন My Balance'+(claimQueue.length?' · আরও '+bnNum(claimQueue.length)+'টা Claim বাকি আছে':'');
+    $('claim-balance').textContent=taka(walletBalance());
+    const btn=$('claim-now-btn'); btn.disabled=false; btn.textContent=claimQueue.length?'পরের Claim দেখাও ➜':'ঠিক আছে ✅';
+    $('claim-overlay').classList.add('open');
+    msg('💰 +'+taka(amount)+' My Balance-এ যোগ হয়েছে ✅');
+  }catch(e){ claimBusy=false; claimDoneState=false; $('claim-overlay').classList.remove('open'); show('home'); }
 }
 
 function setAuth(signup){
